@@ -1,9 +1,9 @@
-const CACHE = 'kol-sentiment-v0.1.10';
+const CACHE = 'kol-sentiment-v0.1.11';
 const ASSETS = [
   './',
   './index.html',
-  './styles.css?v=0.1.10',
-  './app.js?v=0.1.10',
+  './styles.css?v=0.1.11',
+  './app.js?v=0.1.11',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',

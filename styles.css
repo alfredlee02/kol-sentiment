@@ -145,7 +145,17 @@ html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
 .ladder-now .now-price {
   font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.86rem; color: var(--text);
 }
-.ladder-now .now-line { height: 2px; border-radius: 2px; background: var(--text); opacity: .85; margin-left: 18px; }
+.ladder-now .now-line { height: 2px; border-radius: 2px; background: transparent; margin-left: 18px; position: relative; }
+.ladder-now .now-line-fill {
+  display: block; height: 100%; width: 100%; border-radius: 2px;
+  background: var(--text); opacity: .85;
+  transform-origin: left center;
+  animation: now-countdown 60s linear forwards;
+}
+@keyframes now-countdown {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
 .ladder-now .now-label {
   font-size: 0.74rem; font-weight: 650; color: var(--bg); background: var(--text);
   border-radius: 999px; padding: 1px 8px;

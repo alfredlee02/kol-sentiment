@@ -122,7 +122,7 @@
     row.dataset.value = String(price);
     row.setAttribute('aria-label', 'BTC 現價 ' + price + ' 美元');
     row.innerHTML = '<span class="now-price">' + esc(fmtSpot(price)) + '</span>' +
-      '<span class="now-line" aria-hidden="true"></span>' +
+      '<span class="now-line" aria-hidden="true"><i class="now-line-fill"></i></span>' +
       '<span class="now-label">現價</span>' +
       '<span class="now-src">Coinbase BTC-USD · ' + esc(price) + '</span>';
     const rows = [...ladder.querySelectorAll('.ladder-row')];
