@@ -26,10 +26,65 @@
   function showFail(msg) {
     $('failCard').hidden = false;
     $('failMsg').textContent = msg || '讀唔到自己最新一份資料。唔會用舊資料頂住。';
-    ['coverageCard','ratioCard','postsCard','newsCard','btaCard'].forEach((id) => {
+    ['coverageCard','ratioCard','levelsCard','postsCard','newsCard','btaCard'].forEach((id) => {
       $(id).hidden = true;
     });
     $('metaLine').textContent = '載入失敗';
+  }
+
+
+  const ROLE_ZH = { support: '支撐', resistance: '壓力', target: '目標', conditional: '條件位' };
+
+  function renderLevels(priceLevels) {
+    const card = $('levelsCard');
+    if (!card) return;
+    const marks = (priceLevels && priceLevels.marks) || [];
+    const stats = (priceLevels && priceLevels.stats) || {};
+    $('levelsNote').textContent = stats.note || '只標帖文自己寫明嘅 BTC 價位角色。唔係倉位建議。';
+    if (!marks.length) {
+      $('levelsSummary').textContent = '近 14 日未抽出寫明角色嘅價位。';
+      $('levelLadder').innerHTML = '<p class="note">未有可標嘅價位。</p>';
+      return;
+    }
+    const byRole = stats.byRole || {};
+    $('levelsSummary').textContent =
+      `抽出 ${stats.markCount || marks.length} 個價位 · 來自 ${stats.postCount || '—'} 條帖 · ` +
+      `目標 ${byRole.target || 0} · 支撐 ${byRole.support || 0} · 壓力 ${byRole.resistance || 0} · 條件位 ${byRole.conditional || 0}`;
+
+    // Group by price high→low (marks already sorted)
+    const groups = [];
+    const map = new Map();
+    for (const m of marks) {
+      const key = m.price;
+      if (!map.has(key)) {
+        const g = { price: m.price, priceLabel: m.priceLabel, items: [] };
+        map.set(key, g);
+        groups.push(g);
+      }
+      map.get(key).items.push(m);
+    }
+
+    const postCounts = new Map();
+    for (const m of marks) {
+      postCounts.set(m.postId, (postCounts.get(m.postId) || 0) + 1);
+    }
+
+    $('levelLadder').innerHTML = groups.map((g) => {
+      const rows = g.items.map((m) => {
+        const role = ROLE_ZH[m.role] || m.role;
+        const multi = (postCounts.get(m.postId) || 0) > 1;
+        const step = multi ? `<span class="step">${(m.orderInPost || 0) + 1}</span>` : '';
+        return `<a class="ladder-mark role-${esc(m.role)}" href="${esc(m.url)}" target="_blank" rel="noopener" title="${esc(m.excerpt || '')}">
+          ${step}<span class="who">@${esc(m.username)}</span>
+          <span class="role">${esc(role)}</span>
+        </a>`;
+      }).join('');
+      return `<div class="ladder-row">
+        <div class="ladder-price">${esc(g.priceLabel)}</div>
+        <div class="ladder-line" aria-hidden="true"></div>
+        <div class="ladder-marks">${rows}</div>
+      </div>`;
+    }).join('');
   }
 
   function renderWindows(windows) {
@@ -146,11 +201,12 @@
       $('covSummary').textContent += ' · ' + data.coverage.incompleteNote;
     }
     renderWindows(data.windows || {});
+    renderLevels(data.priceLevels || {});
     renderPosts(data.posts || []);
     renderNews(data.news || {});
     renderBta(data.bigTechAlert || {});
     ['failCard'].forEach((id) => { $(id).hidden = true; });
-    ['coverageCard','ratioCard','postsCard','newsCard','btaCard'].forEach((id) => { $(id).hidden = false; });
+    ['coverageCard','ratioCard','levelsCard','postsCard','newsCard','btaCard'].forEach((id) => { $(id).hidden = false; });
   }
 
   $('sentFilters').addEventListener('click', (ev) => {

@@ -8,6 +8,7 @@ import sys
 sys.path.insert(0, str(Path("/workspace/kol-sentiment/scripts")))
 from classify import classify as classify_v3, classify_detail
 from classify_v2 import classify as classify_v2_label
+from extract_levels import extract_all as extract_price_levels
 
 ROOT = Path("/workspace/kol-sentiment")
 DATA = ROOT / "data"
@@ -276,7 +277,7 @@ rule_zh = (
 )
 
 snapshot = {
-    "version": "0.1.5",
+    "version": "0.1.6",
     "title": "豬髀 KOL 情緒",
     "generatedAt": NOW.isoformat(),
     "generatedAtLocal": NOW.astimezone(TZ8).strftime("%Y-%m-%d %H:%M:%S Asia/Shanghai"),
@@ -303,6 +304,7 @@ snapshot = {
         "blockbeats": {"status": bb_status, "items": bb_items[:20]},
         "panews": {"status": pn_status, "items": pn_items},
     },
+    "priceLevels": extract_price_levels(kol_posts_sorted),
     "bigTechAlert": {
         "username": "BigTechAlert",
         "url": "https://x.com/BigTechAlert",
@@ -317,12 +319,14 @@ latest_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encod
 
 # Also write a tiny meta for cache-bust awareness
 (DATA / "meta.json").write_text(json.dumps({
-    "version": "0.1.5",
+    "version": "0.1.6",
     "generatedAt": snapshot["generatedAt"],
     "path": "data/latest.json",
 }, ensure_ascii=False, indent=2), encoding="utf-8")
 
 print("wrote", latest_path, "posts", len(kol_posts_sorted), "bb", len(bb_items))
+pl = snapshot["priceLevels"]["stats"]
+print("priceLevels", pl["markCount"], "marks across", pl["postCount"], "posts", pl["byRole"])
 print("windows", json.dumps(windows, ensure_ascii=False))
 print("coverage", complete_n, "/", len(KOL_HANDLES))
 for c in coverage_accounts:
