@@ -162,3 +162,19 @@ html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
 }
 .ladder-now .now-src { display: none; }
 .spot-fail { color: var(--warn); }
+
+.coverage-bottom details > summary {
+  cursor: pointer; list-style: none;
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 0.9rem;
+}
+.coverage-bottom details > summary::-webkit-details-marker { display: none; }
+.coverage-bottom details > summary::after {
+  content: "";
+  width: 7px; height: 7px; flex: none;
+  border-right: 1.5px solid var(--muted); border-bottom: 1.5px solid var(--muted);
+  transform: rotate(45deg) translate(-1px, -1px); opacity: .7;
+}
+.coverage-bottom details[open] > summary::after { transform: rotate(-135deg) translate(-1px, -1px); }
+.coverage-bottom .cov-summary { margin: 0; }
+.coverage-bottom .cov-list { margin-top: 10px; }

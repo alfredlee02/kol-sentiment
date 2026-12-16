@@ -183,14 +183,20 @@
   }
 
   function renderCoverage(cov) {
-    $('covSummary').textContent =
-      `近 14 日齊全：${cov.accountsComplete14d}/${cov.accountsTotal} 個帳戶 · 有資料：${cov.accountsFetched}/${cov.accountsTotal}`;
+    const done = cov.accountsComplete14d ?? 0;
+    const total = cov.accountsTotal ?? 0;
+    $('covSummary').textContent = done === total && total > 0
+      ? `近 14 日 ${done}/${total} 齊`
+      : `近 14 日 ${done}/${total}`;
     $('covList').innerHTML = (cov.accounts || []).map((a) => {
       const cls = a.complete14d ? 'ok' : 'bad';
       const mark = a.complete14d ? '齊' : '未齊';
       return `<li><span>@${esc(a.username)} · ${a.count} 條 · 最舊約 ${a.oldestAgeDays ?? '—'} 日</span>
         <span class="${cls}">${mark}</span></li>`;
     }).join('');
+    const note = cov.incompleteNote || '';
+    $('covNote').textContent = note;
+    $('covNote').hidden = !note;
   }
 
   function renderPosts(posts) {
@@ -270,9 +276,6 @@
     $('metaLine').textContent = `更新：${data.generatedAtLocal || fmtTime(data.generatedAt)} · 混合池 ${(data.roster?.core || []).length} 人`;
     $('ruleText').textContent = data.rule || '';
     renderCoverage(data.coverage || {});
-    if (data.coverage && data.coverage.incompleteNote) {
-      $('covSummary').textContent += ' · ' + data.coverage.incompleteNote;
-    }
     renderWindows(data.windows || {});
     renderLevels(data.priceLevels || {});
     startSpot();
