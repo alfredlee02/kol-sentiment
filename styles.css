@@ -140,7 +140,7 @@ html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
 .ladder-now {
   display: grid; grid-template-columns: 52px 1fr auto; gap: 8px; align-items: center;
   min-height: 40px; padding: 6px 10px;
-  background: transparent; border: 1px dashed rgba(232,234,239,.35); border-radius: 10px;
+  background: transparent; border: 1px solid transparent; border-radius: 10px;
 }
 .ladder-now .now-price {
   font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.86rem; color: var(--text);
