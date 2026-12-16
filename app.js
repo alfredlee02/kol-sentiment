@@ -34,22 +34,23 @@
 
 
   const ROLE_ZH = { support: '支撐', resistance: '壓力', target: '目標', conditional: '條件位' };
+  const ROLE_ORDER = ['target', 'support', 'resistance', 'conditional'];
 
   function renderLevels(priceLevels) {
     const card = $('levelsCard');
     if (!card) return;
     const marks = (priceLevels && priceLevels.marks) || [];
     const stats = (priceLevels && priceLevels.stats) || {};
-    $('levelsNote').textContent = stats.note || '只標帖文自己寫明嘅 BTC 價位角色。唔係倉位建議。';
+    // 兩段說明收成一行；色點圖例一行。
+    $('levelsNote').textContent = '一粒色點＝一次講過；撳一行睇帳號、原句同原帖。';
     if (!marks.length) {
       $('levelsSummary').textContent = '近 14 日未抽出寫明角色嘅價位。';
       $('levelLadder').innerHTML = '<p class="note">未有可標嘅價位。</p>';
       return;
     }
-    const byRole = stats.byRole || {};
-    $('levelsSummary').textContent =
-      `抽出 ${stats.markCount || marks.length} 個價位 · 來自 ${stats.postCount || '—'} 條帖 · ` +
-      `目標 ${byRole.target || 0} · 支撐 ${byRole.support || 0} · 壓力 ${byRole.resistance || 0} · 條件位 ${byRole.conditional || 0}`;
+    $('levelsSummary').innerHTML = ROLE_ORDER.map((r) =>
+      `<span class="lg role-${r}"><i></i>${ROLE_ZH[r]}</span>`).join('') +
+      `<span class="lg-hint">點上數字＝同一條帖嘅先後</span>`;
 
     // Group by price high→low (marks already sorted)
     const groups = [];
@@ -68,22 +69,37 @@
     for (const m of marks) {
       postCounts.set(m.postId, (postCounts.get(m.postId) || 0) + 1);
     }
+    const stepOf = (m) => ((postCounts.get(m.postId) || 0) > 1 ? (m.orderInPost || 0) + 1 : null);
 
     $('levelLadder').innerHTML = groups.map((g) => {
-      const rows = g.items.map((m) => {
+      const dots = g.items.map((m) => {
+        const st = stepOf(m);
         const role = ROLE_ZH[m.role] || m.role;
-        const multi = (postCounts.get(m.postId) || 0) > 1;
-        const step = multi ? `<span class="step">${(m.orderInPost || 0) + 1}</span>` : '';
-        return `<a class="ladder-mark role-${esc(m.role)}" href="${esc(m.url)}" target="_blank" rel="noopener" title="${esc(m.excerpt || '')}">
-          ${step}<span class="who">@${esc(m.username)}</span>
-          <span class="role">${esc(role)}</span>
-        </a>`;
+        return `<span class="dot role-${esc(m.role)}" data-role="${esc(m.role)}" title="@${esc(m.username)} ${esc(role)}" aria-label="@${esc(m.username)} ${esc(role)}${st ? ' 第' + st + '個' : ''}">${st ?? ''}</span>`;
       }).join('');
-      return `<div class="ladder-row">
-        <div class="ladder-price">${esc(g.priceLabel)}</div>
-        <div class="ladder-line" aria-hidden="true"></div>
-        <div class="ladder-marks">${rows}</div>
-      </div>`;
+      const details = g.items.map((m) => {
+        const st = stepOf(m);
+        const role = ROLE_ZH[m.role] || m.role;
+        return `<div class="lv-item">
+          <div class="lv-head">
+            ${st ? `<span class="step">${st}</span>` : ''}<i class="dot-sm role-${esc(m.role)}"></i>
+            <span class="who">@${esc(m.username)}</span>
+            <span class="role role-${esc(m.role)}">${esc(role)}</span>
+            <a class="lv-link" href="${esc(m.url)}" target="_blank" rel="noopener">原帖</a>
+          </div>
+          <p class="lv-ex">${esc(m.excerpt || '')}</p>
+        </div>`;
+      }).join('');
+      const summaryLabel = `${g.priceLabel}：${g.items.length} 次，撳開睇明細`;
+      return `<details class="ladder-row" data-price="${esc(g.priceLabel)}">
+        <summary aria-label="${esc(summaryLabel)}">
+          <span class="ladder-price">${esc(g.priceLabel)}</span>
+          <span class="ladder-line" aria-hidden="true"></span>
+          <span class="ladder-dots">${dots}</span>
+          <span class="ladder-caret" aria-hidden="true"></span>
+        </summary>
+        <div class="ladder-detail">${details}</div>
+      </details>`;
     }).join('');
   }
 
