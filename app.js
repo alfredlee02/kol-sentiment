@@ -23,6 +23,18 @@
     } catch { return iso; }
   }
 
+  // 收起一行空間有限：時間只顯示 月/日 時:分（Asia/Shanghai），唔重複寫時區。
+  function fmtShort(iso) {
+    if (!iso) return '—';
+    try {
+      const d = new Date(iso);
+      return new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Shanghai',
+        month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false
+      }).format(d).replace(',', '');
+    } catch { return iso; }
+  }
+
   function showFail(msg) {
     $('failCard').hidden = false;
     $('failMsg').textContent = msg || '讀唔到自己最新一份資料。唔會用舊資料頂住。';
@@ -199,22 +211,43 @@
     $('covNote').hidden = !note;
   }
 
+  // 第 4 項：收起時只顯示一行預覽。開頭第一行夠短（≤40 字）就用第一行，否則用第一句。
+  const SHORT_FIRST_LINE = 40;
+  function previewText(text) {
+    const raw = String(text || '').replace(/\r/g, '').trim();
+    if (!raw) return '';
+    const lines = raw.split('\n').map((l) => l.trim()).filter(Boolean);
+    const firstLine = lines[0] || '';
+    let out;
+    if (lines.length > 1 && firstLine.length <= SHORT_FIRST_LINE) {
+      out = firstLine;
+    } else {
+      const m = firstLine.match(/^[\s\S]*?[.!?。！？…](?=\s|$|[\u4e00-\u9fff])/);
+      out = m ? m[0] : firstLine;
+    }
+    return out.replace(/\s+/g, ' ').trim();
+  }
+
   function renderPosts(posts) {
     const list = (posts || []).filter((p) => sentFilter === 'all' || p.sentiment === sentFilter).slice(0, 80);
     if (!list.length) {
       $('postList').innerHTML = '<p class="note">呢個篩選暫時冇帖。</p>';
       return;
     }
-    $('postList').innerHTML = list.map((p) => `<article class="post">
-      <div class="who">
-        <span>@${esc(p.username)} <span class="tag ${esc(p.sentiment)}">${
+    $('postList').innerHTML = list.map((p) => `<details class="post fold">
+      <summary class="fold-sum">
+        <span class="fold-who">@${esc(p.username)} <span class="tag ${esc(p.sentiment)}">${
           p.sentiment === 'bullish' ? '偏多' : p.sentiment === 'bearish' ? '偏空' : '中性'
         }</span></span>
-        <span>${esc(fmtTime(p.created_at))}</span>
+        <span class="fold-prev">${esc(previewText(p.text))}</span>
+        <span class="fold-time">${esc(fmtShort(p.created_at))}</span>
+        <span class="fold-caret" aria-hidden="true"></span>
+      </summary>
+      <div class="fold-body">
+        <div class="txt">${esc((p.text || '').slice(0, 360))}${(p.text || '').length > 360 ? '…' : ''}</div>
+        <p style="margin:6px 0 0"><a href="${esc(p.url)}" target="_blank" rel="noopener">打開 X</a></p>
       </div>
-      <div class="txt">${esc((p.text || '').slice(0, 360))}${(p.text || '').length > 360 ? '…' : ''}</div>
-      <p style="margin:6px 0 0"><a href="${esc(p.url)}" target="_blank" rel="noopener">打開 X</a></p>
-    </article>`).join('');
+    </details>`).join('');
   }
 
   function renderNews(news) {
@@ -230,11 +263,17 @@
     } else {
       bbHtml += (bb.items || []).map((it) => {
         const acts = [`<a href="${esc(it.url)}" target="_blank" rel="noopener">新聞來源</a>`];
-        return `<article class="news-item">
-          <p class="t"><strong>${esc(it.time || '')}</strong> · ${esc(it.title)}</p>
-          <p class="s">${esc(it.summary || '')}</p>
-          <div class="acts">${acts.join('')}</div>
-        </article>`;
+        return `<details class="news-item fold">
+          <summary class="fold-sum news-sum">
+            <span class="news-time">${esc(it.time || '')}</span>
+            <span class="fold-prev news-title">${esc(it.title)}</span>
+            <span class="fold-caret" aria-hidden="true"></span>
+          </summary>
+          <div class="fold-body">
+            <p class="s">${esc(it.summary || '')}</p>
+            <div class="acts">${acts.join('')}</div>
+          </div>
+        </details>`;
       }).join('');
     }
     $('newsBlockbeats').innerHTML = bbHtml;
@@ -246,11 +285,17 @@
     } else {
       pnHtml += (pn.items || []).map((it) => {
         const acts = [`<a href="${esc(it.url)}" target="_blank" rel="noopener">新聞來源</a>`];
-        return `<article class="news-item">
-        <p class="t"><strong>${esc(it.time || '')}</strong> · ${esc(it.title)}</p>
-        <p class="s">${esc(it.summary || '')}</p>
-        <div class="acts">${acts.join('')}</div>
-      </article>`;
+        return `<details class="news-item fold">
+        <summary class="fold-sum news-sum">
+          <span class="news-time">${esc(it.time || '')}</span>
+          <span class="fold-prev news-title">${esc(it.title)}</span>
+          <span class="fold-caret" aria-hidden="true"></span>
+        </summary>
+        <div class="fold-body">
+          <p class="s">${esc(it.summary || '')}</p>
+          <div class="acts">${acts.join('')}</div>
+        </div>
+      </details>`;
       }).join('');
       if (pnSt.verified) pnHtml += `<p class="note">來源：PANews RSS（type=NEWS）。${esc(pnSt.verified)}。</p>`;
     }
@@ -263,18 +308,23 @@
       $('btaList').innerHTML = '<p class="err">BigTechAlert 未有帖，或者抓取未齊。</p>';
       return;
     }
-    $('btaList').innerHTML = posts.map((p) => `<article class="post">
-      <div class="who"><span>@BigTechAlert</span><span>${esc(fmtTime(p.created_at))}</span></div>
-      <div class="txt">${esc((p.text || '').slice(0, 280))}${(p.text || '').length > 280 ? '…' : ''}</div>
-      <p style="margin:6px 0 0"><a href="${esc(p.url)}" target="_blank" rel="noopener">打開 X</a></p>
-    </article>`).join('');
+    $('btaList').innerHTML = posts.map((p) => `<details class="post fold">
+      <summary class="fold-sum">
+        <span class="fold-who">@BigTechAlert</span>
+        <span class="fold-prev">${esc(previewText(p.text))}</span>
+        <span class="fold-time">${esc(fmtShort(p.created_at))}</span>
+        <span class="fold-caret" aria-hidden="true"></span>
+      </summary>
+      <div class="fold-body">
+        <div class="txt">${esc((p.text || '').slice(0, 280))}${(p.text || '').length > 280 ? '…' : ''}</div>
+        <p style="margin:6px 0 0"><a href="${esc(p.url)}" target="_blank" rel="noopener">打開 X</a></p>
+      </div>
+    </details>`).join('');
   }
 
   function render(data) {
     snapshot = data;
-    $('disclaimer').textContent = data.disclaimer || $('disclaimer').textContent;
     $('metaLine').textContent = `更新：${data.generatedAtLocal || fmtTime(data.generatedAt)} · 混合池 ${(data.roster?.core || []).length} 人`;
-    $('ruleText').textContent = data.rule || '';
     renderCoverage(data.coverage || {});
     renderWindows(data.windows || {});
     renderLevels(data.priceLevels || {});
