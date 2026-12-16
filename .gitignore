@@ -1,0 +1,9 @@
+node_modules/
+shots/
+data/latest.before-*.json
+data/posts-raw.before-backfill.json
+data/page-extra-*.json
+data/*-web.md
+data/pn-flash-raw.html
+data/pn-nuxt-sample.json
+scripts/__pycache__/

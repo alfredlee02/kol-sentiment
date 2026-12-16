@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0f">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="KOL情緒">
+  <meta name="description" content="豬髀 KOL 情緒：帖文語氣比例，唔係倉位建議">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <title>豬髀 KOL 情緒</title>
+  <link rel="stylesheet" href="styles.css?v=0.1.5">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="top">
+      <div class="brand">
+        <h1>豬髀 KOL 情緒</h1>
+        <span class="ver">v0.1.5</span>
+      </div>
+      <p class="disclaimer" id="disclaimer">情緒只係帖文語氣，唔係倉位，亦唔係買賣建議。</p>
+      <p class="meta" id="metaLine">載入緊…</p>
+    </header>
+
+    <section class="card" id="failCard" hidden>
+      <h2>載入失敗</h2>
+      <p id="failMsg">讀唔到自己最新一份資料。唔會用舊資料頂住。</p>
+    </section>
+
+    <section class="card" id="coverageCard" hidden>
+      <h2>覆蓋</h2>
+      <p class="cov-summary" id="covSummary"></p>
+      <ul class="cov-list" id="covList"></ul>
+    </section>
+
+    <section class="card" id="ratioCard" hidden>
+      <h2>語氣比例</h2>
+      <div class="windows" id="windows"></div>
+      <p class="rule" id="ruleText"></p>
+    </section>
+
+    <section class="card" id="postsCard" hidden>
+      <h2>原帖</h2>
+      <div class="filters" id="sentFilters">
+        <button type="button" data-sent="all" class="on">全部</button>
+        <button type="button" data-sent="bullish">偏多</button>
+        <button type="button" data-sent="bearish">偏空</button>
+        <button type="button" data-sent="neutral">中性</button>
+      </div>
+      <div class="post-list" id="postList"></div>
+    </section>
+
+    <section class="card" id="newsCard" hidden>
+      <h2>重點新聞</h2>
+      <div class="news-src" id="newsBlockbeats"></div>
+      <div class="news-src" id="newsPanews"></div>
+    </section>
+
+    <section class="card" id="btaCard" hidden>
+      <h2>Big Tech Alert</h2>
+      <p class="note">獨立一欄，唔混入 BTC 情緒。</p>
+      <div class="post-list" id="btaList"></div>
+    </section>
+
+    <footer class="foot">
+      <p>個人工具 · 自己抓 · 自己存 · 一日一輪</p>
+    </footer>
+  </div>
+  <script src="app.js?v=0.1.5"></script>
+</body>
+</html>

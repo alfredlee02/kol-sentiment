@@ -1,0 +1,15 @@
+import { chromium } from 'playwright-core';
+const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', headless: true, args: ['--no-sandbox','--disable-gpu'] });
+const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+const page = await ctx.newPage();
+page.on('pageerror', e => console.log('PAGEERROR', e.message));
+await page.goto('http://127.0.0.1:8899/?r=' + Date.now(), { waitUntil: 'networkidle' });
+await page.waitForSelector('#ratioCard:not([hidden])');
+await page.screenshot({ path: 'shots/v015-top-390.png' });
+console.log('ver', await page.locator('.ver').innerText());
+await page.locator('#newsCard').scrollIntoViewIfNeeded();
+await page.waitForTimeout(300);
+await page.screenshot({ path: 'shots/v015-news-390.png' });
+const newsText = await page.locator('#newsCard').innerText();
+console.log('news has 相關:', newsText.includes('相關'), 'source links:', (newsText.match(/新聞來源/g)||[]).length);
+await browser.close();

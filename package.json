@@ -1,0 +1,13 @@
+{
+  "name": "kol-sentiment",
+  "version": "1.0.0",
+  "description": "個人用 PWA：KOL 帖文語氣比例（唔係倉位／買賣建議）。",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

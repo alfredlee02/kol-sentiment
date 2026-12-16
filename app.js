@@ -1,0 +1,183 @@
+(() => {
+  // 相關 X 連結暫緩：唔喺畫面顯示，只留「新聞來源」。
+  const DATA_URL = './data/latest.json';
+  let snapshot = null;
+  let sentFilter = 'all';
+
+  const $ = (id) => document.getElementById(id);
+
+  function esc(s) {
+    return String(s ?? '').replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[c]);
+  }
+
+  function fmtTime(iso) {
+    if (!iso) return '—';
+    try {
+      const d = new Date(iso);
+      return new Intl.DateTimeFormat('zh-HK', {
+        timeZone: 'Asia/Shanghai',
+        month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false
+      }).format(d) + ' Asia/Shanghai';
+    } catch { return iso; }
+  }
+
+  function showFail(msg) {
+    $('failCard').hidden = false;
+    $('failMsg').textContent = msg || '讀唔到自己最新一份資料。唔會用舊資料頂住。';
+    ['coverageCard','ratioCard','postsCard','newsCard','btaCard'].forEach((id) => {
+      $(id).hidden = true;
+    });
+    $('metaLine').textContent = '載入失敗';
+  }
+
+  function renderWindows(windows) {
+    const order = [['24h', '短線 · 近 24 小時'], ['7d', '中線 · 近 7 日'], ['14d', '長線 · 近 14 日']];
+    $('windows').innerHTML = order.map(([k, label]) => {
+      const w = windows[k] || {};
+      const total = w.total || 0;
+      const bp = w.bullishPct || 0, ep = w.bearishPct || 0, np = w.neutralPct || 0;
+      return `<div class="win">
+        <div class="win-head"><strong>${esc(label)}</strong><span>${total} 條</span></div>
+        <div class="bar" aria-hidden="true">
+          <i class="b" style="width:${bp}%"></i>
+          <i class="e" style="width:${ep}%"></i>
+          <i class="n" style="width:${np}%"></i>
+        </div>
+        <div class="legend">
+          <span>偏多 <b class="bull">${bp}%</b>（${w.bullish || 0}）</span>
+          <span>偏空 <b class="bear">${ep}%</b>（${w.bearish || 0}）</span>
+          <span>中性 <b class="neu">${np}%</b>（${w.neutral || 0}）</span>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  function renderCoverage(cov) {
+    $('covSummary').textContent =
+      `近 14 日齊全：${cov.accountsComplete14d}/${cov.accountsTotal} 個帳戶 · 有資料：${cov.accountsFetched}/${cov.accountsTotal}`;
+    $('covList').innerHTML = (cov.accounts || []).map((a) => {
+      const cls = a.complete14d ? 'ok' : 'bad';
+      const mark = a.complete14d ? '齊' : '未齊';
+      return `<li><span>@${esc(a.username)} · ${a.count} 條 · 最舊約 ${a.oldestAgeDays ?? '—'} 日</span>
+        <span class="${cls}">${mark}</span></li>`;
+    }).join('');
+  }
+
+  function renderPosts(posts) {
+    const list = (posts || []).filter((p) => sentFilter === 'all' || p.sentiment === sentFilter).slice(0, 80);
+    if (!list.length) {
+      $('postList').innerHTML = '<p class="note">呢個篩選暫時冇帖。</p>';
+      return;
+    }
+    $('postList').innerHTML = list.map((p) => `<article class="post">
+      <div class="who">
+        <span>@${esc(p.username)} <span class="tag ${esc(p.sentiment)}">${
+          p.sentiment === 'bullish' ? '偏多' : p.sentiment === 'bearish' ? '偏空' : '中性'
+        }</span></span>
+        <span>${esc(fmtTime(p.created_at))}</span>
+      </div>
+      <div class="txt">${esc((p.text || '').slice(0, 360))}${(p.text || '').length > 360 ? '…' : ''}</div>
+      <p style="margin:6px 0 0"><a href="${esc(p.url)}" target="_blank" rel="noopener">打開 X</a></p>
+    </article>`).join('');
+  }
+
+  function renderNews(news) {
+    const bb = news.blockbeats || {};
+    const pn = news.panews || {};
+    const bbSt = bb.status || {};
+    const pnSt = pn.status || {};
+
+    let bbHtml = `<h3>BlockBeats</h3>`;
+    if (!bbSt.ok) {
+      bbHtml += `<p class="err">${esc(bbSt.error || 'BlockBeats 載入失敗')}</p>
+        <p><a class="pill-link" href="${esc(bbSt.sourceUrl || 'https://www.theblockbeats.info/newsflash')}" target="_blank" rel="noopener">去 BlockBeats</a></p>`;
+    } else {
+      bbHtml += (bb.items || []).map((it) => {
+        const acts = [`<a href="${esc(it.url)}" target="_blank" rel="noopener">新聞來源</a>`];
+        return `<article class="news-item">
+          <p class="t"><strong>${esc(it.time || '')}</strong> · ${esc(it.title)}</p>
+          <p class="s">${esc(it.summary || '')}</p>
+          <div class="acts">${acts.join('')}</div>
+        </article>`;
+      }).join('');
+    }
+    $('newsBlockbeats').innerHTML = bbHtml;
+
+    let pnHtml = `<h3>PANews 快訊</h3>`;
+    if (!pnSt.ok) {
+      pnHtml += `<p class="err">${esc(pnSt.error || 'PANews 快訊載入失敗')}</p>
+        <p><a class="pill-link" href="${esc(pnSt.sourceUrl || 'https://www.panewslab.com/zh/newsflash')}" target="_blank" rel="noopener">去 PANews 快訊</a></p>`;
+    } else {
+      pnHtml += (pn.items || []).map((it) => {
+        const acts = [`<a href="${esc(it.url)}" target="_blank" rel="noopener">新聞來源</a>`];
+        return `<article class="news-item">
+        <p class="t"><strong>${esc(it.time || '')}</strong> · ${esc(it.title)}</p>
+        <p class="s">${esc(it.summary || '')}</p>
+        <div class="acts">${acts.join('')}</div>
+      </article>`;
+      }).join('');
+      if (pnSt.verified) pnHtml += `<p class="note">來源：PANews RSS（type=NEWS）。${esc(pnSt.verified)}。</p>`;
+    }
+    $('newsPanews').innerHTML = pnHtml;
+  }
+
+  function renderBta(bta) {
+    const posts = (bta.posts || []).slice(0, 20);
+    if (!posts.length) {
+      $('btaList').innerHTML = '<p class="err">BigTechAlert 未有帖，或者抓取未齊。</p>';
+      return;
+    }
+    $('btaList').innerHTML = posts.map((p) => `<article class="post">
+      <div class="who"><span>@BigTechAlert</span><span>${esc(fmtTime(p.created_at))}</span></div>
+      <div class="txt">${esc((p.text || '').slice(0, 280))}${(p.text || '').length > 280 ? '…' : ''}</div>
+      <p style="margin:6px 0 0"><a href="${esc(p.url)}" target="_blank" rel="noopener">打開 X</a></p>
+    </article>`).join('');
+  }
+
+  function render(data) {
+    snapshot = data;
+    $('disclaimer').textContent = data.disclaimer || $('disclaimer').textContent;
+    $('metaLine').textContent = `更新：${data.generatedAtLocal || fmtTime(data.generatedAt)} · 混合池 ${(data.roster?.core || []).length} 人`;
+    $('ruleText').textContent = data.rule || '';
+    renderCoverage(data.coverage || {});
+    if (data.coverage && data.coverage.incompleteNote) {
+      $('covSummary').textContent += ' · ' + data.coverage.incompleteNote;
+    }
+    renderWindows(data.windows || {});
+    renderPosts(data.posts || []);
+    renderNews(data.news || {});
+    renderBta(data.bigTechAlert || {});
+    ['failCard'].forEach((id) => { $(id).hidden = true; });
+    ['coverageCard','ratioCard','postsCard','newsCard','btaCard'].forEach((id) => { $(id).hidden = false; });
+  }
+
+  $('sentFilters').addEventListener('click', (ev) => {
+    const btn = ev.target.closest('button[data-sent]');
+    if (!btn || !snapshot) return;
+    sentFilter = btn.getAttribute('data-sent');
+    [...$('sentFilters').querySelectorAll('button')].forEach((b) => b.classList.toggle('on', b === btn));
+    renderPosts(snapshot.posts || []);
+  });
+
+  async function load() {
+    try {
+      const res = await fetch(DATA_URL, { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      if (!data || !data.windows || !Array.isArray(data.posts)) {
+        throw new Error('資料格式唔正確');
+      }
+      render(data);
+    } catch (err) {
+      console.error(err);
+      showFail('讀唔到 data/latest.json（' + (err && err.message ? err.message : '錯誤') + '）。唔會用舊資料頂住。');
+    }
+  }
+
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+  load();
+})();
