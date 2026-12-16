@@ -91,7 +91,7 @@
         </div>`;
       }).join('');
       const summaryLabel = `${g.priceLabel}：${g.items.length} 次，撳開睇明細`;
-      return `<details class="ladder-row" data-price="${esc(g.priceLabel)}">
+      return `<details class="ladder-row" data-price="${esc(g.priceLabel)}" data-value="${esc(g.price)}">
         <summary aria-label="${esc(summaryLabel)}">
           <span class="ladder-price">${esc(g.priceLabel)}</span>
           <span class="ladder-line" aria-hidden="true"></span>
@@ -101,6 +101,72 @@
         <div class="ladder-detail">${details}</div>
       </details>`;
     }).join('');
+  }
+
+
+  // BTC 現價：瀏覽器自己向公開市場 API 攞（Coinbase BTC-USD 現貨），唔讀其他專案資料。
+  const SPOT_URL = 'https://api.coinbase.com/v2/prices/BTC-USD/spot';
+  const SPOT_REFRESH_MS = 60 * 1000;
+  let spotTimer = null;
+  let spotSeq = 0;
+
+  function fmtSpot(v) {
+    if (v >= 1000) {
+      const k = v / 1000;
+      if (Math.abs(k - Math.round(k)) < 0.0005) return Math.round(k) + 'K';
+      return k.toFixed(3).replace(/0+$/, '').replace(/\.$/, '') + 'K';
+    }
+    return String(Math.round(v * 100) / 100);
+  }
+
+  function clearSpotRow() {
+    document.querySelectorAll('#levelLadder .ladder-now').forEach((el) => el.remove());
+  }
+
+  function placeSpot(price) {
+    const ladder = $('levelLadder');
+    clearSpotRow();
+    const row = document.createElement('div');
+    row.className = 'ladder-now';
+    row.dataset.value = String(price);
+    row.setAttribute('aria-label', 'BTC 現價 ' + price + ' 美元');
+    row.innerHTML = '<span class="now-price">' + esc(fmtSpot(price)) + '</span>' +
+      '<span class="now-line" aria-hidden="true"></span>' +
+      '<span class="now-label">現價</span>' +
+      '<span class="now-src">Coinbase BTC-USD · ' + esc(price) + '</span>';
+    const rows = [...ladder.querySelectorAll('.ladder-row')];
+    // 價位由高至低；現價 >= 某 KOL 價位就放喺嗰行上面（相等都係貼住嗰行，唔合併）
+    const before = rows.find((r) => price >= Number(r.dataset.value));
+    if (before) ladder.insertBefore(row, before);
+    else ladder.appendChild(row);
+    $('spotNote').hidden = true;
+  }
+
+  function spotFailed() {
+    clearSpotRow();
+    $('spotNote').hidden = false;
+  }
+
+  async function fetchSpot() {
+    const seq = ++spotSeq;
+    try {
+      const res = await fetch(SPOT_URL + '?_=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const j = await res.json();
+      const price = Number(j && j.data && j.data.amount);
+      if (!Number.isFinite(price) || price <= 0) throw new Error('現價格式唔正確');
+      if (seq !== spotSeq) return;
+      placeSpot(price);
+    } catch (err) {
+      if (seq !== spotSeq) return;
+      console.warn('spot', err);
+      spotFailed();
+    }
+  }
+
+  function startSpot() {
+    fetchSpot();
+    if (!spotTimer) spotTimer = setInterval(fetchSpot, SPOT_REFRESH_MS);
   }
 
   function renderWindows(windows) {
@@ -218,6 +284,7 @@
     }
     renderWindows(data.windows || {});
     renderLevels(data.priceLevels || {});
+    startSpot();
     renderPosts(data.posts || []);
     renderNews(data.news || {});
     renderBta(data.bigTechAlert || {});

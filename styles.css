@@ -136,3 +136,19 @@ html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
   color: var(--muted, #9aa3b2);
   font-size: 0.72rem;
 }
+
+.ladder-now {
+  display: grid; grid-template-columns: 52px 1fr auto; gap: 8px; align-items: center;
+  min-height: 40px; padding: 6px 10px;
+  background: transparent; border: 1px dashed rgba(232,234,239,.35); border-radius: 10px;
+}
+.ladder-now .now-price {
+  font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.86rem; color: var(--text);
+}
+.ladder-now .now-line { height: 2px; border-radius: 2px; background: var(--text); opacity: .85; margin-left: 18px; }
+.ladder-now .now-label {
+  font-size: 0.74rem; font-weight: 650; color: var(--bg); background: var(--text);
+  border-radius: 999px; padding: 1px 8px;
+}
+.ladder-now .now-src { display: none; }
+.spot-fail { color: var(--warn); }

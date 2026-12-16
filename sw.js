@@ -1,9 +1,9 @@
-const CACHE = 'kol-sentiment-v0.1.7';
+const CACHE = 'kol-sentiment-v0.1.8';
 const ASSETS = [
   './',
   './index.html',
-  './styles.css?v=0.1.7',
-  './app.js?v=0.1.7',
+  './styles.css?v=0.1.8',
+  './app.js?v=0.1.8',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -27,6 +27,9 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET') return;
+
+  // BTC 現價：跨網域請求唔經 sw，唔 cache，唔會攞舊價頂住
+  if (url.origin !== self.location.origin) return;
 
   // Always network-first for data snapshot — never silently serve stale sentiment
   if (url.pathname.includes('/data/latest.json') || url.pathname.endsWith('/data/latest.json')) {
