@@ -49,8 +49,7 @@
       return;
     }
     $('levelsSummary').innerHTML = ROLE_ORDER.map((r) =>
-      `<span class="lg role-${r}"><i></i>${ROLE_ZH[r]}</span>`).join('') +
-      `<span class="lg-hint">點上數字＝同一條帖嘅先後</span>`;
+      `<span class="lg role-${r}"><i></i>${ROLE_ZH[r]}</span>`).join('');
 
     // Group by price high→low (marks already sorted)
     const groups = [];
@@ -65,24 +64,16 @@
       map.get(key).items.push(m);
     }
 
-    const postCounts = new Map();
-    for (const m of marks) {
-      postCounts.set(m.postId, (postCounts.get(m.postId) || 0) + 1);
-    }
-    const stepOf = (m) => ((postCounts.get(m.postId) || 0) > 1 ? (m.orderInPost || 0) + 1 : null);
-
     $('levelLadder').innerHTML = groups.map((g) => {
       const dots = g.items.map((m) => {
-        const st = stepOf(m);
         const role = ROLE_ZH[m.role] || m.role;
-        return `<span class="dot role-${esc(m.role)}" data-role="${esc(m.role)}" title="@${esc(m.username)} ${esc(role)}" aria-label="@${esc(m.username)} ${esc(role)}${st ? ' 第' + st + '個' : ''}">${st ?? ''}</span>`;
+        return `<span class="dot role-${esc(m.role)}" data-role="${esc(m.role)}" title="@${esc(m.username)} ${esc(role)}" aria-label="@${esc(m.username)} ${esc(role)}"></span>`;
       }).join('');
       const details = g.items.map((m) => {
-        const st = stepOf(m);
         const role = ROLE_ZH[m.role] || m.role;
         return `<div class="lv-item">
           <div class="lv-head">
-            ${st ? `<span class="step">${st}</span>` : ''}<i class="dot-sm role-${esc(m.role)}"></i>
+            <i class="dot-sm role-${esc(m.role)}"></i>
             <span class="who">@${esc(m.username)}</span>
             <span class="role role-${esc(m.role)}">${esc(role)}</span>
             <a class="lv-link" href="${esc(m.url)}" target="_blank" rel="noopener">原帖</a>
