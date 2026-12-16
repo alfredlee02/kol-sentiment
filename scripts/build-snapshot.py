@@ -16,10 +16,20 @@ NOW = datetime.now(timezone.utc)
 TZ8 = timezone(timedelta(hours=8))
 
 KOL_HANDLES = [
+    # core original 10
     "saylor", "100trillionUSD", "AshCrypto", "LLuciano_BTC", "MMCrypto",
     "cryptorover", "carlmoon", "danheld", "CryptoCapo_", "CryptoHayes",
+    # expansion merged into same mixed pool (reviewed 2026-12-17)
+    "elliotrades", "CryptoMichNL", "davidgokhshtein", "DonAlt", "CryptoTony__",
+    "rektcapital", "Trader_XO", "TechDev_52", "ki_young_ju", "MerlijnTrader",
+    "cburniske", "TedPillows", "Anbessa100", "TheBTCTherapist", "TheRealPlanC",
+    "jasonpizzino", "CryptoJelleNL", "blknoiz06", "KoroushAK", "IvanOnTech",
 ]
-JOINED_AT = "2026-12-16T00:00:00+08:00"
+CORE_HANDLES = KOL_HANDLES[:10]
+EXPANSION_HANDLES = KOL_HANDLES[10:]
+JOINED_AT_CORE = "2026-12-16T00:00:00+08:00"
+JOINED_AT_EXPANSION = "2026-12-17T00:00:00+08:00"
+JOINED_AT = JOINED_AT_CORE  # fallback
 
 BULL = [
     r"\bbullish\b", r"\bbull\b", r"\bbuy\b", r"\bbuying\b", r"\baccumulate\b", r"\baccumulation\b",
@@ -65,23 +75,31 @@ raw = json.loads((DATA / "posts-raw.json").read_text())
 users_raw = json.loads((DATA / "users-raw.json").read_text())
 user_meta = {u["username"]: u for u in users_raw.get("data") or []}
 
-# Roster
+# Roster — all 30 in same mixed pool (core list drives ratios); expansion mirrors the 20 for schema
 roster = []
+expansion = []
 for h in KOL_HANDLES:
     u = user_meta.get(h) or {}
-    roster.append({
+    is_exp = h in EXPANSION_HANDLES
+    entry = {
         "username": h,
         "name": u.get("name") or h,
         "id": u.get("id"),
         "followers": (u.get("public_metrics") or {}).get("followers_count"),
         "avatar": u.get("profile_image_url"),
-        "joinedAt": JOINED_AT,
+        "joinedAt": JOINED_AT_EXPANSION if is_exp else JOINED_AT_CORE,
         "reviewed": True,
-        "reviewedNote": "2026-12-16 抽近期原創帖，確認有講大市睇法",
-        "pool": "core",
-    })
-# expansion empty but schema ready
-expansion = []
+        "reviewedNote": (
+            "2026-12-17 審核後加入混合池（質素優先；SatoshiFlipper/DylanLeClair 已換走）"
+            if is_exp else
+            "2026-12-16 抽近期原創帖，確認有講大市睇法"
+        ),
+        "pool": "expansion" if is_exp else "core",
+    }
+    # UI counts roster.core length → keep all 30 in core for mixed-pool display
+    roster.append({**entry, "pool": "core"})
+    if is_exp:
+        expansion.append(entry)
 
 # Posts for KOL pool only
 kol_posts = []
@@ -289,7 +307,7 @@ snapshot = {
     "roster": {
         "core": roster,
         "expansion": expansion,
-        "note": "之後加入嘅 KOL 要先審查近期帖文，確認有質素、會講大市，先加入同一個混合池。",
+        "note": "混合池 30 人（原本 10 + 2026-12-17 擴充 20）。之後新 KOL 仍要先審查近期帖文，確認有質素、會講大市，先加入同一個混合池。唔收 SatoshiFlipper / DylanLeClair / Eljaboom。",
     },
     "coverage": {
         "accountsTotal": len(KOL_HANDLES),

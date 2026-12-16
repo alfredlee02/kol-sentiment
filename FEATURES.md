@@ -1,8 +1,8 @@
 # 豬髀 KOL 情緒 · 功能清單（v0.1.13）
 
 ## 已上線
-- 混合池第一批 10 個已審查 KOL；擴充名單結構已預留（空），記錄加入日期同已審查
-- 近 14 日覆蓋：10/10 個帳戶齊。v0.1.12 收成一行，移到頁底 BigTechAlert 下面；明細撳先打開。未齊就寫實際覆蓋，例如近 14 日 8/10
+- 混合池 30 個已審查 KOL（原本 10 + 2026-12-17 擴充 20：elliotrades、CryptoMichNL、davidgokhshtein、DonAlt、CryptoTony__、rektcapital、Trader_XO、TechDev_52、ki_young_ju、MerlijnTrader、cburniske、TedPillows、Anbessa100、TheBTCTherapist、TheRealPlanC、jasonpizzino、CryptoJelleNL、blknoiz06、KoroushAK、IvanOnTech）。SatoshiFlipper／DylanLeClair／Eljaboom 唔入池。擴充名單欄位保留作記錄
+- 近 14 日覆蓋：30/30 個帳戶齊。v0.1.12 收成一行，移到頁底 BigTechAlert 下面；明細撳先打開。未齊就寫實際覆蓋，例如近 14 日 8/10
 - 近 24h / 7d / 14d 帖文語氣比例（偏多／偏空／中性），分類規則 rule-v6（v0.1.13 起唔再喺頁面顯示，分類冇改）
 - **KOL 講過嘅價位**（v0.1.6）：另欄價格梯，只標帖文寫明嘅 BTC 目標／支撐／壓力／條件位，連原帖；保留帖內先後，唔壓成多空
 - 價位梯圖像化（v0.1.7）：每個價位一行，改用色點（藍目標／綠支撐／紅壓力／黃條件位），點數＝講過次數；撳一行展開帳號、原句同原帖；上面說明收成一行＋一行色點圖例。語氣、覆蓋、原帖、新聞未改
@@ -22,8 +22,8 @@
 
 ## 已承諾未做
 - 圖像化第 2 項（每人語氣細比例條）未做；用戶覺得唔係太重要
-- 一日一輪自動收集
-- 擴充池加入新／hit KOL 嘅審查流程（推上網後先做）
+- 每 3 小時增量收集（增量狀態 data/incremental-state.json；routine 未開）
+- 擴充池再加新／hit KOL 嘅審查流程
 - BigTechAlert 補齊近 14 日（暫唔郁）
 - 語氣規則仍有可疑：反諷、圖片／影片帖、轉述他人睇法、問句
 - 價位抽取：圖入面先有嘅標唔到；跨句「嗰啲位」指代、純即時報價、其他資產價會刻意唔標，可能漏抽
