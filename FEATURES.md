@@ -3,7 +3,8 @@
 ## 已上線
 - 混合池 41 個已審查 KOL（原本 10 + 2026-12-17 擴充 20：elliotrades、CryptoMichNL、davidgokhshtein、DonAlt、CryptoTony__、rektcapital、Trader_XO、TechDev_52、ki_young_ju、MerlijnTrader、cburniske、TedPillows、Anbessa100、TheBTCTherapist、TheRealPlanC、jasonpizzino、CryptoJelleNL、blknoiz06、KoroushAK、IvanOnTech）。SatoshiFlipper／DylanLeClair／Eljaboom 唔入池。擴充名單欄位保留作記錄
 - 2026-12-17 再擴充 11 個（審查時內容仍然貼大市）：EmperorBTC、DaanCrypto、Nebraskangooner、KillaXBT、therationalroot、CryptoBullet1、Crypto_Ed_NL、CrypNuevo、TraderMercury、Crypto_Scient、sminston_with。新帳號由 kol-sentiment 自己讀各自 timeline 補近 14 日原創（轉推、回覆唔計）
-- 近 14 日覆蓋：41/41 個帳戶齊。v0.1.12 收成一行，移到頁底 BigTechAlert 下面；明細撳先打開。未齊就寫實際覆蓋，例如近 14 日 8/10
+- 2026-12-17 再加 3 個（用戶提供參考帳號）：Bitebishuqin、crypto_punkX、CryptoFenggebtc。新帳號由 kol-sentiment 自己讀各自 timeline 補近 14 日原創（轉推、回覆他人唔計；引用帖同自己串文回覆照現有做法）。TheBonnieChang、Bitkolbot 唔入池
+- 近 14 日覆蓋：44/44 個帳戶齊。v0.1.12 收成一行，移到頁底 BigTechAlert 下面；明細撳先打開。未齊就寫實際覆蓋，例如近 14 日 8/10
 - 近 24h / 7d / 14d 帖文語氣比例（偏多／偏空／中性），分類規則 rule-v6（v0.1.13 起唔再喺頁面顯示，分類冇改）
 - **KOL 講過嘅價位**（v0.1.6）：另欄價格梯，只標帖文寫明嘅 BTC 目標／支撐／壓力／條件位，連原帖；保留帖內先後，唔壓成多空
 - 價位梯圖像化（v0.1.7）：每個價位一行，改用色點（藍目標／綠支撐／紅壓力／黃條件位），點數＝講過次數；撳一行展開帳號、原句同原帖；上面說明收成一行＋一行色點圖例。語氣、覆蓋、原帖、新聞未改

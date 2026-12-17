@@ -1,8 +1,8 @@
 {
   "version": "0.1.6",
   "title": "豬髀 KOL 情緒",
-  "generatedAt": "2026-12-17T00:40:09.526438+00:00",
-  "generatedAtLocal": "2026-12-17 08:40:09 Asia/Shanghai",
+  "generatedAt": "2026-12-17T02:55:14.507920+00:00",
+  "generatedAtLocal": "2026-12-17 10:55:14 Asia/Shanghai",
   "disclaimer": "情緒只係帖文語氣，唔係倉位，亦唔係買賣建議。",
   "rule": "分類規則 rule-v6（可重現、唔係預測）：以 rule-v2 偏多／偏空短語規則做底，每條規則最多計 1 分。再加修正：推廣帖中性；只講股票、黃金、白銀、石油等其他資產而冇提 BTC／crypto 嘅帖中性；死亡交叉本身唔當偏空，帖文明講上次之後大升先當偏多；空頭爆倉唔當偏空；「bottom」只出現喺問句而作者冇表態，唔計偏多；「stop panic selling」唔當偏空；「not turning bearish」唔當偏空；反諷（例如叫咗 rally 但結果係 clearance sale）按實際語氣；圖片帖文字冇方向就保持中性，唔估圖。補充短語例如 still early、next leg up、going higher、green weekly close、dropped below the rainbow chart。偏多分多過偏空分→偏多，相反→偏空，同分或冇命中→中性。v4 再處理：否定（not turning bearish）、條件句跌穿、叫人唔好恐慌賣、反駁歸零恐慌、底部接近／底部訊號、rally 問句、描述他人空倉、週期買賣講法、熊市完結。v5 再處理：崩跌講成機會、長期入場機會、最差就快過去、底部歷史描述加問句、bullish 講創新或監管、Fear & Greed 同歷史 bottom 比較、What if 假設問句、ETF 流出但期待買盤回歸、市佔率帖、只講 SpaceX 等其他資產、作者講熊市就快完、交易社群推廣、交易更新講利潤、作者唔認同恐慌賣。只反映帖文語氣，唔係倉位，亦唔係買賣建議。",
   "xCalls": {
@@ -469,6 +469,39 @@
         "reviewed": true,
         "reviewedNote": "2026-12-17 審查：內容仍然貼大市，加入混合池",
         "pool": "core"
+      },
+      {
+        "username": "Bitebishuqin",
+        "name": "舒琴分析",
+        "id": "1721069666628726784",
+        "followers": 24080,
+        "avatar": "https://pbs.twimg.com/profile_images/1721069749696954368/inl5fqey_normal.jpg",
+        "joinedAt": "2026-12-17T11:00:00+08:00",
+        "reviewed": true,
+        "reviewedNote": "2026-12-17 用戶提供參考帳號，加入混合池",
+        "pool": "core"
+      },
+      {
+        "username": "crypto_punkX",
+        "name": "加密龐克Cryptopunks",
+        "id": "1898008327877279745",
+        "followers": 19855,
+        "avatar": "https://pbs.twimg.com/profile_images/1898008475994931205/fPfWTHzr_normal.jpg",
+        "joinedAt": "2026-12-17T11:00:00+08:00",
+        "reviewed": true,
+        "reviewedNote": "2026-12-17 用戶提供參考帳號，加入混合池",
+        "pool": "core"
+      },
+      {
+        "username": "CryptoFenggebtc",
+        "name": "比特币峰哥",
+        "id": "1629625225376661504",
+        "followers": 4464,
+        "avatar": "https://pbs.twimg.com/profile_images/2069235841055313920/-PadFxDL_normal.jpg",
+        "joinedAt": "2026-12-17T11:00:00+08:00",
+        "reviewed": true,
+        "reviewedNote": "2026-12-17 用戶提供參考帳號，加入混合池",
+        "pool": "core"
       }
     ],
     "expansion": [
@@ -693,12 +726,12 @@
         "pool": "expansion"
       }
     ],
-    "note": "混合池 41 人（原本 10 + 2026-12-17 擴充 20 + 2026-12-17 再擴充 11）。之後新 KOL 仍要先審查近期帖文，確認有質素、會講大市，先加入同一個混合池。唔收 SatoshiFlipper / DylanLeClair / Eljaboom。"
+    "note": "混合池 44 人（原本 10 + 2026-12-17 擴充 20 + 2026-12-17 再擴充 11 + 2026-12-17 再加 3）。之後新 KOL 仍要先審查近期帖文，確認有質素、會講大市，先加入同一個混合池。唔收 SatoshiFlipper / DylanLeClair / Eljaboom。"
   },
   "coverage": {
-    "accountsTotal": 41,
-    "accountsComplete14d": 41,
-    "accountsFetched": 41,
+    "accountsTotal": 44,
+    "accountsComplete14d": 44,
+    "accountsFetched": 44,
     "accounts": [
       {
         "username": "saylor",
@@ -1068,6 +1101,33 @@
         "hasMore": false,
         "oldest": "2026-12-03T00:15:48.000Z",
         "newest": "2026-12-16T15:24:09.000Z"
+      },
+      {
+        "username": "Bitebishuqin",
+        "count": 22,
+        "oldestAgeDays": 13.8,
+        "complete14d": true,
+        "hasMore": false,
+        "oldest": "2026-12-03T07:26:25.000Z",
+        "newest": "2026-12-15T10:52:11.000Z"
+      },
+      {
+        "username": "crypto_punkX",
+        "count": 27,
+        "oldestAgeDays": 13.8,
+        "complete14d": true,
+        "hasMore": false,
+        "oldest": "2026-12-03T07:34:23.000Z",
+        "newest": "2026-12-16T13:46:03.000Z"
+      },
+      {
+        "username": "CryptoFenggebtc",
+        "count": 33,
+        "oldestAgeDays": 14.0,
+        "complete14d": true,
+        "hasMore": false,
+        "oldest": "2026-12-03T03:05:15.000Z",
+        "newest": "2026-12-17T02:14:45.000Z"
       }
     ],
     "incompleteNote": "齊 = 已讀到近 14 日起點，或者 API 冇下一頁。未齊就標未齊，唔假裝齊。"
@@ -1075,36 +1135,61 @@
   "windows": {
     "24h": {
       "hours": 24,
-      "total": 254,
-      "bullish": 44,
-      "bearish": 33,
-      "neutral": 177,
-      "bullishPct": 17.3,
-      "bearishPct": 13.0,
-      "neutralPct": 69.7
+      "total": 252,
+      "bullish": 43,
+      "bearish": 30,
+      "neutral": 179,
+      "bullishPct": 17.1,
+      "bearishPct": 11.9,
+      "neutralPct": 71.0
     },
     "7d": {
       "hours": 168,
-      "total": 1464,
-      "bullish": 233,
-      "bearish": 137,
-      "neutral": 1094,
+      "total": 1479,
+      "bullish": 235,
+      "bearish": 139,
+      "neutral": 1105,
       "bullishPct": 15.9,
       "bearishPct": 9.4,
       "neutralPct": 74.7
     },
     "14d": {
       "hours": 336,
-      "total": 3539,
-      "bullish": 577,
-      "bearish": 384,
-      "neutral": 2578,
-      "bullishPct": 16.3,
+      "total": 3617,
+      "bullish": 583,
+      "bearish": 396,
+      "neutral": 2638,
+      "bullishPct": 16.1,
       "bearishPct": 10.9,
-      "neutralPct": 72.8
+      "neutralPct": 72.9
     }
   },
   "posts": [
+    {
+      "id": "2133385377897734147",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-17T02:14:45.000Z",
+      "text": "昨天45000附近的空单，浮盈5%没有选择止盈，因为这笔交易的预期收益是10%。\n\n很多人盈利1%就急着出局，稍微有点波动就拿不住仓位，这样很难吃到完整的趋势行情。\n\n既然做的是趋势交易，目光就要放长远一些。\n\n目前结构依旧偏空，个人认为下方还有空间，具体看最新的布局及后续结构变化！ https://t.co/dvqv7k1Lxa",
+      "text_short": "昨天45000附近的空单，浮盈5%没有选择止盈，因为这笔交易的预期收益是10%。\n\n很多人盈利1%就急着出局，稍微有点波动就拿不住仓位，这样很难吃到完整的趋势行情。\n\n既然做的是趋势交易，目光就要放长远一些。\n\n目前结构依旧偏空，个人认为下方还有空间，具体看最新的布局及后续结构变化！ https://t.co/dvqv7k1Lxa",
+      "url": "https://x.com/CryptoFenggebtc/status/2133385377897734147",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 141,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797473685000
+    },
     {
       "id": "2133354069812998272",
       "username": "TheRealPlanC",
@@ -3686,6 +3771,31 @@
       "created_ms": 1797435420000
     },
     {
+      "id": "2133224342964330743",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-16T15:34:51.000Z",
+      "text": "会员社区最新策略已更新  \n\n跟随私信：https://t.co/8bjvgXcI1I",
+      "text_short": "会员社区最新策略已更新  \n\n跟随私信：https://t.co/8bjvgXcI1I",
+      "url": "https://x.com/CryptoFenggebtc/status/2133224342964330743",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 740,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797435291000
+    },
+    {
       "id": "2133224325486686441",
       "username": "CryptoJelleNL",
       "author_id": "787634466",
@@ -4617,6 +4727,56 @@
         ]
       },
       "created_ms": 1797429293000
+    },
+    {
+      "id": "2133196963499954328",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-16T13:46:03.000Z",
+      "text": "比特幣今日鏈上數據2026/12/16    \n\n100+ 大鯨魚買入 https://t.co/AV2GNNlcdz https://t.co/ki4NxRDK9B",
+      "text_short": "比特幣今日鏈上數據2026/12/16    \n\n100+ 大鯨魚買入 https://t.co/AV2GNNlcdz https://t.co/ki4NxRDK9B",
+      "url": "https://x.com/crypto_punkX/status/2133196963499954328",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2413,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797428763000
+    },
+    {
+      "id": "2133196800752529512",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-16T13:45:24.000Z",
+      "text": "川普旗下公司连卖5天！币安骇客大量抛售ETH中！稳定币总市值占比飙升..比特币即将进入严重超跌区域 #BTC #ETH https://t.co/GWpP84uFiZ",
+      "text_short": "川普旗下公司连卖5天！币安骇客大量抛售ETH中！稳定币总市值占比飙升..比特币即将进入严重超跌区域 #BTC #ETH https://t.co/GWpP84uFiZ",
+      "url": "https://x.com/crypto_punkX/status/2133196800752529512",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4948,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797428724000
     },
     {
       "id": "2133195946271859026",
@@ -5909,6 +6069,31 @@
         "bear": []
       },
       "created_ms": 1797418537000
+    },
+    {
+      "id": "2133153809996410897",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-16T10:54:35.000Z",
+      "text": "比特币当前价格43700，止损价格移动到开仓价！仓位拿住！ https://t.co/dvqv7k1Lxa",
+      "text_short": "比特币当前价格43700，止损价格移动到开仓价！仓位拿住！ https://t.co/dvqv7k1Lxa",
+      "url": "https://x.com/CryptoFenggebtc/status/2133153809996410897",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1387,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797418475000
     },
     {
       "id": "2133151561660436974",
@@ -7253,6 +7438,31 @@
       "created_ms": 1797393416000
     },
     {
+      "id": "2133040844827701588",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-16T03:25:42.000Z",
+      "text": "BTC 45000 附近做空\n\n止盈：39200\n\n止损：46500",
+      "text_short": "BTC 45000 附近做空\n\n止盈：39200\n\n止损：46500",
+      "url": "https://x.com/CryptoFenggebtc/status/2133040844827701588",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4695,
+        "like_count": 6,
+        "quote_count": 2,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797391542000
+    },
+    {
       "id": "2133032757483941979",
       "username": "ki_young_ju",
       "author_id": "302505363",
@@ -7303,6 +7513,31 @@
         ]
       },
       "created_ms": 1797389273000
+    },
+    {
+      "id": "2133023781530866116",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-16T02:17:53.000Z",
+      "text": "新会员群免费保持更新直到原会员群恢复",
+      "text_short": "新会员群免费保持更新直到原会员群恢复",
+      "url": "https://x.com/CryptoFenggebtc/status/2133023781530866116",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 172,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797387473000
     },
     {
       "id": "2133016883418771962",
@@ -10915,6 +11150,56 @@
       "created_ms": 1797342941000
     },
     {
+      "id": "2132835568514105701",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-15T13:50:00.000Z",
+      "text": "比特幣今日鏈上數據2026/12/15    \n\n100+ 大鯨魚賣出 https://t.co/e3dcNzRw4U https://t.co/bK5B7FXOV0",
+      "text_short": "比特幣今日鏈上數據2026/12/15    \n\n100+ 大鯨魚賣出 https://t.co/e3dcNzRw4U https://t.co/bK5B7FXOV0",
+      "url": "https://x.com/crypto_punkX/status/2132835568514105701",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4899,
+        "like_count": 16,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797342600000
+    },
+    {
+      "id": "2132835274640257105",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-15T13:48:50.000Z",
+      "text": "比特币回踩4万3弹起！接下来弹到哪？财库公司大量转移BTC..扛不住开卖了？微策略还会跌吗？ #BTC #MSTR https://t.co/85GsiAgzs9",
+      "text_short": "比特币回踩4万3弹起！接下来弹到哪？财库公司大量转移BTC..扛不住开卖了？微策略还会跌吗？ #BTC #MSTR https://t.co/85GsiAgzs9",
+      "url": "https://x.com/crypto_punkX/status/2132835274640257105",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 4789,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797342530000
+    },
+    {
       "id": "2132834818585145397",
       "username": "CryptoBullet1",
       "author_id": "1134052146800922625",
@@ -12048,6 +12333,30 @@
         ]
       },
       "created_ms": 1797332100000
+    },
+    {
+      "id": "2132790820508237850",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-15T10:52:11.000Z",
+      "text": "14万人爆仓！比特币跌完了吗？是否还会继续跌？赶紧来看看。\n\n1. 如图，短短24小时，就有14万人爆仓归零，比特币上下振幅高达10%，多军爆仓人数是空军的6倍多！那到底发生了什么，比特币还会继续跌吗？\n\n2. https://t.co/hhRUaYSVP5",
+      "text_short": "14万人爆仓！比特币跌完了吗？是否还会继续跌？赶紧来看看。\n\n1. 如图，短短24小时，就有14万人爆仓归零，比特币上下振幅高达10%，多军爆仓人数是空军的6倍多！那到底发生了什么，比特币还会继续跌吗？\n\n2. https://t.co/hhRUaYSVP5",
+      "url": "https://x.com/Bitebishuqin/status/2132790820508237850",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 6181,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797331931000
     },
     {
       "id": "2132790521211056238",
@@ -16654,6 +16963,56 @@
       "created_ms": 1797256260000
     },
     {
+      "id": "2132472441226301844",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-14T13:47:04.000Z",
+      "text": "比特幣今日鏈上數據2026/12/14      \n\n100+ 大鯨魚買入\n\n(主要異動由幣安錢包轉移導致) https://t.co/7lEOnfH9EK https://t.co/4BcHXxFaM9",
+      "text_short": "比特幣今日鏈上數據2026/12/14      \n\n100+ 大鯨魚買入\n\n(主要異動由幣安錢包轉移導致) https://t.co/7lEOnfH9EK https://t.co/4BcHXxFaM9",
+      "url": "https://x.com/crypto_punkX/status/2132472441226301844",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7622,
+        "like_count": 25,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797256024000
+    },
+    {
+      "id": "2132472167862571203",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-14T13:45:58.000Z",
+      "text": "比特币终结9连跌..恐怖历史会重复上演？专业机构投资人还在看跌吗？周期没消失只是又迟了？ #BTC #ETH https://t.co/LYoJeVQZmi",
+      "text_short": "比特币终结9连跌..恐怖历史会重复上演？专业机构投资人还在看跌吗？周期没消失只是又迟了？ #BTC #ETH https://t.co/LYoJeVQZmi",
+      "url": "https://x.com/crypto_punkX/status/2132472167862571203",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5646,
+        "like_count": 44,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797255958000
+    },
+    {
       "id": "2132471036029587795",
       "username": "KillaXBT",
       "author_id": "1835749639380779008",
@@ -17305,6 +17664,32 @@
         "bear": []
       },
       "created_ms": 1797249362000
+    },
+    {
+      "id": "2132444087810961778",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-14T11:54:24.000Z",
+      "text": "😢不太妙啊...比特币进入熬鹰行情！资金费率大幅转正，赶紧来看看。\n\n1. 如图所示。你看到了吗，BTC过往上涨的底部往往都是红色的，是负资金费率，空头猖獗，行情一旦反弹，那这些都会是燃料，不断爆空。但是现在呢？\n\n2. https://t.co/BQdmCbw7kq",
+      "text_short": "😢不太妙啊...比特币进入熬鹰行情！资金费率大幅转正，赶紧来看看。\n\n1. 如图所示。你看到了吗，BTC过往上涨的底部往往都是红色的，是负资金费率，空头猖獗，行情一旦反弹，那这些都会是燃料，不断爆空。但是现在呢？\n\n2. https://t.co/BQdmCbw7kq",
+      "url": "https://x.com/Bitebishuqin/status/2132444087810961778",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 11556,
+        "like_count": 25,
+        "quote_count": 1,
+        "reply_count": 9,
+        "retweet_count": 1
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797249264000
     },
     {
       "id": "2132443323667239401",
@@ -21743,6 +22128,32 @@
       "created_ms": 1797161723000
     },
     {
+      "id": "2132071554154475763",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-13T11:14:05.000Z",
+      "text": "比特币大涨3000点！为什么涨，还会再涨吗？赶紧来看看。\n\n1. 先说上涨原因。这次BTC上涨主要是内塔尼亚胡下台，中东紧张环节，原油再次暴跌，从80多跌到了75，通胀有望继续下降，这确实是一个实打实的利好！那之后呢，之后比特币会怎么走？\n\n2. https://t.co/pzU3k8u3Uo",
+      "text_short": "比特币大涨3000点！为什么涨，还会再涨吗？赶紧来看看。\n\n1. 先说上涨原因。这次BTC上涨主要是内塔尼亚胡下台，中东紧张环节，原油再次暴跌，从80多跌到了75，通胀有望继续下降，这确实是一个实打实的利好！那之后呢，之后比特币会怎么走？\n\n2. https://t.co/pzU3k8u3Uo",
+      "url": "https://x.com/Bitebishuqin/status/2132071554154475763",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 6275,
+        "like_count": 18,
+        "quote_count": 1,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1797160445000
+    },
+    {
       "id": "2132070126036136347",
       "username": "cryptorover",
       "author_id": "1353384573435056128",
@@ -22471,6 +22882,35 @@
         "bear": []
       },
       "created_ms": 1797134140000
+    },
+    {
+      "id": "2131954761411039576",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-13T03:29:59.000Z",
+      "text": "周末簡單聊一下，這幾天比較多朋友問到的就是【4萬到底了嗎，會不會看到3字頭的BTC？】\n\n首先短線上我們有跟大家提到，上周由恐慌盤砸出來的最低點 4 萬，他周K是爆出巨量的，那如果沒有更大的黑天鵝爆出來，短時間內可能就也很難跌到哪裡去，畢竟該砸的籌碼上周也都砸出來了\n\n那通常這種行情接下來最有可能的就是在這邊去震盪一段時間了，也就是41K~53K這一個範圍是有可能去震盪到3~6個月的，至於4萬是不是最低點，還有機會看見3字頭？這就要看接下來一路震盪過程還有沒有出現黑天鵝了\n\n進入流動性徹底枯竭的死寂區，加上我們上部影片跟大家聊到的NUPL也進入到深熊區的範圍之後，那這裡的確是有築出大底的條件，但萬一在盤整一段時間後又再出現黑天鵝，像是上一輪22年尾的FTX事件，同樣也是在死寂區+深熊區，那流動性枯竭的時候，他同樣也很脆弱，遇上黑天鵝就有可能撐不住，這種情況下就可能會摸到3字頭，所以他不是必定會出現，能預測的也不會叫黑天鵝，但你可以先做好一個計劃\n\n現在的市場確實冷，當然連續 9 周的下跌後這似乎也不太意外了，有朋友說還能堅持在這個市場的可能就剩下兩類人，第一種死磕到底相信未來發展的，第二種腳麻完全走不動的，不少的KOL也斷更或轉跑道，過往熊市可能還有不少擼毛教學，現在也全都跑 AI 中轉了，的確冷清，但過往的熊市還有一個特徵就是，當市場沒人敢再喊抄底，或聽不到太多抄底聲音的時候，那真正的底部可能就在慢慢醞釀當中了\n\n最後大家周末愉快! \n\n(永久40%手續費減免)各大交易所永久40%額外返佣綁定\nCryptopunks 返佣數據站(綁定後每日結算自動返還!)\n傳送門：https://t.co/U7yofyj6yu",
+      "text_short": "周末簡單聊一下，這幾天比較多朋友問到的就是【4萬到底了嗎，會不會看到3字頭的BTC？】\n\n首先短線上我們有跟大家提到，上周由恐慌盤砸出來的最低點 4 萬，他周K是爆出巨量的，那如果沒有更大的黑天鵝爆出來，短時間內可能就也很難跌到哪裡去，畢竟該砸的籌碼上周也都砸出來了 https://t.co/I32NrzF6TV",
+      "url": "https://x.com/crypto_punkX/status/2131954761411039576",
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 10966,
+        "like_count": 75,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 3
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1797132599000
     },
     {
       "id": "2131953794183528955",
@@ -25179,6 +25619,30 @@
       "created_ms": 1797078334000
     },
     {
+      "id": "2131726141396533629",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-12T12:21:32.000Z",
+      "text": "比特币要开始涨了？MACD金叉，阿瑟海耶斯已梭哈！赶紧来看下。\n\n1. 先说比特币。非常不容易，终于金叉了！如图所示，BTC日线MACD买盘已经逐渐超过抛压，开始金叉。那问题来了，它这次会涨到多少？\n\n2. https://t.co/qptSM2HVfc",
+      "text_short": "比特币要开始涨了？MACD金叉，阿瑟海耶斯已梭哈！赶紧来看下。\n\n1. 先说比特币。非常不容易，终于金叉了！如图所示，BTC日线MACD买盘已经逐渐超过抛压，开始金叉。那问题来了，它这次会涨到多少？\n\n2. https://t.co/qptSM2HVfc",
+      "url": "https://x.com/Bitebishuqin/status/2131726141396533629",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 9119,
+        "like_count": 18,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797078092000
+    },
+    {
       "id": "2131725952207945849",
       "username": "blknoiz06",
       "author_id": "973261472",
@@ -26277,6 +26741,30 @@
       "created_ms": 1797060189000
     },
     {
+      "id": "2131650460184625328",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-12T07:20:48.000Z",
+      "text": "🤣台积电 https://t.co/NApSH9HtOE",
+      "text_short": "🤣台积电 https://t.co/NApSH9HtOE",
+      "url": "https://x.com/Bitebishuqin/status/2131650460184625328",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 2379,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797060048000
+    },
+    {
       "id": "2131646483133026476",
       "username": "cryptorover",
       "author_id": "1353384573435056128",
@@ -26470,6 +26958,31 @@
         "bear": []
       },
       "created_ms": 1797051951000
+    },
+    {
+      "id": "2131609947905605824",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-12T04:39:49.000Z",
+      "text": "比特幣今日鏈上數據2026/12/12       \n\n100+ 大鯨魚賣出 https://t.co/MothrAOBJI https://t.co/8i8B3aHK9K",
+      "text_short": "比特幣今日鏈上數據2026/12/12       \n\n100+ 大鯨魚賣出 https://t.co/MothrAOBJI https://t.co/8i8B3aHK9K",
+      "url": "https://x.com/crypto_punkX/status/2131609947905605824",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 8091,
+        "like_count": 28,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797050389000
     },
     {
       "id": "2131590515191918823",
@@ -28360,6 +28873,33 @@
       "created_ms": 1797004543000
     },
     {
+      "id": "2131416748293583352",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-11T15:52:07.000Z",
+      "text": "之前说过，新低就退网，视频后续也会保持停更。\n\n做交易，我始终认为要有明确的观点，有自己的判断，也要承担判断错误的结果。\n\n正因为当初坚定看好牛市，才能吃到6万到8万的趋势行情。当然，市场也不会永远按照自己的预期运行，判断出现偏差，该认就认。\n\n交易本身就是一个不断试错、修正认知的过程，没有人能够吃到市场的每一段行情。\n\n以后不会再高频更新，偶尔会给一路支持我的铁粉分享一下大级别趋势和个人看法，会员服务也会照常进行。\n\n真正值得参与的趋势行情，一年也就那么几次。没有必要每天分析行情，更没有必要每天寻找交易机会。\n\n接下来会把更多的时间和精力放在交易本身，耐心等待属于自己的行情。\n\n降低表达欲，减少外界干扰，保持内心平静。\n\n感谢一路以来支持我的朋友，江湖路远，慢慢走。",
+      "text_short": "之前说过，新低就退网，视频后续也会保持停更。\n\n做交易，我始终认为要有明确的观点，有自己的判断，也要承担判断错误的结果。\n\n正因为当初坚定看好牛市，才能吃到6万到8万的趋势行情。当然，市场也不会永远按照自己的预期运行，判断出现偏差，该认就认。",
+      "url": "https://x.com/CryptoFenggebtc/status/2131416748293583352",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 6617,
+        "like_count": 29,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "lang": "zh",
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797004327000
+    },
+    {
       "id": "2131409830619263219",
       "username": "TedPillows",
       "author_id": "3222562058",
@@ -29009,6 +29549,58 @@
         "bear": []
       },
       "created_ms": 1796997375000
+    },
+    {
+      "id": "2131387549650469287",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-11T13:56:05.000Z",
+      "text": "比特幣今日鏈上數據2026/12/11       \n\n100+ 大鯨魚賣出 https://t.co/HRxfDvJXlg https://t.co/L5k1AouQLF",
+      "text_short": "比特幣今日鏈上數據2026/12/11       \n\n100+ 大鯨魚賣出 https://t.co/HRxfDvJXlg https://t.co/L5k1AouQLF",
+      "url": "https://x.com/crypto_punkX/status/2131387549650469287",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6263,
+        "like_count": 14,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796997365000
+    },
+    {
+      "id": "2131387453869281472",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-11T13:55:42.000Z",
+      "text": "比特币正式进入本轮深熊区！这将会是熊市的最后阶段？真正残忍的开始了..80%的人会在这离开！ #BTC #ETH https://t.co/VXvARoFq6X",
+      "text_short": "比特币正式进入本轮深熊区！这将会是熊市的最后阶段？真正残忍的开始了..80%的人会在这离开！ #BTC #ETH https://t.co/VXvARoFq6X",
+      "url": "https://x.com/crypto_punkX/status/2131387453869281472",
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 6731,
+        "like_count": 45,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796997342000
     },
     {
       "id": "2131387429760188528",
@@ -29725,6 +30317,32 @@
         "bear": []
       },
       "created_ms": 1796988601000
+    },
+    {
+      "id": "2131347318985416989",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-11T11:16:14.000Z",
+      "text": "比特币太难了。美股昨晚一天暴跌3%，带崩一切，BTC还会继续跌吗？赶紧来看看。\n\n1. 有一个好消息和一个坏消息，先说坏消息。美股这波下跌非常不同寻常，连避险板块沃尔玛和苹果都撑不住，开始大跌了，避险已经变成了风险本身。那好消息呢？\n\n2. https://t.co/XBlDrjW1Xd",
+      "text_short": "比特币太难了。美股昨晚一天暴跌3%，带崩一切，BTC还会继续跌吗？赶紧来看看。\n\n1. 有一个好消息和一个坏消息，先说坏消息。美股这波下跌非常不同寻常，连避险板块沃尔玛和苹果都撑不住，开始大跌了，避险已经变成了风险本身。那好消息呢？\n\n2. https://t.co/XBlDrjW1Xd",
+      "url": "https://x.com/Bitebishuqin/status/2131347318985416989",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5055,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796987774000
     },
     {
       "id": "2131343492362211799",
@@ -34735,6 +35353,56 @@
       "created_ms": 1796910900000
     },
     {
+      "id": "2131024419284008979",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-10T13:53:08.000Z",
+      "text": "这一个讯号本轮首现..散户大量退场不玩了！比特币51000受阻回落，会踩到哪？ ETH 要等这个信号！ #BTC #ETH https://t.co/XIYyhzRZJB",
+      "text_short": "这一个讯号本轮首现..散户大量退场不玩了！比特币51000受阻回落，会踩到哪？ ETH 要等这个信号！ #BTC #ETH https://t.co/XIYyhzRZJB",
+      "url": "https://x.com/crypto_punkX/status/2131024419284008979",
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 6244,
+        "like_count": 39,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796910788000
+    },
+    {
+      "id": "2131024204325929025",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-10T13:52:17.000Z",
+      "text": "比特幣今日鏈上數據2026/12/10        \n\n100+ 大鯨魚賣出 https://t.co/ABgbzS3EsJ https://t.co/kXzVzLZbOL",
+      "text_short": "比特幣今日鏈上數據2026/12/10        \n\n100+ 大鯨魚賣出 https://t.co/ABgbzS3EsJ https://t.co/kXzVzLZbOL",
+      "url": "https://x.com/crypto_punkX/status/2131024204325929025",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 5793,
+        "like_count": 19,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796910737000
+    },
+    {
       "id": "2131023213052547516",
       "username": "AshCrypto",
       "author_id": "3185716686",
@@ -34980,6 +35648,30 @@
         "bear": []
       },
       "created_ms": 1796909285000
+    },
+    {
+      "id": "2131017986840641835",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-10T13:27:35.000Z",
+      "text": "2天暴涨30%！比特币脱离险境？现在可以梭哈吗？看完链上数据，我发现了惊人真相！ https://t.co/UuLZsHxQwU",
+      "text_short": "2天暴涨30%！比特币脱离险境？现在可以梭哈吗？看完链上数据，我发现了惊人真相！ https://t.co/UuLZsHxQwU",
+      "url": "https://x.com/Bitebishuqin/status/2131017986840641835",
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 6874,
+        "like_count": 25,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796909255000
     },
     {
       "id": "2131016582226993302",
@@ -42399,6 +43091,82 @@
       "created_ms": 1796823977000
     },
     {
+      "id": "2130660306997346433",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-09T13:46:17.000Z",
+      "text": "比特幣今日鏈上數據2026/12/9        \n\n100+ 大鯨魚買入 https://t.co/Xxze9Tyx1E https://t.co/H65fHw0Kmb",
+      "text_short": "比特幣今日鏈上數據2026/12/9        \n\n100+ 大鯨魚買入 https://t.co/Xxze9Tyx1E https://t.co/H65fHw0Kmb",
+      "url": "https://x.com/crypto_punkX/status/2130660306997346433",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5927,
+        "like_count": 18,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796823977000
+    },
+    {
+      "id": "2130660097181323690",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-09T13:45:27.000Z",
+      "text": "这波下跌背后果然不简单..早已安排好了!? 前些天的空头平完了! 数据有开始翻转迹象! #BTC #ETH https://t.co/1T8Kk2wQA4",
+      "text_short": "这波下跌背后果然不简单..早已安排好了!? 前些天的空头平完了! 数据有开始翻转迹象! #BTC #ETH https://t.co/1T8Kk2wQA4",
+      "url": "https://x.com/crypto_punkX/status/2130660097181323690",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5831,
+        "like_count": 46,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796823927000
+    },
+    {
+      "id": "2130659318383206887",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-09T13:42:21.000Z",
+      "text": "^-^涨啦涨啦~ https://t.co/udIEI5Iq8r",
+      "text_short": "^-^涨啦涨啦~ https://t.co/udIEI5Iq8r",
+      "url": "https://x.com/Bitebishuqin/status/2130659318383206887",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4035,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796823741000
+    },
+    {
       "id": "2130659231636541642",
       "username": "TedPillows",
       "author_id": "3222562058",
@@ -43516,6 +44284,32 @@
         "bear": []
       },
       "created_ms": 1796815213000
+    },
+    {
+      "id": "2130621828007915662",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-09T11:13:23.000Z",
+      "text": "涨涨涨！比特币再破前高，还能继续涨？接下来如何操作，赶紧来看看。\n\n1. 今晚就是决定币圈命运的时刻，美联储又要加息了！结果已确定，就加25个基点，币圈和美股早已提前下跌数周。那问题来了，咱们该如何操作？\n\n2. https://t.co/iG0FhTOALJ",
+      "text_short": "涨涨涨！比特币再破前高，还能继续涨？接下来如何操作，赶紧来看看。\n\n1. 今晚就是决定币圈命运的时刻，美联储又要加息了！结果已确定，就加25个基点，币圈和美股早已提前下跌数周。那问题来了，咱们该如何操作？\n\n2. https://t.co/iG0FhTOALJ",
+      "url": "https://x.com/Bitebishuqin/status/2130621828007915662",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 8896,
+        "like_count": 8,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796814803000
     },
     {
       "id": "2130619717874503760",
@@ -45088,6 +45882,30 @@
       "created_ms": 1796799624000
     },
     {
+      "id": "2130558013442494614",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-09T06:59:48.000Z",
+      "text": "😂英伟达你可要振作点啊 https://t.co/lOyDRM2Zos",
+      "text_short": "😂英伟达你可要振作点啊 https://t.co/lOyDRM2Zos",
+      "url": "https://x.com/Bitebishuqin/status/2130558013442494614",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2833,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796799588000
+    },
+    {
       "id": "2130557730465440236",
       "username": "cryptorover",
       "author_id": "1353384573435056128",
@@ -45137,6 +45955,31 @@
         "bear": []
       },
       "created_ms": 1796799391000
+    },
+    {
+      "id": "2130556881253134608",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-09T06:55:18.000Z",
+      "text": "建议大家使用合约最专业交易所\n用我邀请码\n\n永久自动节省一半手续费\n凭交易量免费加入会员\n\n亲测好用如有需求可下载：\nBitget : https://t.co/Dbj6li5qPM\n或者邀请码：FENGGE96\n\n联系方式：https://t.co/8bjvgXcI1I",
+      "text_short": "建议大家使用合约最专业交易所\n用我邀请码\n\n永久自动节省一半手续费\n凭交易量免费加入会员\n\n亲测好用如有需求可下载：\nBitget : https://t.co/Dbj6li5qPM\n或者邀请码：FENGGE96\n\n联系方式：https://t.co/8bjvgXcI1I",
+      "url": "https://x.com/CryptoFenggebtc/status/2130556881253134608",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2293,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796799318000
     },
     {
       "id": "2130542969270796625",
@@ -49274,6 +50117,56 @@
       "created_ms": 1796739365000
     },
     {
+      "id": "2130304908742254900",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-08T14:14:04.000Z",
+      "text": "比特幣今日鏈上數據2026/12/8        \n\n100+ 大鯨魚賣出 https://t.co/Y8CxMIjer7 https://t.co/Hkqp9USCF1",
+      "text_short": "比特幣今日鏈上數據2026/12/8        \n\n100+ 大鯨魚賣出 https://t.co/Y8CxMIjer7 https://t.co/Hkqp9USCF1",
+      "url": "https://x.com/crypto_punkX/status/2130304908742254900",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6297,
+        "like_count": 22,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796739244000
+    },
+    {
+      "id": "2130304771655684217",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-08T14:13:31.000Z",
+      "text": "比特币这轮不太一样了! 周期红利消失..币圈逐渐走向死亡归零? #BTC #ETH https://t.co/2TtF8Z3sKM",
+      "text_short": "比特币这轮不太一样了! 周期红利消失..币圈逐渐走向死亡归零? #BTC #ETH https://t.co/2TtF8Z3sKM",
+      "url": "https://x.com/crypto_punkX/status/2130304771655684217",
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 7495,
+        "like_count": 59,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796739211000
+    },
+    {
       "id": "2130304706975072369",
       "username": "saylor",
       "author_id": "244647486",
@@ -49934,6 +50827,32 @@
       "created_ms": 1796733090000
     },
     {
+      "id": "2130277017555968428",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-08T12:23:14.000Z",
+      "text": "跌不下去，只能涨？！比特币再次反弹，还有再涨吗，赶紧来看看。\n\n1. 比特币空头慌了！大饼回踩4万6站稳开始反弹，再次来到了4.8万阻力位，看起来非常的好。但是这一次和昨天不一样，昨天是负资金费率，而今天变成正的了！那问题来了，比特币还能涨吗？\n\n2. https://t.co/EZ8bUwA8ZO",
+      "text_short": "跌不下去，只能涨？！比特币再次反弹，还有再涨吗，赶紧来看看。\n\n1. 比特币空头慌了！大饼回踩4万6站稳开始反弹，再次来到了4.8万阻力位，看起来非常的好。但是这一次和昨天不一样，昨天是负资金费率，而今天变成正的了！那问题来了，比特币还能涨吗？\n\n2. https://t.co/EZ8bUwA8ZO",
+      "url": "https://x.com/Bitebishuqin/status/2130277017555968428",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 7162,
+        "like_count": 18,
+        "quote_count": 1,
+        "reply_count": 7,
+        "retweet_count": 1
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": []
+      },
+      "created_ms": 1796732594000
+    },
+    {
       "id": "2130274181803618690",
       "username": "carlmoon",
       "author_id": "978732571738755072",
@@ -50562,6 +51481,30 @@
         "bear": []
       },
       "created_ms": 1796725320000
+    },
+    {
+      "id": "2130244966899462352",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-08T10:15:52.000Z",
+      "text": "🥰买买买！今天讲三支潜力股~ https://t.co/WbE8nZq9Jw",
+      "text_short": "🥰买买买！今天讲三支潜力股~ https://t.co/WbE8nZq9Jw",
+      "url": "https://x.com/Bitebishuqin/status/2130244966899462352",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4340,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796724952000
     },
     {
       "id": "2130242684443082918",
@@ -55362,6 +56305,60 @@
       "created_ms": 1796653277000
     },
     {
+      "id": "2129943208914473274",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-07T14:16:48.000Z",
+      "text": "比特幣今日鏈上數據2026/12/7             \n\n100+ 大鯨魚賣出 https://t.co/2tepCVJEdw https://t.co/yOUfOeA9pZ",
+      "text_short": "比特幣今日鏈上數據2026/12/7             \n\n100+ 大鯨魚賣出 https://t.co/2tepCVJEdw https://t.co/yOUfOeA9pZ",
+      "url": "https://x.com/crypto_punkX/status/2129943208914473274",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7340,
+        "like_count": 20,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796653008000
+    },
+    {
+      "id": "2129943120855056447",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-07T14:16:27.000Z",
+      "text": "比特币暴跌41000反弹! 加密史上最大危机..接下来怎么办?能弹到哪? 远古巨鲸大量异动!全卖出了? #BTC #ETH https://t.co/kUd6FbPafY",
+      "text_short": "比特币暴跌41000反弹! 加密史上最大危机..接下来怎么办?能弹到哪? 远古巨鲸大量异动!全卖出了? #BTC #ETH https://t.co/kUd6FbPafY",
+      "url": "https://x.com/crypto_punkX/status/2129943120855056447",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 6035,
+        "like_count": 39,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796652987000
+    },
+    {
       "id": "2129942757489688926",
       "username": "CryptoJelleNL",
       "author_id": "787634466",
@@ -56472,6 +57469,32 @@
         "bear": []
       },
       "created_ms": 1796643256000
+    },
+    {
+      "id": "2129901779634839863",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-07T11:32:10.000Z",
+      "text": "暴涨20%！比特币反弹完了吗，能否再涨？赶紧来看看。\n\n1. 现在非常夸张，比特币一天反弹20%，目前已经临近第一个小阻力4.9万，看起来要大幅回调了？但是看完数据，我发现并不简单！大家看图。\n\n2. https://t.co/dGVja0aUIS",
+      "text_short": "暴涨20%！比特币反弹完了吗，能否再涨？赶紧来看看。\n\n1. 现在非常夸张，比特币一天反弹20%，目前已经临近第一个小阻力4.9万，看起来要大幅回调了？但是看完数据，我发现并不简单！大家看图。\n\n2. https://t.co/dGVja0aUIS",
+      "url": "https://x.com/Bitebishuqin/status/2129901779634839863",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 8014,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": []
+      },
+      "created_ms": 1796643130000
     },
     {
       "id": "2129900496584691850",
@@ -58589,6 +59612,31 @@
         "bear": []
       },
       "created_ms": 1796615284000
+    },
+    {
+      "id": "2129782807727854072",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-07T03:39:25.000Z",
+      "text": "https://t.co/jD62cRPvtz",
+      "text_short": "https://t.co/jD62cRPvtz",
+      "url": "https://x.com/CryptoFenggebtc/status/2129782807727854072",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2185,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zxx",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796614765000
     },
     {
       "id": "2129769358339592423",
@@ -60925,6 +61973,31 @@
       "created_ms": 1796570269000
     },
     {
+      "id": "2129593748766294222",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-06T15:08:10.000Z",
+      "text": "📣自开设美股群以来，盈利9099%\n\n👏恭喜美股会员群20赚6亏🎉🎉\n\n💸💸共交易26笔订单，盈利20笔，亏损6笔，胜率77%！\n\n🔴盈利：11867%\n🟢亏损：2768%\n\n🔝🔝最终收益9099%，你会赚多少？ https://t.co/YV5BjRWseE",
+      "text_short": "📣自开设美股群以来，盈利9099%\n\n👏恭喜美股会员群20赚6亏🎉🎉\n\n💸💸共交易26笔订单，盈利20笔，亏损6笔，胜率77%！\n\n🔴盈利：11867%\n🟢亏损：2768%\n\n🔝🔝最终收益9099%，你会赚多少？ https://t.co/YV5BjRWseE",
+      "url": "https://x.com/CryptoFenggebtc/status/2129593748766294222",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1715,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796569690000
+    },
+    {
       "id": "2129592198153089130",
       "username": "KoroushAK",
       "author_id": "1392927426",
@@ -60997,6 +62070,31 @@
         "bear": []
       },
       "created_ms": 1796568822000
+    },
+    {
+      "id": "2129590013008736660",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-06T14:53:19.000Z",
+      "text": "爆赚！英伟达！多单吃满！\n爆赚！英伟达！多单吃满！\n\n12月6日10点10分，价格134附近直接进场多单，刚才一度狂飙142，大盘6%涨幅，全部吃下，一单足已改变账户现状！ https://t.co/M0Q3reU7Et",
+      "text_short": "爆赚！英伟达！多单吃满！\n爆赚！英伟达！多单吃满！\n\n12月6日10点10分，价格134附近直接进场多单，刚才一度狂飙142，大盘6%涨幅，全部吃下，一单足已改变账户现状！ https://t.co/M0Q3reU7Et",
+      "url": "https://x.com/CryptoFenggebtc/status/2129590013008736660",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1542,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796568799000
     },
     {
       "id": "2129589680056488332",
@@ -61465,6 +62563,31 @@
         "bear": []
       },
       "created_ms": 1796563468000
+    },
+    {
+      "id": "2129567039279009873",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-06T13:22:02.000Z",
+      "text": "https://t.co/mjkwlFer5r",
+      "text_short": "https://t.co/mjkwlFer5r",
+      "url": "https://x.com/CryptoFenggebtc/status/2129567039279009873",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1201,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zxx",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796563322000
     },
     {
       "id": "2129565813728485744",
@@ -61968,6 +63091,32 @@
         "bear": []
       },
       "created_ms": 1796559713000
+    },
+    {
+      "id": "2129550437712101624",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-06T12:16:04.000Z",
+      "text": "天呐，比特币终于反弹了！这波差点把我送走了。那BTC是因为什么反弹，还能继续涨吗？\n\n1. 原因不难，BTC涨跌同源，都是因为AI破解风波闹的。那昨天本琴发过，OpenAI和Claude已经双双出来辟谣，利空都不在了，那比特币也该反弹了吧！那能反弹到哪呢？\n\n2. https://t.co/ruhTSXZdA4",
+      "text_short": "天呐，比特币终于反弹了！这波差点把我送走了。那BTC是因为什么反弹，还能继续涨吗？\n\n1. 原因不难，BTC涨跌同源，都是因为AI破解风波闹的。那昨天本琴发过，OpenAI和Claude已经双双出来辟谣，利空都不在了，那比特币也该反弹了吧！那能反弹到哪呢？\n\n2. https://t.co/ruhTSXZdA4",
+      "url": "https://x.com/Bitebishuqin/status/2129550437712101624",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 13595,
+        "like_count": 26,
+        "quote_count": 0,
+        "reply_count": 18,
+        "retweet_count": 1
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": []
+      },
+      "created_ms": 1796559364000
     },
     {
       "id": "2129550084518064150",
@@ -64021,6 +65170,35 @@
       "created_ms": 1796530530000
     },
     {
+      "id": "2129429021884912008",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-06T04:13:36.000Z",
+      "text": "比特幣止跌了沒? 還要跌到哪? 這四天時間從 12/3 先是量子破解恐慌， AI 可能提前破解時間，接著 12/5 又傳 P=BQP 不用量子電腦也能破解的FUD，一度跌到4萬1後OpenAI出來闢謠，再來又出現中本聰錢包異動的FUD，價格在幾分鐘內插了6%的針，現在的確可以說就是市場信心完全崩潰的時間點，任何的風吹草動大家第一反應就是先砸再說\n\n再加上周五跟大家提到的，一旦低於了Realized Price 53K，也就是全市場投資人的平均持倉成本之後，這就會產生非常大的拋售潮，那在流動性最脆弱的死寂區，又爆發這種完全擊潰市場信心的黑天鵝，價格自然是根本支撐不住的\n\n另外有意思的一點是，周五我們發現前幾天第一時間大量湧入的主動空單，即便從5萬多彈到5萬5，反彈快9%也不走，完全沒有任何散戶該出現的行為模式，這讓我們非常小心說會不會他們還有消息在等發佈，結果後來就是大家也都知道的，不到24小時又爆發出P=BQP還有中本聰錢包轉移的FUD了，那雖然兩個都在沒多久就被闢謠，但市場信心已經被徹底擊潰的情況下，事實結果是如何就顯得很無力了，大家也不會因此\"想要\"去買入，那這就是現在最重要的問題重新建立共識了\n\n就目前來看我認為短線可以關注的，就是前幾天進場的這群空單何時獲利了結，那反彈就有可能會在哪出現，但這可能也都先僅僅只是空頭回補的反彈而已，市場信心跟共識破壞的情況下，最快目前的路線圖是明年1月看抗量子算法的推進情況，那當然雖然現在看起來的確都困難重重，包含光是怎麼處理中本聰的100萬顆還有丟失的幣目前是還沒有共識的，但這一次的量子危機的確提前把大家給聚起來，並且把這個列為最優先的事項了，那很多時候很多事情其實也是一體兩面的，現在來看是一個量子破解所產生的危機，但誰又會知道他會不會反而跨過了這個坎，變成未來抗量子貨幣的新敘事跟崛起呢? 誰也不知道對吧，天才可能變蠢才，看似愚蠢的行為也有可能指不定哪天又變成所謂的投資天才了，都是結果論罷了\n\n那今天凌晨 OpenAI 跟 Anthropic 也再次發布聯合聲明，正式承認他們在測試尚未公開的 AI 模型時，分別發現了部分現有密碼學底層的數學弱點，但並未公布具體受影響的算法，也強調目前對公眾並不構成立即威脅，現有的後量子密碼學標準也沒有受到影響，簡單來說，他們不是告訴大家危機不存在，而是告訴大家危機仍有應對方案，現在應該加速升級，而不是陷入恐慌，先秀了一把肌肉後，再安撫一下，股價飆漲，加密一片慘\n\n所以我們能做的就是在自己可承受的風險範圍內去做選擇，不管在上漲還是在下跌的時候，這也是我們一直最強調的重點，這幾天很多朋友跑來問我說，我割肉了嗎?接下來有沒有打算清倉了? 我目前這輪買的現貨是浮虧在接近30%左右，大級別多單的話是早在 74K 附近，出現周K結構破壞後就果斷離場並且不再嘗試，因為右側條件也已經不成立，另外MSTR 88~90 的附近開啟對沖部位，這些大家應該都知道，因為我們也都是第一時間公開通知，那接下來我一樣是並不打算賣出我手中的現貨部位，當然這都只是我能承受的風險，大家一定要記得再自行評估後去做決定\n\n這周確實發生了非常多的事情，最後祝大家周末愉快! \n\n(永久40%手續費減免)各大交易所永久40%額外返佣綁定\nCryptopunks 返佣數據站(綁定後每日結算自動返還!)\n傳送門：https://t.co/U7yofyj6yu",
+      "text_short": "比特幣止跌了沒? 還要跌到哪? 這四天時間從 12/3 先是量子破解恐慌， AI 可能提前破解時間，接著 12/5 又傳 P=BQP https://t.co/5IdMHqnwsA",
+      "url": "https://x.com/crypto_punkX/status/2129429021884912008",
+      "metrics": {
+        "bookmark_count": 12,
+        "impression_count": 15770,
+        "like_count": 120,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 3
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796530416000
+    },
+    {
       "id": "2129422530809377023",
       "username": "carlmoon",
       "author_id": "978732571738755072",
@@ -64067,6 +65245,60 @@
         "bear": []
       },
       "created_ms": 1796528692000
+    },
+    {
+      "id": "2129420161132511585",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-06T03:38:23.000Z",
+      "text": "本周即将结束，回顾这段行情，先从60000高位震荡，然后再持续下跌20000点，中途未出现超强反弹，均为弱势。\n\n我们交易节奏较慢，日内短线平均下来一天一单，我认为这是正确的，做真正的交易信号。这是非常有赌性的一段行情，很多赌徒在赌，只要你敢赌，你会赚大的，但是对应你也会亏大的，已经有多位粉丝反应被套高达10000点以上，祝你们早日解套！\n\n峰哥唯一私信窗口：\n\nhttps://t.co/X54ffTTa59",
+      "text_short": "本周即将结束，回顾这段行情，先从60000高位震荡，然后再持续下跌20000点，中途未出现超强反弹，均为弱势。 https://t.co/S0zuVcifLE",
+      "url": "https://x.com/CryptoFenggebtc/status/2129420161132511585",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2049,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796528303000
+    },
+    {
+      "id": "2129420093692231955",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-06T03:38:07.000Z",
+      "text": "第一段：60000附近，区间震荡，流动性堆积。\n\n第二段：50000附近，跌破较长周期的历史支撑，流动性崩塌！\n\n第三段：40000附近，上方较强压力区，43000附近流动性密度较低。 https://t.co/buJplXwZF2",
+      "text_short": "第一段：60000附近，区间震荡，流动性堆积。\n\n第二段：50000附近，跌破较长周期的历史支撑，流动性崩塌！\n\n第三段：40000附近，上方较强压力区，43000附近流动性密度较低。 https://t.co/buJplXwZF2",
+      "url": "https://x.com/CryptoFenggebtc/status/2129420093692231955",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1256,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796528287000
     },
     {
       "id": "2129419169947079032",
@@ -66792,6 +68024,56 @@
       "created_ms": 1796484077000
     },
     {
+      "id": "2129231816607555631",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T15:09:58.000Z",
+      "text": "https://t.co/rqMjbnrUfZ",
+      "text_short": "https://t.co/rqMjbnrUfZ",
+      "url": "https://x.com/CryptoFenggebtc/status/2129231816607555631",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1295,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "lang": "zxx",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796483398000
+    },
+    {
+      "id": "2129231764677955601",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T15:09:46.000Z",
+      "text": "超级会员一对一服务：\n\n比特币42000做多43600出局，获利1600点。\n\n浮盈不是赢，落袋才是赢。\n\n已空仓，晚安！ https://t.co/NDGSt41AOP",
+      "text_short": "超级会员一对一服务：\n\n比特币42000做多43600出局，获利1600点。\n\n浮盈不是赢，落袋才是赢。\n\n已空仓，晚安！ https://t.co/NDGSt41AOP",
+      "url": "https://x.com/CryptoFenggebtc/status/2129231764677955601",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 975,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796483386000
+    },
+    {
       "id": "2129230525973827584",
       "username": "IvanOnTech",
       "author_id": "390627208",
@@ -66989,6 +68271,31 @@
         "bear": []
       },
       "created_ms": 1796481415000
+    },
+    {
+      "id": "2129222762128687583",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T14:34:00.000Z",
+      "text": "峰哥友情提示：\n\n近一周尽量不要去碰隔夜单，行情是有波动，但风险占比大于利益，大多数人的账户是吃不消的！",
+      "text_short": "峰哥友情提示：\n\n近一周尽量不要去碰隔夜单，行情是有波动，但风险占比大于利益，大多数人的账户是吃不消的！",
+      "url": "https://x.com/CryptoFenggebtc/status/2129222762128687583",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1258,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796481240000
     },
     {
       "id": "2129219124257857753",
@@ -68896,6 +70203,31 @@
       "created_ms": 1796466776000
     },
     {
+      "id": "2129160561980285036",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T10:26:50.000Z",
+      "text": "精准低多，吃了就跑！\n\n联系方式：https://t.co/8bjvgXcI1I https://t.co/G9bhjA5kYm",
+      "text_short": "精准低多，吃了就跑！\n\n联系方式：https://t.co/8bjvgXcI1I https://t.co/G9bhjA5kYm",
+      "url": "https://x.com/CryptoFenggebtc/status/2129160561980285036",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1894,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796466410000
+    },
+    {
       "id": "2129158337703104608",
       "username": "CryptoTony__",
       "author_id": "893111826254356481",
@@ -70218,6 +71550,57 @@
       "created_ms": 1796450572000
     },
     {
+      "id": "2129092118476169283",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-05T05:54:52.000Z",
+      "text": "世界真是一个巨大的草台班子。OpenAI科学家确认，SHA-256没有被攻破！\n\n如图，一个假新闻，竟然让比特币蒸发2000亿市值，多少人因此倾家荡产？\n\n比特币本轮熊市已经下跌67%。过往熊市下跌幅度分别为85%和78%，如图，每轮周期跌幅在减少。 https://t.co/uCdQi7u3Qv",
+      "text_short": "世界真是一个巨大的草台班子。OpenAI科学家确认，SHA-256没有被攻破！\n\n如图，一个假新闻，竟然让比特币蒸发2000亿市值，多少人因此倾家荡产？\n\n比特币本轮熊市已经下跌67%。过往熊市下跌幅度分别为85%和78%，如图，每轮周期跌幅在减少。 https://t.co/uCdQi7u3Qv",
+      "url": "https://x.com/Bitebishuqin/status/2129092118476169283",
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 13883,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 26,
+        "retweet_count": 3
+      },
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796450092000
+    },
+    {
+      "id": "2129091920932884706",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-05T05:54:05.000Z",
+      "text": "比特幣今日鏈上數據2026/12/5             \n\n100+ 大鯨魚賣出 https://t.co/fvFTwGH6yn https://t.co/816BkK1FVQ",
+      "text_short": "比特幣今日鏈上數據2026/12/5             \n\n100+ 大鯨魚賣出 https://t.co/fvFTwGH6yn https://t.co/816BkK1FVQ",
+      "url": "https://x.com/crypto_punkX/status/2129091920932884706",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 11535,
+        "like_count": 40,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796450045000
+    },
+    {
       "id": "2129091906080805178",
       "username": "LLuciano_BTC",
       "author_id": "3065976851",
@@ -70886,6 +72269,58 @@
       "created_ms": 1796440460000
     },
     {
+      "id": "2129048524188959224",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T03:01:38.000Z",
+      "text": "建议大家使用合约最专业交易所\n用我邀请码\n\n永久自动节省一半手续费\n凭交易量免费加入会员\n\n亲测好用如有需求可下载：\nBitget : https://t.co/0l9efNHWby\n或者邀请码：FENGGE96\n\n联系方式：https://t.co/8bjvgXcI1I",
+      "text_short": "建议大家使用合约最专业交易所\n用我邀请码\n\n永久自动节省一半手续费\n凭交易量免费加入会员\n\n亲测好用如有需求可下载：\nBitget : https://t.co/0l9efNHWby\n或者邀请码：FENGGE96\n\n联系方式：https://t.co/8bjvgXcI1I",
+      "url": "https://x.com/CryptoFenggebtc/status/2129048524188959224",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 579,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796439698000
+    },
+    {
+      "id": "2129048384413790550",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T03:01:05.000Z",
+      "text": "12月5日。如何理解这一轮持续下跌背后的底层逻辑？目前没有足够的理由证明下跌已经走完，风险控制放在首位。比特币再次暴跌，最低触及42000美元！重新审视当前市场结构，以及未来比特币的演变方向！ https://t.co/6Ya0kDxrX5",
+      "text_short": "12月5日。如何理解这一轮持续下跌背后的底层逻辑？目前没有足够的理由证明下跌已经走完，风险控制放在首位。比特币再次暴跌，最低触及42000美元！重新审视当前市场结构，以及未来比特币的演变方向！ https://t.co/6Ya0kDxrX5",
+      "url": "https://x.com/CryptoFenggebtc/status/2129048384413790550",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2910,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796439665000
+    },
+    {
       "id": "2129047331609944468",
       "username": "MMCrypto",
       "author_id": "904700529988820992",
@@ -70960,6 +72395,31 @@
       "created_ms": 1796438526000
     },
     {
+      "id": "2129041164120809745",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-05T02:32:23.000Z",
+      "text": "結果他們還真的在等消息發佈...\n\n現在 BTC 合約持倉開始降了，只不過大部分是多頭爆倉，前天第一時間湧入的這批空單，目前看來是還沒走多少的\n\n先是開始傳量子破解危機，市場信心重創，再來 P=BQP 不用量子了，一般電腦或伺服器也能辦到，再來會不會是要說已經被破解了? ? https://t.co/sz7Gn5os7y https://t.co/RCvReU7rWi",
+      "text_short": "結果他們還真的在等消息發佈...\n\n現在 BTC 合約持倉開始降了，只不過大部分是多頭爆倉，前天第一時間湧入的這批空單，目前看來是還沒走多少的\n\n先是開始傳量子破解危機，市場信心重創，再來 P=BQP 不用量子了，一般電腦或伺服器也能辦到，再來會不會是要說已經被破解了? ? https://t.co/sz7Gn5os7y https://t.co/RCvReU7rWi",
+      "url": "https://x.com/crypto_punkX/status/2129041164120809745",
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 21179,
+        "like_count": 115,
+        "quote_count": 0,
+        "reply_count": 15,
+        "retweet_count": 1
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796437943000
+    },
+    {
       "id": "2129040653653069897",
       "username": "MMCrypto",
       "author_id": "904700529988820992",
@@ -71006,6 +72466,56 @@
         "bear": []
       },
       "created_ms": 1796437750000
+    },
+    {
+      "id": "2129039228852179356",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T02:24:42.000Z",
+      "text": "比特币全市场链上平均成本线已经跌破 https://t.co/1bWnbVK0Dk",
+      "text_short": "比特币全市场链上平均成本线已经跌破 https://t.co/1bWnbVK0Dk",
+      "url": "https://x.com/CryptoFenggebtc/status/2129039228852179356",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1050,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796437482000
+    },
+    {
+      "id": "2129036535987372184",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T02:14:00.000Z",
+      "text": "过去24小时全网爆仓37.64亿美元，主爆多单\n\n【过去24小时全网爆仓37.64亿美元，主爆多单】金色财经报道，数据显示，过去24小时全网爆仓37.64亿美元，其中多单爆仓32.39亿美元，空单爆仓5.25亿美元，主爆多单。其中ETH爆仓6.05亿美元，BTC爆仓21.66亿美元。",
+      "text_short": "过去24小时全网爆仓37.64亿美元，主爆多单\n\n【过去24小时全网爆仓37.64亿美元，主爆多单】金色财经报道，数据显示，过去24小时全网爆仓37.64亿美元，其中多单爆仓32.39亿美元，空单爆仓5.25亿美元，主爆多单。其中ETH爆仓6.05亿美元，BTC爆仓21.66亿美元。",
+      "url": "https://x.com/CryptoFenggebtc/status/2129036535987372184",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 939,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796436840000
     },
     {
       "id": "2129034001453310037",
@@ -71104,6 +72614,31 @@
         "bear": []
       },
       "created_ms": 1796434455000
+    },
+    {
+      "id": "2129024821485068505",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-05T01:27:27.000Z",
+      "text": "黄金暴涨，昨晚3664入局，当前价格3800，浮盈136点！ https://t.co/nYfGQhsnCu",
+      "text_short": "黄金暴涨，昨晚3664入局，当前价格3800，浮盈136点！ https://t.co/nYfGQhsnCu",
+      "url": "https://x.com/CryptoFenggebtc/status/2129024821485068505",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 907,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796434047000
     },
     {
       "id": "2129022573946249578",
@@ -74227,6 +75762,34 @@
       "created_ms": 1796409274000
     },
     {
+      "id": "2128920752405798945",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-04T18:33:55.000Z",
+      "text": "比特币4万了，梦回2021。\n\n比特币自12万高点下跌60%。\n\n2018年熊市BTC下跌84%，2022年下跌77%，目前下跌60%中...\n\n周期按着我们做一轮过山车，扶好把手，别被甩下车。这是最难忍的一段时间，保护好仓位，现货拿稳，明年牛市见。 https://t.co/hm89bO7iT0",
+      "text_short": "比特币4万了，梦回2021。\n\n比特币自12万高点下跌60%。\n\n2018年熊市BTC下跌84%，2022年下跌77%，目前下跌60%中...\n\n周期按着我们做一轮过山车，扶好把手，别被甩下车。这是最难忍的一段时间，保护好仓位，现货拿稳，明年牛市见。 https://t.co/hm89bO7iT0",
+      "url": "https://x.com/Bitebishuqin/status/2128920752405798945",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 16912,
+        "like_count": 27,
+        "quote_count": 1,
+        "reply_count": 42,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796409235000
+    },
+    {
       "id": "2128920607202967735",
       "username": "TheRealPlanC",
       "author_id": "1301215504686694400",
@@ -75987,6 +77550,58 @@
       "created_ms": 1796393988000
     },
     {
+      "id": "2128856342400213112",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-04T14:17:58.000Z",
+      "text": "比特幣今日鏈上數據2026/12/4             \n\n100+ 大鯨魚買入 https://t.co/XWk6aJgUmw https://t.co/GEadH5svGW",
+      "text_short": "比特幣今日鏈上數據2026/12/4             \n\n100+ 大鯨魚買入 https://t.co/XWk6aJgUmw https://t.co/GEadH5svGW",
+      "url": "https://x.com/crypto_punkX/status/2128856342400213112",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 12865,
+        "like_count": 18,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796393878000
+    },
+    {
+      "id": "2128856189618528449",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-04T14:17:22.000Z",
+      "text": "比特币血流成海..暴跌回5万止不住? 交易所大规模爆仓..但持仓却异常增加!? 财库公司开始投降了 #BTC #ETH https://t.co/KUC5y7i264",
+      "text_short": "比特币血流成海..暴跌回5万止不住? 交易所大规模爆仓..但持仓却异常增加!? 财库公司开始投降了 #BTC #ETH https://t.co/KUC5y7i264",
+      "url": "https://x.com/crypto_punkX/status/2128856189618528449",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 12101,
+        "like_count": 68,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796393842000
+    },
+    {
       "id": "2128855593268244898",
       "username": "CryptoMichNL",
       "author_id": "146008010",
@@ -77063,6 +78678,30 @@
       "created_ms": 1796384700000
     },
     {
+      "id": "2128817715074998651",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-04T11:44:29.000Z",
+      "text": "😂比特币有救了！下个月开始抗量子升级提案，大暴涨你不敢想象！\n\n1. 如图，比特币核心开发者已经给出了BTC升级提案日期，如果一切顺利，比特币密码学将会升级到PQC技术，这是量子计算无法计算的领域！那问题来了，比特币真能升级成功吗？\n\n2. https://t.co/920lsSrxlW",
+      "text_short": "😂比特币有救了！下个月开始抗量子升级提案，大暴涨你不敢想象！\n\n1. 如图，比特币核心开发者已经给出了BTC升级提案日期，如果一切顺利，比特币密码学将会升级到PQC技术，这是量子计算无法计算的领域！那问题来了，比特币真能升级成功吗？\n\n2. https://t.co/920lsSrxlW",
+      "url": "https://x.com/Bitebishuqin/status/2128817715074998651",
+      "metrics": {
+        "bookmark_count": 24,
+        "impression_count": 48097,
+        "like_count": 112,
+        "quote_count": 7,
+        "reply_count": 67,
+        "retweet_count": 11
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796384669000
+    },
+    {
       "id": "2128816459975360938",
       "username": "TedPillows",
       "author_id": "3222562058",
@@ -77299,6 +78938,31 @@
         ]
       },
       "created_ms": 1796382184000
+    },
+    {
+      "id": "2128805168020078711",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-04T10:54:38.000Z",
+      "text": "https://t.co/Z7pKfcifX0",
+      "text_short": "https://t.co/Z7pKfcifX0",
+      "url": "https://x.com/CryptoFenggebtc/status/2128805168020078711",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 951,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zxx",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796381678000
     },
     {
       "id": "2128804812741640234",
@@ -79020,6 +80684,32 @@
       "created_ms": 1796367826000
     },
     {
+      "id": "2128743969656033749",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-04T06:51:27.000Z",
+      "text": "美股暴跌的原因竟是因为它： https://t.co/vlQGG9xKbh",
+      "text_short": "美股暴跌的原因竟是因为它： https://t.co/vlQGG9xKbh",
+      "url": "https://x.com/Bitebishuqin/status/2128743969656033749",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4253,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796367087000
+    },
+    {
       "id": "2128742507307528569",
       "username": "LLuciano_BTC",
       "author_id": "3065976851",
@@ -79042,6 +80732,35 @@
         "bear": []
       },
       "created_ms": 1796366738000
+    },
+    {
+      "id": "2128741254024622323",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-04T06:40:39.000Z",
+      "text": "🔴高空策略验证正确🔴\n\n📉ETH 1602入手空单，1545出局，获利57点。\n\n📉ETH昨日跟随BTC同频暴跌，凌晨进入修复行情，一度反弹至1660附近，承受压制，我们便顺势介入，跟随上了今日这波单边下跌趋势。 https://t.co/s53THl7wjr",
+      "text_short": "🔴高空策略验证正确🔴\n\n📉ETH 1602入手空单，1545出局，获利57点。\n\n📉ETH昨日跟随BTC同频暴跌，凌晨进入修复行情，一度反弹至1660附近，承受压制，我们便顺势介入，跟随上了今日这波单边下跌趋势。 https://t.co/s53THl7wjr",
+      "url": "https://x.com/CryptoFenggebtc/status/2128741254024622323",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 913,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796366439000
     },
     {
       "id": "2128738012414759004",
@@ -79139,6 +80858,31 @@
         "bear": []
       },
       "created_ms": 1796365301000
+    },
+    {
+      "id": "2128733756722926052",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-04T06:10:52.000Z",
+      "text": "大戰看來尚未結束\n\n昨天第一時間好歹強彈4000美金，但 BTC 這合約持倉卻絲毫未減，確實詭異，難不成還有啥消息再等發佈?? https://t.co/ua8fAAEKsY https://t.co/7QRkI1QMNU",
+      "text_short": "大戰看來尚未結束\n\n昨天第一時間好歹強彈4000美金，但 BTC 這合約持倉卻絲毫未減，確實詭異，難不成還有啥消息再等發佈?? https://t.co/ua8fAAEKsY https://t.co/7QRkI1QMNU",
+      "url": "https://x.com/crypto_punkX/status/2128733756722926052",
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 35880,
+        "like_count": 95,
+        "quote_count": 2,
+        "reply_count": 9,
+        "retweet_count": 2
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796364652000
     },
     {
       "id": "2128731029028450557",
@@ -79448,6 +81192,33 @@
       "created_ms": 1796352854000
     },
     {
+      "id": "2128680267208614066",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-04T02:38:19.000Z",
+      "text": "💥💥近期爆点💥💥\n\n🔴AI量子密码风险造成恐慌\n\n🔴美元指数站稳105，美债收益率过高\n\n🔴流动性紧缩，下跌持续踩踏\n\n🔴关键支撑跌破，承接无力\n\n🔴市场打破诸多持仓者心理支撑，重要防线",
+      "text_short": "💥💥近期爆点💥💥\n\n🔴AI量子密码风险造成恐慌\n\n🔴美元指数站稳105，美债收益率过高\n\n🔴流动性紧缩，下跌持续踩踏\n\n🔴关键支撑跌破，承接无力\n\n🔴市场打破诸多持仓者心理支撑，重要防线",
+      "url": "https://x.com/CryptoFenggebtc/status/2128680267208614066",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1014,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796351899000
+    },
+    {
       "id": "2128679004924531160",
       "username": "elliotrades",
       "author_id": "948736680554409984",
@@ -79570,6 +81341,60 @@
         "bear": []
       },
       "created_ms": 1796350386000
+    },
+    {
+      "id": "2128672782880006431",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-04T02:08:34.000Z",
+      "text": "https://t.co/HTyAOj9vJk",
+      "text_short": "https://t.co/HTyAOj9vJk",
+      "url": "https://x.com/CryptoFenggebtc/status/2128672782880006431",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 969,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zxx",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796350114000
+    },
+    {
+      "id": "2128672698083758165",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-04T02:08:14.000Z",
+      "text": "随着价格的下跌\n看多账户并没有锐减，反而激增。 https://t.co/zozkrWII1A",
+      "text_short": "随着价格的下跌\n看多账户并没有锐减，反而激增。 https://t.co/zozkrWII1A",
+      "url": "https://x.com/CryptoFenggebtc/status/2128672698083758165",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 986,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796350094000
     },
     {
       "id": "2128671877187183071",
@@ -84561,6 +86386,32 @@
       "created_ms": 1796307815000
     },
     {
+      "id": "2128494991261724818",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-03T14:22:06.000Z",
+      "text": "紧急！比特币密码学要被AI攻破？情况严重吗，能否抄底？谈谈币圈接下来走势。 https://t.co/4gDvVH0hx2",
+      "text_short": "紧急！比特币密码学要被AI攻破？情况严重吗，能否抄底？谈谈币圈接下来走势。 https://t.co/4gDvVH0hx2",
+      "url": "https://x.com/Bitebishuqin/status/2128494991261724818",
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 6069,
+        "like_count": 26,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": []
+      },
+      "created_ms": 1796307726000
+    },
+    {
       "id": "2128493531605958771",
       "username": "Nebraskangooner",
       "author_id": "3696215239",
@@ -84716,6 +86567,55 @@
       "created_ms": 1796306978000
     },
     {
+      "id": "2128491712175902931",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-03T14:09:04.000Z",
+      "text": "比特幣今日鏈上數據2026/12/3              \n\n100+ 大鯨魚賣出 https://t.co/wOvYbPYfma https://t.co/jbdWC8IO6A",
+      "text_short": "比特幣今日鏈上數據2026/12/3              \n\n100+ 大鯨魚賣出 https://t.co/wOvYbPYfma https://t.co/jbdWC8IO6A",
+      "url": "https://x.com/crypto_punkX/status/2128491712175902931",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 10647,
+        "like_count": 15,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796306944000
+    },
+    {
+      "id": "2128491432227025099",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-03T14:07:57.000Z",
+      "text": "哦？市场又不慌了？ https://t.co/7ZFYvfeBOb",
+      "text_short": "哦？市场又不慌了？ https://t.co/7ZFYvfeBOb",
+      "url": "https://x.com/Bitebishuqin/status/2128491432227025099",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6818,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796306877000
+    },
+    {
       "id": "2128491400618443127",
       "username": "CryptoBullet1",
       "author_id": "1134052146800922625",
@@ -84788,6 +86688,33 @@
         "bear": []
       },
       "created_ms": 1796306845000
+    },
+    {
+      "id": "2128491160041889795",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-03T14:06:52.000Z",
+      "text": "录到一半突发暴跌..巨量空单疯狂挤入太拥挤了! 全球加速进入后量子时代..比特币真正的威胁来了? 远古巨鲸醒了 #BTC #ETH https://t.co/WU3eVOrA4F",
+      "text_short": "录到一半突发暴跌..巨量空单疯狂挤入太拥挤了! 全球加速进入后量子时代..比特币真正的威胁来了? 远古巨鲸醒了 #BTC #ETH https://t.co/WU3eVOrA4F",
+      "url": "https://x.com/crypto_punkX/status/2128491160041889795",
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 12002,
+        "like_count": 61,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796306812000
     },
     {
       "id": "2128490940541149521",
@@ -86523,6 +88450,31 @@
       "created_ms": 1796298300000
     },
     {
+      "id": "2128455366023565643",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-03T11:44:38.000Z",
+      "text": "日内最高价60200，最低价52100，跌幅近12%。 https://t.co/tyMjpmIUUK",
+      "text_short": "日内最高价60200，最低价52100，跌幅近12%。 https://t.co/tyMjpmIUUK",
+      "url": "https://x.com/CryptoFenggebtc/status/2128455366023565643",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1037,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796298278000
+    },
+    {
       "id": "2128453789631779215",
       "username": "KillaXBT",
       "author_id": "1835749639380779008",
@@ -86594,6 +88546,34 @@
         "bear": []
       },
       "created_ms": 1796297401000
+    },
+    {
+      "id": "2128451037438886153",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-03T11:27:26.000Z",
+      "text": "比特币暴跌？别拦我，我疯了，我冲进去了！\n\n就在刚刚在5万2猛的干了一波，抄底了BTC ETH SOL，来了10多万美金。\n\n目前比特币资金费率已经转负，多头溃败，成交量巨大，看起来都是不错的买入信号。 https://t.co/jhd7cPDZAO",
+      "text_short": "比特币暴跌？别拦我，我疯了，我冲进去了！\n\n就在刚刚在5万2猛的干了一波，抄底了BTC ETH SOL，来了10多万美金。\n\n目前比特币资金费率已经转负，多头溃败，成交量巨大，看起来都是不错的买入信号。 https://t.co/jhd7cPDZAO",
+      "url": "https://x.com/Bitebishuqin/status/2128451037438886153",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 56464,
+        "like_count": 54,
+        "quote_count": 1,
+        "reply_count": 41,
+        "retweet_count": 2
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796297246000
     },
     {
       "id": "2128448077593977134",
@@ -88714,6 +90694,31 @@
       "created_ms": 1796283344000
     },
     {
+      "id": "2128392386615361639",
+      "username": "crypto_punkX",
+      "author_id": "1898008327877279745",
+      "created_at": "2026-12-03T07:34:23.000Z",
+      "text": "BTC 合約這持倉飆的太嚇人，必將有一場大戰 https://t.co/bf2vSZ96Ah",
+      "text_short": "BTC 合約這持倉飆的太嚇人，必將有一場大戰 https://t.co/bf2vSZ96Ah",
+      "url": "https://x.com/crypto_punkX/status/2128392386615361639",
+      "metrics": {
+        "bookmark_count": 18,
+        "impression_count": 60568,
+        "like_count": 191,
+        "quote_count": 2,
+        "reply_count": 14,
+        "retweet_count": 7
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796283263000
+    },
+    {
       "id": "2128391978920575214",
       "username": "CryptoMichNL",
       "author_id": "146008010",
@@ -88790,6 +90795,30 @@
         ]
       },
       "created_ms": 1796282786000
+    },
+    {
+      "id": "2128390382987964808",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-03T07:26:25.000Z",
+      "text": "踏马的，币圈又出黑天鹅了，这还能好了？\n\n就在今天，谷歌、亚马逊、Anthropic等巨头集体发声，敦促各机构升级抗量子密码学，引发币圈大恐慌！\n\n因为比特币私钥什么的全都是靠密码学加密的，这个消息一出，币圈大跌、Ant则大涨。 https://t.co/V7L9KiqZuA",
+      "text_short": "踏马的，币圈又出黑天鹅了，这还能好了？\n\n就在今天，谷歌、亚马逊、Anthropic等巨头集体发声，敦促各机构升级抗量子密码学，引发币圈大恐慌！\n\n因为比特币私钥什么的全都是靠密码学加密的，这个消息一出，币圈大跌、Ant则大涨。 https://t.co/V7L9KiqZuA",
+      "url": "https://x.com/Bitebishuqin/status/2128390382987964808",
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 18692,
+        "like_count": 25,
+        "quote_count": 0,
+        "reply_count": 14,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796282785000
     },
     {
       "id": "2128386992912163165",
@@ -89590,6 +91619,137 @@
         ]
       },
       "created_ms": 1796269902000
+    },
+    {
+      "id": "2128330874756432345",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-03T03:29:57.000Z",
+      "text": "🥳接下来重要关注🥳\n\n1️⃣12 月 4 日美国非农就业数据。\n\n2️⃣12 月 9 日 FOMC 决议 + 点阵图 + 鲍威尔发布会。\n\n3️⃣12 月 10 日 CPI 通胀数据，继续验证通胀回落情况。",
+      "text_short": "🥳接下来重要关注🥳\n\n1️⃣12 月 4 日美国非农就业数据。\n\n2️⃣12 月 9 日 FOMC 决议 + 点阵图 + 鲍威尔发布会。\n\n3️⃣12 月 10 日 CPI 通胀数据，继续验证通胀回落情况。",
+      "url": "https://x.com/CryptoFenggebtc/status/2128330874756432345",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1031,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796268597000
+    },
+    {
+      "id": "2128329477021434117",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-03T03:24:24.000Z",
+      "text": "比特币长期资金加速入场，30天吸筹量达8.5万枚BTC\n\nGlassnode发文表示，美元指数（DXY）正接近下降通道上沿阻力位，货币市场流动性趋紧，若美联储再次增加准备金，可能在美元指数面临阻力之际为风险资产提供利好支撑。持续的比特币买盘也有助于解释为何市场处于极度恐慌状态时，BTC价格仍能守住关键支撑位。\n与此同时，过去30天，比特币累积地址增持约8.5万枚BTC，创2022年12月以来最大规模增持潮，上一次出现类似规模的积累发生在熊市底部附近。",
+      "text_short": "比特币长期资金加速入场，30天吸筹量达8.5万枚BTC",
+      "url": "https://x.com/CryptoFenggebtc/status/2128329477021434117",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2407,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "中文偏多"
+        ],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796268264000
+    },
+    {
+      "id": "2128325431619465685",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-03T03:08:19.000Z",
+      "text": "恭喜美股会员群19赚6亏🎉🎉\n恭喜美股会员群19赚6亏🎉🎉\n\n🔝🔝最终获利8484%\n🔝🔝最终获利8484%\n\n美股空间表现优秀，可以观摩观摩！ https://t.co/MjF1309cF7",
+      "text_short": "恭喜美股会员群19赚6亏🎉🎉\n恭喜美股会员群19赚6亏🎉🎉\n\n🔝🔝最终获利8484%\n🔝🔝最终获利8484%\n\n美股空间表现优秀，可以观摩观摩！ https://t.co/MjF1309cF7",
+      "url": "https://x.com/CryptoFenggebtc/status/2128325431619465685",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 681,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796267299000
+    },
+    {
+      "id": "2128325116534947900",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-03T03:07:04.000Z",
+      "text": "12月3日。关注周线潜在的背离信号，上涨前可能还有一次下跌，短期高抛低吸不可追涨杀跌。比特币行情分析 https://t.co/kus9SPl5bC",
+      "text_short": "12月3日。关注周线潜在的背离信号，上涨前可能还有一次下跌，短期高抛低吸不可追涨杀跌。比特币行情分析 https://t.co/kus9SPl5bC",
+      "url": "https://x.com/CryptoFenggebtc/status/2128325116534947900",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1780,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1796267224000
+    },
+    {
+      "id": "2128324659771015344",
+      "username": "CryptoFenggebtc",
+      "author_id": "1629625225376661504",
+      "created_at": "2026-12-03T03:05:15.000Z",
+      "text": "BTC获利1000点出局\n\n58000-62000这个区间的运动已持续10日，震荡适合高抛低吸，区间内可找顶底，双向均有机会实现盈利。 https://t.co/szWyt9CfEw",
+      "text_short": "BTC获利1000点出局\n\n58000-62000这个区间的运动已持续10日，震荡适合高抛低吸，区间内可找顶底，双向均有机会实现盈利。 https://t.co/szWyt9CfEw",
+      "url": "https://x.com/CryptoFenggebtc/status/2128324659771015344",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 644,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "lang": "zh",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1796267115000
     },
     {
       "id": "2128315829574050271",
@@ -91867,7 +94027,7 @@
         "ok": true,
         "count": 10,
         "error": null,
-        "fetchedAt": "2026-12-17T00:40:09.526438+00:00",
+        "fetchedAt": "2026-12-17T02:55:14.507920+00:00",
         "sourceUrl": "https://www.theblockbeats.info/newsflash"
       },
       "items": [
@@ -91958,7 +94118,7 @@
         "ok": true,
         "count": 15,
         "error": null,
-        "fetchedAt": "2026-12-17T00:40:09.526438+00:00",
+        "fetchedAt": "2026-12-17T02:55:14.507920+00:00",
         "sourceUrl": "https://www.panewslab.com/zh/newsflash",
         "via": "https://www.panewslab.com/rss.xml?lang=zh&type=NEWS",
         "verified": "抽 20/100 條 RSS 項目，文章頁 type 全部係 NEWS（PANews 快訊類型）"
