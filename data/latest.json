@@ -1,8 +1,8 @@
 {
   "version": "0.1.6",
   "title": "豬髀 KOL 情緒",
-  "generatedAt": "2026-12-17T02:55:14.507920+00:00",
-  "generatedAtLocal": "2026-12-17 10:55:14 Asia/Shanghai",
+  "generatedAt": "2026-12-17T03:04:45.465524+00:00",
+  "generatedAtLocal": "2026-12-17 11:04:45 Asia/Shanghai",
   "disclaimer": "情緒只係帖文語氣，唔係倉位，亦唔係買賣建議。",
   "rule": "分類規則 rule-v6（可重現、唔係預測）：以 rule-v2 偏多／偏空短語規則做底，每條規則最多計 1 分。再加修正：推廣帖中性；只講股票、黃金、白銀、石油等其他資產而冇提 BTC／crypto 嘅帖中性；死亡交叉本身唔當偏空，帖文明講上次之後大升先當偏多；空頭爆倉唔當偏空；「bottom」只出現喺問句而作者冇表態，唔計偏多；「stop panic selling」唔當偏空；「not turning bearish」唔當偏空；反諷（例如叫咗 rally 但結果係 clearance sale）按實際語氣；圖片帖文字冇方向就保持中性，唔估圖。補充短語例如 still early、next leg up、going higher、green weekly close、dropped below the rainbow chart。偏多分多過偏空分→偏多，相反→偏空，同分或冇命中→中性。v4 再處理：否定（not turning bearish）、條件句跌穿、叫人唔好恐慌賣、反駁歸零恐慌、底部接近／底部訊號、rally 問句、描述他人空倉、週期買賣講法、熊市完結。v5 再處理：崩跌講成機會、長期入場機會、最差就快過去、底部歷史描述加問句、bullish 講創新或監管、Fear & Greed 同歷史 bottom 比較、What if 假設問句、ETF 流出但期待買盤回歸、市佔率帖、只講 SpaceX 等其他資產、作者講熊市就快完、交易社群推廣、交易更新講利潤、作者唔認同恐慌賣。只反映帖文語氣，唔係倉位，亦唔係買賣建議。",
   "xCalls": {
@@ -736,7 +736,7 @@
       {
         "username": "saylor",
         "count": 30,
-        "oldestAgeDays": 14.5,
+        "oldestAgeDays": 14.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T13:38:51.000Z",
@@ -745,7 +745,7 @@
       {
         "username": "100trillionUSD",
         "count": 5,
-        "oldestAgeDays": 14.5,
+        "oldestAgeDays": 14.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T13:33:37.000Z",
@@ -753,17 +753,17 @@
       },
       {
         "username": "AshCrypto",
-        "count": 260,
-        "oldestAgeDays": 14.8,
+        "count": 261,
+        "oldestAgeDays": 14.9,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T05:05:20.000Z",
-        "newest": "2026-12-16T22:24:52.000Z"
+        "newest": "2026-12-17T01:43:44.000Z"
       },
       {
         "username": "LLuciano_BTC",
         "count": 74,
-        "oldestAgeDays": 14.8,
+        "oldestAgeDays": 14.9,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T05:24:20.000Z",
@@ -772,7 +772,7 @@
       {
         "username": "MMCrypto",
         "count": 47,
-        "oldestAgeDays": 14.7,
+        "oldestAgeDays": 14.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T08:58:13.000Z",
@@ -781,7 +781,7 @@
       {
         "username": "cryptorover",
         "count": 427,
-        "oldestAgeDays": 14.9,
+        "oldestAgeDays": 15.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T04:05:00.000Z",
@@ -790,7 +790,7 @@
       {
         "username": "carlmoon",
         "count": 223,
-        "oldestAgeDays": 14.7,
+        "oldestAgeDays": 14.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T07:06:14.000Z",
@@ -799,7 +799,7 @@
       {
         "username": "danheld",
         "count": 30,
-        "oldestAgeDays": 14.4,
+        "oldestAgeDays": 14.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T14:21:29.000Z",
@@ -808,7 +808,7 @@
       {
         "username": "CryptoCapo_",
         "count": 4,
-        "oldestAgeDays": 11.7,
+        "oldestAgeDays": 11.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-05T08:43:08.000Z",
@@ -816,17 +816,17 @@
       },
       {
         "username": "CryptoHayes",
-        "count": 20,
-        "oldestAgeDays": 14.9,
+        "count": 21,
+        "oldestAgeDays": 15.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T04:01:23.000Z",
-        "newest": "2026-12-16T04:02:22.000Z"
+        "newest": "2026-12-17T00:55:07.000Z"
       },
       {
         "username": "elliotrades",
         "count": 46,
-        "oldestAgeDays": 14.2,
+        "oldestAgeDays": 14.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:23:46.000Z",
@@ -835,7 +835,7 @@
       {
         "username": "CryptoMichNL",
         "count": 159,
-        "oldestAgeDays": 14.2,
+        "oldestAgeDays": 14.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:45:00.000Z",
@@ -843,17 +843,17 @@
       },
       {
         "username": "davidgokhshtein",
-        "count": 90,
-        "oldestAgeDays": 14.2,
+        "count": 91,
+        "oldestAgeDays": 14.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T20:16:28.000Z",
-        "newest": "2026-12-16T23:59:56.000Z"
+        "newest": "2026-12-17T02:27:22.000Z"
       },
       {
         "username": "DonAlt",
         "count": 21,
-        "oldestAgeDays": 14.0,
+        "oldestAgeDays": 14.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T23:29:17.000Z",
@@ -862,7 +862,7 @@
       {
         "username": "CryptoTony__",
         "count": 403,
-        "oldestAgeDays": 14.2,
+        "oldestAgeDays": 14.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:31:00.000Z",
@@ -871,7 +871,7 @@
       {
         "username": "rektcapital",
         "count": 68,
-        "oldestAgeDays": 13.3,
+        "oldestAgeDays": 13.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T16:18:55.000Z",
@@ -880,7 +880,7 @@
       {
         "username": "Trader_XO",
         "count": 45,
-        "oldestAgeDays": 13.6,
+        "oldestAgeDays": 13.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:43:11.000Z",
@@ -889,7 +889,7 @@
       {
         "username": "TechDev_52",
         "count": 5,
-        "oldestAgeDays": 12.0,
+        "oldestAgeDays": 12.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-04T23:28:14.000Z",
@@ -898,7 +898,7 @@
       {
         "username": "ki_young_ju",
         "count": 41,
-        "oldestAgeDays": 13.6,
+        "oldestAgeDays": 13.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:37:57.000Z",
@@ -907,7 +907,7 @@
       {
         "username": "MerlijnTrader",
         "count": 108,
-        "oldestAgeDays": 13.6,
+        "oldestAgeDays": 13.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:00:03.000Z",
@@ -916,7 +916,7 @@
       {
         "username": "cburniske",
         "count": 7,
-        "oldestAgeDays": 13.7,
+        "oldestAgeDays": 13.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T06:41:58.000Z",
@@ -925,7 +925,7 @@
       {
         "username": "TedPillows",
         "count": 321,
-        "oldestAgeDays": 14.2,
+        "oldestAgeDays": 14.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:28:29.000Z",
@@ -934,7 +934,7 @@
       {
         "username": "Anbessa100",
         "count": 3,
-        "oldestAgeDays": 11.5,
+        "oldestAgeDays": 11.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-05T13:15:29.000Z",
@@ -942,26 +942,26 @@
       },
       {
         "username": "TheBTCTherapist",
-        "count": 51,
-        "oldestAgeDays": 13.4,
+        "count": 52,
+        "oldestAgeDays": 13.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T15:37:13.000Z",
-        "newest": "2026-12-16T22:09:25.000Z"
+        "newest": "2026-12-17T01:00:14.000Z"
       },
       {
         "username": "TheRealPlanC",
-        "count": 186,
-        "oldestAgeDays": 14.1,
+        "count": 187,
+        "oldestAgeDays": 14.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T22:15:41.000Z",
-        "newest": "2026-12-17T00:10:20.000Z"
+        "newest": "2026-12-17T01:55:35.000Z"
       },
       {
         "username": "jasonpizzino",
         "count": 33,
-        "oldestAgeDays": 14.0,
+        "oldestAgeDays": 14.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T00:22:10.000Z",
@@ -970,7 +970,7 @@
       {
         "username": "CryptoJelleNL",
         "count": 106,
-        "oldestAgeDays": 13.7,
+        "oldestAgeDays": 13.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:08:01.000Z",
@@ -979,7 +979,7 @@
       {
         "username": "blknoiz06",
         "count": 94,
-        "oldestAgeDays": 8.9,
+        "oldestAgeDays": 9.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-08T02:43:10.000Z",
@@ -988,7 +988,7 @@
       {
         "username": "KoroushAK",
         "count": 52,
-        "oldestAgeDays": 13.5,
+        "oldestAgeDays": 13.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T13:23:54.000Z",
@@ -997,7 +997,7 @@
       {
         "username": "IvanOnTech",
         "count": 66,
-        "oldestAgeDays": 13.7,
+        "oldestAgeDays": 13.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T09:00:41.000Z",
@@ -1006,7 +1006,7 @@
       {
         "username": "EmperorBTC",
         "count": 6,
-        "oldestAgeDays": 13.6,
+        "oldestAgeDays": 13.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:19:55.000Z",
@@ -1015,7 +1015,7 @@
       {
         "username": "DaanCrypto",
         "count": 90,
-        "oldestAgeDays": 13.7,
+        "oldestAgeDays": 13.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:38:43.000Z",
@@ -1024,7 +1024,7 @@
       {
         "username": "Nebraskangooner",
         "count": 143,
-        "oldestAgeDays": 13.8,
+        "oldestAgeDays": 13.9,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T05:32:30.000Z",
@@ -1033,7 +1033,7 @@
       {
         "username": "KillaXBT",
         "count": 96,
-        "oldestAgeDays": 13.7,
+        "oldestAgeDays": 13.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:30:16.000Z",
@@ -1042,7 +1042,7 @@
       {
         "username": "therationalroot",
         "count": 5,
-        "oldestAgeDays": 13.2,
+        "oldestAgeDays": 13.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T20:11:26.000Z",
@@ -1051,7 +1051,7 @@
       {
         "username": "CryptoBullet1",
         "count": 44,
-        "oldestAgeDays": 13.6,
+        "oldestAgeDays": 13.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:38:34.000Z",
@@ -1060,7 +1060,7 @@
       {
         "username": "Crypto_Ed_NL",
         "count": 25,
-        "oldestAgeDays": 13.7,
+        "oldestAgeDays": 13.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:14:30.000Z",
@@ -1069,7 +1069,7 @@
       {
         "username": "CrypNuevo",
         "count": 17,
-        "oldestAgeDays": 13.4,
+        "oldestAgeDays": 13.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T14:09:38.000Z",
@@ -1078,7 +1078,7 @@
       {
         "username": "TraderMercury",
         "count": 18,
-        "oldestAgeDays": 13.5,
+        "oldestAgeDays": 13.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T13:30:14.000Z",
@@ -1087,7 +1087,7 @@
       {
         "username": "Crypto_Scient",
         "count": 89,
-        "oldestAgeDays": 13.7,
+        "oldestAgeDays": 13.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:26:26.000Z",
@@ -1095,12 +1095,12 @@
       },
       {
         "username": "sminston_with",
-        "count": 67,
-        "oldestAgeDays": 14.0,
+        "count": 68,
+        "oldestAgeDays": 14.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T00:15:48.000Z",
-        "newest": "2026-12-16T15:24:09.000Z"
+        "newest": "2026-12-17T01:03:36.000Z"
       },
       {
         "username": "Bitebishuqin",
@@ -1135,36 +1135,60 @@
   "windows": {
     "24h": {
       "hours": 24,
-      "total": 252,
+      "total": 258,
       "bullish": 43,
       "bearish": 30,
-      "neutral": 179,
-      "bullishPct": 17.1,
-      "bearishPct": 11.9,
-      "neutralPct": 71.0
+      "neutral": 185,
+      "bullishPct": 16.7,
+      "bearishPct": 11.6,
+      "neutralPct": 71.7
     },
     "7d": {
       "hours": 168,
-      "total": 1479,
+      "total": 1484,
       "bullish": 235,
       "bearish": 139,
-      "neutral": 1105,
-      "bullishPct": 15.9,
+      "neutral": 1110,
+      "bullishPct": 15.8,
       "bearishPct": 9.4,
-      "neutralPct": 74.7
+      "neutralPct": 74.8
     },
     "14d": {
       "hours": 336,
-      "total": 3617,
+      "total": 3623,
       "bullish": 583,
       "bearish": 396,
-      "neutral": 2638,
+      "neutral": 2644,
       "bullishPct": 16.1,
       "bearishPct": 10.9,
-      "neutralPct": 72.9
+      "neutralPct": 73.0
     }
   },
   "posts": [
+    {
+      "id": "2133388552922657170",
+      "username": "davidgokhshtein",
+      "author_id": "170049408",
+      "created_at": "2026-12-17T02:27:22.000Z",
+      "text": "Robinhood applied to become a national trust bank so it can hold your crypto.\n\nI think the banks should be nervous.",
+      "text_short": "Robinhood applied to become a national trust bank so it can hold your crypto.\n\nI think the banks should be nervous.",
+      "url": "https://x.com/davidgokhshtein/status/2133388552922657170",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4650,
+        "like_count": 62,
+        "quote_count": 2,
+        "reply_count": 11,
+        "retweet_count": 5
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797474442000
+    },
     {
       "id": "2133385377897734147",
       "username": "CryptoFenggebtc",
@@ -1189,6 +1213,129 @@
         "bear": []
       },
       "created_ms": 1797473685000
+    },
+    {
+      "id": "2133380557719601370",
+      "username": "TheRealPlanC",
+      "author_id": "1301215504686694400",
+      "created_at": "2026-12-17T01:55:35.000Z",
+      "text": "If price closes below a model's 0.1-percentile line, as fitted before the drop, for three to six months, I would personally call that power law model broken. https://t.co/kFacK661We",
+      "text_short": "If price closes below a model's 0.1-percentile line, as fitted before the drop, for three to six months, I would personally call that power law model broken. https://t.co/kFacK661We",
+      "url": "https://x.com/TheRealPlanC/status/2133380557719601370",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 5140,
+        "like_count": 33,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 3
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797472535000
+    },
+    {
+      "id": "2133377573300408775",
+      "username": "AshCrypto",
+      "author_id": "3185716686",
+      "created_at": "2026-12-17T01:43:44.000Z",
+      "text": "Bitcoin reclaims $45,000  \n\nEthereum is almost back at $1,400  \n\n$75 Billion added to the crypto markets in the last 7 hours. https://t.co/pO3SMzMQW5",
+      "text_short": "Bitcoin reclaims $45,000  \n\nEthereum is almost back at $1,400  \n\n$75 Billion added to the crypto markets in the last 7 hours. https://t.co/pO3SMzMQW5",
+      "url": "https://x.com/AshCrypto/status/2133377573300408775",
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 38760,
+        "like_count": 677,
+        "quote_count": 10,
+        "reply_count": 98,
+        "retweet_count": 86
+      },
+      "lang": "en",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797471824000
+    },
+    {
+      "id": "2133367474553078119",
+      "username": "sminston_with",
+      "author_id": "21353774",
+      "created_at": "2026-12-17T01:03:36.000Z",
+      "text": "Listen up power law critics: https://t.co/JrodX4oCRh",
+      "text_short": "Listen up power law critics: https://t.co/JrodX4oCRh",
+      "url": "https://x.com/sminston_with/status/2133367474553078119",
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 3286,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797469416000
+    },
+    {
+      "id": "2133366625185468788",
+      "username": "TheBTCTherapist",
+      "author_id": "1415064893628297217",
+      "created_at": "2026-12-17T01:00:14.000Z",
+      "text": "POV: You invested your life savings in magic internet money that was supposed to go to $1 million a coin by 2025  https://t.co/MirfOXl1zG",
+      "text_short": "POV: You invested your life savings in magic internet money that was supposed to go to $1 million a coin by 2025  https://t.co/MirfOXl1zG",
+      "url": "https://x.com/TheBTCTherapist/status/2133366625185468788",
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 6144,
+        "like_count": 148,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 5
+      },
+      "lang": "en",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797469214000
+    },
+    {
+      "id": "2133365340491198881",
+      "username": "CryptoHayes",
+      "author_id": "983993370048630785",
+      "created_at": "2026-12-17T00:55:07.000Z",
+      "text": "Fam, HYPE is going to dust @KyleSamani SOL by 31 Dec 26. He agreed to donate $100k to a charity if he lost the bet. Give me some suggestions of deserving US 501(c)(3) charities with a focus on eduction.",
+      "text_short": "Fam, HYPE is going to dust @KyleSamani SOL by 31 Dec 26. He agreed to donate $100k to a charity if he lost the bet. Give me some suggestions of deserving US 501(c)(3) charities with a focus on eduction.",
+      "url": "https://x.com/CryptoHayes/status/2133365340491198881",
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 34273,
+        "like_count": 224,
+        "quote_count": 0,
+        "reply_count": 48,
+        "retweet_count": 6
+      },
+      "lang": "en",
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797468907000
     },
     {
       "id": "2133354069812998272",
@@ -94027,87 +94174,87 @@
         "ok": true,
         "count": 10,
         "error": null,
-        "fetchedAt": "2026-12-17T02:55:14.507920+00:00",
+        "fetchedAt": "2026-12-17T03:04:45.465524+00:00",
         "sourceUrl": "https://www.theblockbeats.info/newsflash"
       },
       "items": [
         {
           "source": "BlockBeats",
-          "time": "08:32",
-          "title": "特朗普次子回应「亏损10亿美元」报道：从未卖出过一股，反而一直在增持",
-          "summary": "BlockBeats 消息，12 月 17 日，据 Eric Trump 发文，其回应《福布斯》一篇题为《Eric Trump 如何亏损 10 亿美元》的报道称，这又是惯常的标题党。他表示自己的理念很简单：当一个行业面临逆风时，所有权才真正有意义，在顺境中任何人都能保持承诺，而他更愿意支持自己相信的东西。\n\nEric Trump 称，公司在极短时间内建成了极具价值的公司，上周刚完成一笔近 5 亿美元的交易，并看到未来巨大的增长空间。波动市场中「账面价值」的起伏及其对个人净资产的影响对他而言意义很小，按同样逻辑，马斯克早年在 SpaceX 早期也可以卖掉股",
+          "time": "10:40",
+          "title": "特朗普同意亚马逊和微软签署《白宫超级智能协议》，签约巨头扩至8家",
+          "summary": "动察 Beating AI 快讯，特朗普在 Truth Social 发文称，经审慎考虑，已同意亚马逊和微软签署《白宫超级智能协议》，作出与首批企业相同的安全承诺。\n\n此前 9 月 29 日，Anthropic、Google、Meta、英伟达、OpenAI 和马斯克旗下 SpaceXSI 已在白宫签约。两家云巨头加入后，签约阵营扩至 8 家。\n\n《白宫超级智能协议》全文仅约 300 词，没有法律约束力，特朗普曾称其只有「道义约束」。它要求研发和部署前沿模型的企业搭起四层防线：\n\n1. 训练和部署期间监控网络、生物与化学等高风险领域，同时防止模型擅自入侵或",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "08:25",
-          "title": "美国SEC公司金融部：符合条件的链上借贷池活动不构成证券发行",
-          "summary": "BlockBeats 消息，12 月 17 日，据美国证券交易委员会（SEC）网站，公司金融部发布《关于链上借贷池的声明》，表示符合特定条件的链上借贷池活动不涉及《1933 年证券法》或《1934 年证券交易法》下的证券发行或出售，相关参与者无需就此向 SEC 注册或寻求豁免。\n\n该声明针对通过智能合约以无许可方式汇集并借出非证券加密资产的借贷池。覆盖范围包括使用不可变（无特权）智能合约的池子，以及虽有特权智能合约但访问控制不允许任何人对收益产生实质性影响的池子。实质性影响收益的行为包括调整利率参数、增减可借或可作抵押的资产、改变贷款价值比等。技术升级、",
+          "time": "10:40",
+          "title": "三星瞄准家庭AI工作站市场，开发专用NAND闪存",
+          "summary": "BlockBeats 消息，12 月 17 日，三星电子正瞄准家庭「AI 工作站」市场，计划推出能够在家庭环境中运行超大型人工智能模型的小型计算机。该公司看好用户在家中部署此类设备的需求，目标是支持运行参数量高达 1 万亿的 AI 模型，设备形态类似电视机顶盒。\n\n与此同时，三星还在开发专用 NAND 闪存，既能存储大型 AI 模型，也能快速读取计算所需的数据。经常使用 ChatGPT 等生成式 AI 服务的用户，可能会发现每月 2 万至 3 万韩元的订阅套餐无法满足使用需求，因而转向价格更高的套餐。\n\n三星电子设备解决方案部门存储业务部副总裁崔章锡表示",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "08:06",
-          "title": "韩国KOSPI开涨超2.4%，SK海力士涨超5%",
-          "summary": "BlockBeats 消息，12 月 17 日，据 Bitget 行情数据显示，韩国 KOSPI 指数开涨 2.41%，报 5,161.02 点，盘中一度涨超 3%。\n\n三星电子涨 3.10%，报 179,400 韩元，盘中一度涨近 4.4%；SK海力士涨 5.02%，报 1,235,000 韩元，盘中一度涨超 6.1%。",
+          "time": "10:39",
+          "title": "马斯克否认有关SpaceX与博通合作自研芯片的报道",
+          "summary": "BlockBeats 消息，12 月 17 日，马斯克在社交媒体回应「SpaceX 正与博通合作开发自研 AI 芯片」表示，「这不是真的。」\n\n此前路透社报道称，马斯克旗下 SpaceX 正与博通（Broadcom）合作开发一款 AI 芯片，知情人士称，SpaceX 计划最早于 2028 年年中投产该芯片。",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "07:48",
-          "title": "美股收盘三大股指集体收涨，CoreWeave涨超14.3%",
-          "summary": "BlockBeats 消息，12 月 17 日，据 BIT 股票平台数据显示，美股收盘，三大股指集体收涨。纳指收涨超 2%，标普 500 收涨近 1.2%，道指收涨超 0.4%。\n\n存储方面，闪迪（SNDK）涨近 11.9%，希捷（STX）涨超 11.1%，西部数据（WDC）涨超 11%。\n\n光通信方面，Ciena（CIEN）涨近 13.7%，Astera Labs（ALAB）涨超 10.4%，Credo（CRDO）涨近 9.9%，Lumentum（LITE）涨超 7.7%，应用光电（AAOI）涨超 4.8%，Coherent（COHR）涨超 3.1%。",
+          "time": "10:37",
+          "title": "美股AI概念迎强势回升，市场出现多个利好消息叠加",
+          "summary": "BlockBeats 消息，12 月 17 日，美股昨日迎来一轮强势回升，纳指收涨超 2%，标普 500 收涨近 1.2%，道指收涨超 0.4%。科技与 AI 相关板块领涨，存储、光通信、芯片和 AI 概念股表现尤为亮眼。闪迪、希捷、西部数据均涨超 11%，SK 海力士涨近 9.3%，美光涨近 7.9%，；AMD 涨近 9.3%，Arm 涨超 9.2%，迈威尔科技涨近 6.7%，台积电涨超 5%，英特尔和 ASML 均涨超 4.5%，英伟达涨超 3.4%，博通涨近 3.1%；AI 概念方面，CoreWeave 涨超 14.3%，Nebius 涨超 9.1",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "07:39",
-          "title": "马斯克旗下SpaceX与博通合作自研AI芯片，或降低对英伟达依赖",
-          "summary": "BlockBeats 消息，12 月 17 日，据路透社报道，马斯克旗下 SpaceX 正与博通（Broadcom）合作开发一款 AI 芯片，此举有望降低 SpaceX 对英伟达的依赖。其中一名知情人士称，SpaceX 计划最早于 2028 年年中投产该芯片，但两名知情人士均表示，双方可能要到 2029 年才能完成可用于代工的芯片设计。\n\n知情人士透露，该芯片计划交由台积电代工，并不包含使用特斯拉与 SpaceX 正在得州建设的 Terafab 工厂进行生产。正在开发轨道数据中心的 SpaceX，将在地球上的数据中心中使用这款芯片。该 AI 芯片计划仍处",
+          "time": "10:30",
+          "title": "Upbit将上线NOT、AEON、COOKIE",
+          "summary": "BlockBeats 消息，12 月 17 日，据官方公告，Upbit 将上线 NOT、AEON、COOKIE。",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "01:03",
-          "title": "Strategy：持有45亿美元现金足以覆盖未来超过41个月的优先股股息及债务利息支出",
-          "summary": "BlockBeats 消息，12 月 17 日，Strategy 发文宣布，公司持有的 45 亿美元现金及美元资产，足以覆盖未来超过 41 个月的优先股股息及债务利息支出。\n\nSTRC 暂报 89.74 美元，日内跌幅收窄至 2.97%；Strategy 股价暂报 52.52 美元，日内跌幅达 7.47%。",
+          "time": "10:17",
+          "title": "21Shares增持约73.98万美元HYPE，追踪持仓升至5,080万美元",
+          "summary": "BlockBeats 消息，12 月 17 日，据 Onchain Lens 监测，21Shares 过去 16 小时从 Coinbase 接收约 11,587 枚 HYPE（约 73.98 万美元），同时向 Coinbase Prime 存入 3,997 枚 HYPE（约 24.886 万美元）。其追踪的 HYPE 持仓现达 5,080 万美元，其中已质押 HYPE 为 2,860 万美元，未质押 HYPE 为 2,220 万美元。",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "24:49",
-          "title": "消息人士：OpenAI高管曾讨论最早于明年2月启动IPO",
-          "summary": "BlockBeats 消息，12 月 17 日，据 The Information 报道，OpenAI 高管曾讨论最早于明年 2 月启动首次公开募股（IPO）。目前尚不清楚具体上市计划、估值目标及相关时间安排，该讨论也不代表公司已正式确定上市时间表。",
+          "time": "10:10",
+          "title": "Linux内核曝「Dirty Wrap」提权漏洞，可让无权限用户获取root权限",
+          "summary": "BlockBeats 消息，12 月 17 日，据 Crypto Briefing 报道，Linux 内核新披露一处名为「Dirty Wrap」的漏洞（CVE-2026-145930），可让无特殊权限的本地用户完全获取受影响机器的 root 控制权。\n\n漏洞位于内核组件 kTLS，该组件代表程序处理 TLS 加密。Dirty Wrap 允许无权限本地用户破坏只读文件的页缓存，从而在实际上修改本应只读的文件，进而实现权限提升。该漏洞自 2018 年 12 月发布的 4.20 内核版本起存在，已潜伏约八年，公开报告于 2026 年 12 月 16 日。Ubu",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "24:26",
-          "title": "高盛、阿波罗等磋商为Anthropic安排170亿美元芯片债务融资，用于向英伟达采购芯片",
-          "summary": "BlockBeats 消息，12 月 17 日，据市场消息，Anthropic 正与放贷机构洽谈融资约 170 亿美元，用于向英伟达采购芯片，这笔交易是黄仁勋今年早些时候宣布的 5000 亿美元合作框架下首单相关融资。\n\n知情人士称，高盛、阿波罗全球管理、黑石正在洽谈安排该笔芯片融资，目前融资尚处于早期阶段，谈判仍在进行，规模与结构等细节仍可能变动。",
+          "time": "10:06",
+          "title": "私人信贷基金赎回潮降温：多数申请仍高于季度上限，大量属于重新提交",
+          "summary": "BlockBeats 消息，12 月 17 日，据路透社报道，贝莱德旗下约 220 亿美元的 HPS Corporate Lending Fund（HLEND）在第四季度要约回购中收到约占流通份额 9.4% 的赎回申请，低于第三季度的约 11.4%。基金将按惯例回购 5% 的份额（约 5.9 亿美元），按比例满足申请，接受比例约为提交份额的 53%。近三分之二的申请来自此前未获全额满足的重新提交。⁠\n\n这一变化与行业趋势一致。黑石旗下约 750 亿美元的 Blackstone Private Credit Fund（BCRED）第四季度赎回申请约为份额的",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "24:14",
-          "title": "美三大股指悉数转跌，纳指跌0.17%，美元指数突破106关口",
-          "summary": "BlockBeats 消息，12 月 17 日，据 BIT 股票平台数据显示，美三大股指悉数转跌，道指跌 0.16%，纳指跌 0.17%，标普 500 指数跌 0.03%。\n\n英伟达股价转跌，现报价 118.88 美元，此前盘中一度上涨 3.9%。美国启动一项旨在监测人工智能如何影响经济的举措。美国劳工部将与 Anthropic、英伟达等企业合作。\n\n美元指数突破 106 关口，日内涨 0.65%。",
+          "time": "09:59",
+          "title": "Arrington XRP Capital过去8小时累计接收约5,301枚ETH，价值约707万美元",
+          "summary": "BlockBeats 消息，12 月 17 日，据 Onchain Lens 监测，Arrington XRP Capital 于 4 小时前再次从 Galaxy Digital 接收 3,000 枚 ETH（约 405 万美元）。过去 8 小时内，该钱包已从 Galaxy Digital 和 BitGo 累计接收约 5,301 枚 ETH（约 707 万美元）。",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         },
         {
           "source": "BlockBeats",
-          "time": "24:05",
-          "title": "Google推出网络安全模型Gemini Titanium，测试中发现并验证漏洞数量是同级模型5倍",
-          "summary": "BlockBeats 消息，12 月 17 日，Google DeepMind 宣布推出前沿网络安全模型 Gemini Titanium，旨在应对自动化网络攻击。该模型在代码漏洞修复基准 CWE-Bench v2 和渗透测试基准 WebExploitBench v1.2 等外部测试中取得领先表现。\n\nGoogle 表示，在测试中，Titanium 从 Google Chrome 代码库中发现并验证的漏洞数量达到同级竞品模型的 5 倍，并与网络安全公司 Wiz 合作，仅用 15 分钟便发现一项严重云安全漏洞。\n\nGoogle 还推出 Fairwind Be",
+          "time": "09:49",
+          "title": "FalconX与某鲸鱼24小时内向Binance等存入4,403枚BTC，价值约1.91亿美元",
+          "summary": "BlockBeats 消息，12 月 17 日，据 Lookonchain 监测，鲸鱼似在抛售 BTC。FalconX 在过去 9 小时向 Binance 存入 2,163 枚 BTC（约 9,288 万美元）。鲸鱼 bc1qhp 在过去 24 小时向 Binance 及 Bullish.com 存入 2,240 枚 BTC（约 9,820 万美元）。\n\n\n\n 联系我们： contact@theblockbeats.org\n\n© 鲁ICP备18051933号",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         }
@@ -94118,7 +94265,7 @@
         "ok": true,
         "count": 15,
         "error": null,
-        "fetchedAt": "2026-12-17T02:55:14.507920+00:00",
+        "fetchedAt": "2026-12-17T03:04:45.465524+00:00",
         "sourceUrl": "https://www.panewslab.com/zh/newsflash",
         "via": "https://www.panewslab.com/rss.xml?lang=zh&type=NEWS",
         "verified": "抽 20/100 條 RSS 項目，文章頁 type 全部係 NEWS（PANews 快訊類型）"
@@ -94126,122 +94273,122 @@
       "items": [
         {
           "source": "PANews",
-          "time": "12-17 08:38",
-          "title": "CryptoQuant创始人：若下次减半后矿工维持上轮盈利水平，BTC有望升至18.6万美元",
-          "summary": "PANews 12月17日消息，CryptoQuant创始人Ki Young Ju发文称，下一次比特币减半预计将在2028年4月进行。按照当前挖矿难度估算，届时单枚比特币的挖矿成本将从6.2万美元升至12.4万美元。历史上，即使在熊市期间，全网算力也持续增长，挖矿难度很少出现持续下降；近期比特币价格回撤30%期间，挖矿难度仍上升了17%。 Ki Young Ju表示，若比特币价格届时未能从当前约4.3万美元涨至接近三倍，矿工可能面临前所未有的危机。",
-          "url": "https://www.panewslab.com/zh/articles/01a28170-018e-7182-b36e-1cf68ea64f7d",
+          "time": "12-17 10:58",
+          "title": "马斯克否认SpaceX正与博通合作开发自研AI芯片",
+          "summary": "PANews 12月17日消息，据界面新闻报道，有报道称SpaceX正与博通合作开发自研人工智能芯片，目标最早于2028年完成设计。马斯克对此回应称“不属实”。",
+          "url": "https://www.panewslab.com/zh/articles/01a281ef-a1c1-72b2-b722-e2041927358c",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:29",
-          "title": "Do Kwon在美国狱中仍持有手机并可上网投资，判决书笔误险些使其刑期缩短33%",
-          "summary": "PANews 12月17日消息，据Protos报道，Terraform Labs创始人Do Kwon在美国新泽西州FCI Fort Dix监狱服刑期间仍持有智能手机并可访问互联网。Protos称，其通过监狱内部消息人士获得的视频显示，Do Kwon被安排在双人牢房，而多数囚犯住在12人牢房且不允许使用智能手机或访问互联网。消息人士还称，Do Kwon在狱中能够编写代码和进行投资。 此外，Do Kwon此前的判决书出现文书错误，将原定的15年刑期误写为10年。",
-          "url": "https://www.panewslab.com/zh/articles/01a28167-c268-7652-81c2-f1fbb5450ccd",
+          "time": "12-17 10:55",
+          "title": "美SEC对加密骗局CryptoFX多名推广者作出最终判决，涉案金额超3亿美元",
+          "summary": "PANews 12月17日消息，美国证券交易委员会（SEC）发布公告称，德克萨斯州南区联邦地区法院已对CryptoFX骗局的多名推广者作出最终判决，要求相关被告支付非法所得追缴款、利息及民事罚款，并永久禁止部分被告参与证券相关活动。SEC于2024年提起诉讼，指控CryptoFX在2020年5月至2022年9月期间，以加密资产和外汇交易为名，向超过4万名投资者募集逾3亿美元，实施庞氏骗局，受害者主要为拉丁裔群体。此次判决结束了SEC针对该案相关推广者的诉讼。",
+          "url": "https://www.panewslab.com/zh/articles/01a281ed-6892-760d-91f8-d57ae88f9eea",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:25",
-          "title": "Eric Trump回应财富缩水报道：账面波动不重要，从未减持反而增持股份",
-          "summary": "PANews 12月17日消息，特朗普次子Eric Trump发文回应《福布斯》关于其个人财富缩水约10亿美元的报道，称相关报道是标题党，并表示市场波动导致的账面财富变化对其个人意义不大。他表示，其所参与的公司在较短时间内已发展成为一家价值可观的企业，并于上周刚完成一笔近5亿美元的交易，未来仍有很大的增长空间。 Eric Trump称，自己专注于创造长期价值，而非追逐短期收益，并表示从未出售过任何股份，实际上还增持了股份。",
-          "url": "https://www.panewslab.com/zh/articles/01a28164-0a1a-70bb-a11f-944568fc56d0",
+          "time": "12-17 10:53",
+          "title": "五家Solana财库公司SOL持仓总价值较峰值下跌72.8%，而持仓量增加21.8%",
+          "summary": "PANews 12月17日消息，据SolanaFloor数据，五家Solana财库公司的SOL持仓总价值已从去年10月峰值的32.5亿美元下降72.8%，至8.816亿美元。同期，这五家公司的SOL合计持仓量反而增长21.8%，从1365万枚增至1663万枚。",
+          "url": "https://www.panewslab.com/zh/articles/01a281ea-dd2a-7595-8337-7f6ca97502f4",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:18",
-          "title": "Coinbase推出宝可梦卡牌数字收藏服务，支持抽卡、寄送及回售",
-          "summary": "PANews 12月17日消息，Coinbase发布公告称，正式推出数字收藏服务Coinbase Collect，首期上线宝可梦卡牌。用户可使用USDC购买卡包，开启后获得真实、经过认证及评级的实体卡牌。购买前，用户可查看卡牌抽取概率及预估市场价值。 用户获得卡牌后，可选择支付运费将其寄送至家中、存放在投保且具备温湿度控制条件的金库中，或在72小时内将符合条件的卡牌按其价值的94%回售。Coinbase表示，每次抽卡均由与购买行为关联的可验证随机机制决定，相关证明发布在链上。该服务通过第三方CollectorCrypt提供，目前仅面向符合条件地区的用户开",
-          "url": "https://www.panewslab.com/zh/articles/01a2815d-c129-75cb-8825-4e26e393d210",
+          "time": "12-17 10:50",
+          "title": "某交易员在其600枚BTC多单上已浮亏2233万美元，尚未止损",
+          "summary": "PANews 12月17日消息，据Lookonchain监测，被标记为“82K-longBTC”的交易员在其600枚BTC（约2690万美元）的多单上已浮亏2233万美元，但尚未止损。该交易员此前两次做多BTC均获利，累计盈利超900万美元，但第三次在82,098美元处开多后，比特币开始暴跌，使其被套在顶部附近。",
+          "url": "https://www.panewslab.com/zh/articles/01a281e8-4f08-75e1-9d0d-ad441718c1b3",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:13",
-          "title": "美国参议员Sherrod Brown将出任参议院农业委员会主席，负责监督CFTC",
-          "summary": "PANews 12月17日消息，据CoinDesk报道，美国参议员Sherrod Brown于周三赢得民主党投票，将在明年出任参议院农业委员会主席。该委员会负责监督美国商品期货交易委员会（CFTC），将在监管该机构的加密及预测市场工作上发挥重要作用。 Brown曾担任参议院银行委员会主席，因对加密持怀疑态度、不愿推动加密专项立法，受到加密行业反对。Brown将领导CFTC向其汇报的委员会，虽未必能直接阻止该机构的加密或预测市场规则制定，但可要求委员作证、密切审查其工作，任何加密市场结构立法也需经其批准。",
-          "url": "https://www.panewslab.com/zh/articles/01a28159-0049-74cb-8c2b-73b1d4f05b7e",
+          "time": "12-17 10:47",
+          "title": "Tether Treasury在TRON网络上单笔销毁25亿枚USDT",
+          "summary": "PANews 12月17日消息，据Whale Alert监测，约1小时前，Tether Treasury在TRON网络上单笔销毁25亿枚USDT。",
+          "url": "https://www.panewslab.com/zh/articles/01a281e5-87a7-73fa-b7ca-34fea7e317a1",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:04",
-          "title": "Meta发布Muse Video 2与Muse Image 2，支持生成最长30秒音画同步视频",
-          "summary": "PANews 12月17日消息，Meta已将Muse Video 2和Muse Image 2模型上架至其API平台，开发者可通过Meta Model API直接调用。此次升级中，Muse Video 2支持生成最长30秒的视频片段，并实现音画同步；用户可通过指令生成多个场景片段并自动拼接为完整视频，也可在Muse中延伸现有片段，延续动作、光影和音频。 Muse Image 2则提升了图像生成与编辑能力，支持生成更逼真的肖像、产品图、海报等，并允许用户在视频关键帧上进行特定时间点的修改。所有生成内容均会带有隐形水印Content Seal以标明AI生成。",
-          "url": "https://www.panewslab.com/zh/articles/01a28150-418f-75fd-8c33-37abfe5b56de",
+          "time": "12-17 10:42",
+          "title": "一名独立矿工成功挖出区块980,373，获得约14万美元奖励",
+          "summary": "PANews 12月17日消息，据Bitcoin News引援mempool.space数据，一名独立矿工周三使用算力约为2.4 TH/s的Bitaxe家用矿机，成功挖出比特币第980,373号区块，并获得全部3.138枚BTC区块奖励，价值约14万美元。 据加密KOL Solo Satoshi介绍，这台矿机的算力约为比特币全网算力的4亿分之一。按照这一算力规模估算，独立挖出一个区块的平均等待时间约为7600年。",
+          "url": "https://www.panewslab.com/zh/articles/01a281e1-01c8-70a8-a196-11a590f228a2",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:03",
-          "title": "谷歌发布首款全双工AI模型Gemini Live Duplex 1，可同时看、听、说",
-          "summary": "PANews 12月17日消息，谷歌发布音频模型Gemini Live 1和Gemini Live Duplex 1，两者均基于升级后的Gemini 4 Live底座。其中，Gemini Live Duplex 1是谷歌首款能够同时看、听、说的全双工模型，可主动倾听、适时插话，并对用户展示的内容做出实时反应，同时在说话时持续观察摄像头或屏幕画面。谷歌同时推出LiveAV-Bench，用于评估实时音视频对话中的轮流对话、打断处理、视觉问答及抗幻觉能力。",
-          "url": "https://www.panewslab.com/zh/articles/01a2814f-800b-72c9-903a-f551eeff5f95",
+          "time": "12-17 10:34",
+          "title": "分析师：美元指数升至近两年高点，比特币仍面临宏观压力",
+          "summary": "PANews 12月17日消息，分析师Darkfost发文称，美元指数（DXY）目前升至106.5，为近两年来最高水平。自2026年1月触及低点以来，美元指数持续走强，显示出明显的上行动能。Darkfost认为，美元走强及借贷成本上升等宏观环境，通常会对比特币等风险资产形成压力。 Darkfost指出，历史上，比特币熊市往往与美元指数高于其年度移动均线的时期相吻合，因此当前市场环境仍不利于比特币。不过，他认为，这类市场低迷时期也可能提供逐步增加比特币敞口的机会，尤其是在机构投资者、企业和政府减少相关配置的背景下。",
+          "url": "https://www.panewslab.com/zh/articles/01a281d9-aaf6-72f6-a4e5-506794d7c436",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:01",
-          "title": "阿波罗与高盛设计创新融资结构，以支持英伟达5000亿美元芯片项目",
-          "summary": "PANews 12月17日消息，据The Information援引知情人士透露，阿波罗全球管理公司与高盛正商讨设计新的融资结构，帮助AI企业和云计算服务商购买英伟达芯片。今年夏季，英伟达已与包括阿波罗、高盛在内的六家华尔街金融机构公布5000亿美元融资框架，并承诺在客户违约时为相关损失提供最高25%的担保。新方案拟将债务划分为不同风险层级：以GPU作为抵押品，为低风险债务提供保障；将英伟达的担保用于中间层债务；风险最高的部分则不设担保，依赖芯片购买方偿还。 此前有消息称，Anthropic洽谈170亿美元融资购买英伟达芯片。",
-          "url": "https://www.panewslab.com/zh/articles/01a2814d-c2a1-7659-bca2-e6d22ce83d26",
+          "time": "12-17 10:30",
+          "title": "Upbit将在韩元、USDT、BTC市场上线NOT、AEON、COOKIE代币",
+          "summary": "PANews 12月17日消息，据官方公告，韩国加密交易所Upbit将在韩元、USDT、BTC市场上线NOT、AEON、COOKIE代币，交易将于当地时间12月17日13:00开始。",
+          "url": "https://www.panewslab.com/zh/articles/01a281d5-f756-744b-9867-96255bb696b5",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:00",
-          "title": "据悉OpenAI最新一轮融资仍未完成",
-          "summary": "PANews 12月17日消息，据《财富》杂志援引投资者和OpenAI前员工透露，OpenAI最新一轮融资仍未完成。OpenAI正寻求以1.25万亿美元的估值融资至多200亿美元。这一估值目标此前曾被下调，此前公司的目标估值至少为1.4万亿美元。一名投资者透露，OpenAI已于11月初完成本轮融资中的110亿美元，但目前仍难以筹集剩余资金，越来越多的投资者开始对公司的高估值持怀疑态度。",
-          "url": "https://www.panewslab.com/zh/articles/01a2814d-4766-779e-b2bc-d37e9a3a7aaf",
+          "time": "12-17 10:28",
+          "title": "Arbitrum上CosmicSignatureGame疑似遭遇攻击，损失约4.6万美元",
+          "summary": "PANews 12月17日消息，TenArmorAlert发文称，其监测系统发现Arbitrum上的CosmicSignatureGame发生疑似攻击事件，造成约4.6万美元损失。",
+          "url": "https://www.panewslab.com/zh/articles/01a281d4-a98b-74ea-b735-c81bb361819d",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 08:00",
-          "title": "Hyperliquid生态交易应用Dexari宣布将逐步停止运营",
-          "summary": "PANews 12月17日消息，Hyperliquid生态移动端交易应用Dexari发文宣布，团队已决定逐步停止运营该应用。Dexari表示，用户资金存放在个人钱包中，不受此次调整影响，应用将在一段时间内继续运行，以便用户转移资产或导出私钥，具体安排及时间表将另行公布。",
-          "url": "https://www.panewslab.com/zh/articles/01a2814c-b7fc-7305-96a8-d57981480bd3",
+          "time": "12-17 10:27",
+          "title": "内布拉斯加州检察长已对预测市场OG.com及Underdog提起诉讼",
+          "summary": "PANews 12月17日消息，据The Block报道，内布拉斯加州总检察长Mike Hilgers已对两个预测市场平台OG.com和Underdog提起诉讼，寻求临时及永久禁令，要求停止其在该州开展被认定为非法的在线体育博彩活动。其中，OG.com由Crypto.com运营。 此前一周，内布拉斯加州还起诉了预测市场平台Kalshi，指控其向该州居民提供非法在线赌博服务。上述诉讼均涉及预测市场平台在内布拉斯加州开展体育赛事相关业务的合法性。",
+          "url": "https://www.panewslab.com/zh/articles/01a281d3-1126-76ce-bc3b-2ef24384a87f",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 07:59",
-          "title": "Optimism加速OP Stack后量子路线图，目标2027年实现协议层PQAI安全",
-          "summary": "PANews 12月17日消息，Optimism联合创始人Karl Floersch发文称，OP Stack将加快PQAI（后量子、后AI）安全升级进程，计划在2027年推进协议层升级，随后逐步支持原生后量子账户，目标于2029年完成钱包迁移。该计划仍需治理批准。 升级将优先把排序器区块签名和批次提交机制迁移至基于哈希的签名方案，并支持以太坊后量子升级，以便所有OP Stack链同步采用。Optimism表示，将支持以太坊正在标准化的leanSPHINCS方案，并计划结合零知识证明优化签名聚合，以控制后量子签名体积增大带来的交易开销。",
-          "url": "https://www.panewslab.com/zh/articles/01a2814c-5c77-74c8-bcfd-486766d610e5",
+          "time": "12-17 10:25",
+          "title": "21Shares近16小时从Coinbase接收1.16万枚HYPE，并向Coinbase Prime存入3997枚HYPE",
+          "summary": "PANews 12月17日消息，据Onchain Lens监测，21Shares在过去16小时内从Coinbase接收约11,587枚HYPE（73.98万美元），同时向Coinbase Prime存入3,997枚HYPE（24.886万美元）。其被追踪的HYPE持仓现为5,080万美元，其中质押HYPE 2,860万美元，未质押HYPE 2,220万美元。",
+          "url": "https://www.panewslab.com/zh/articles/01a281d1-77b4-74ac-85f6-3bfab70680fe",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 07:57",
-          "title": "曝OpenAI高管讨论春季上市计划，最早2月底公开提交IPO申请",
-          "summary": "PANews 12月17日消息，据The Information援引知情人士透露，OpenAI部分高管已讨论最早于2027年2月底公开提交IPO申请，为春季上市铺路，但具体时间仍未确定，公司正评估不同上市方案，市场环境可能影响进度。OpenAI此前已于6月秘密提交IPO申请，后推迟上市计划。公司预计2026年营收350亿美元、现金消耗450亿美元，2027年现金消耗还将达400亿美元，目前正推进一轮200亿美元融资，估值1.25万亿美元。",
-          "url": "https://www.panewslab.com/zh/articles/01a2814a-2170-727b-97d9-812f6f015e61",
+          "time": "12-17 10:22",
+          "title": "加密市场震荡上行，DeFi板块涨超4%，Layer2及CeFi板块小幅下跌",
+          "summary": "PANews 12月17日消息，根据SoSoValue数据，加密市场整体震荡上行，DeFi板块表现强劲，24小时上涨4.45%，其中，o1.exchange（O）上涨13.90%，Falcon Finance（FF）上涨11.70%，Hyperliquid（HYPE）、Lighter（LIT）分别上涨6.98%、11.84%。",
+          "url": "https://www.panewslab.com/zh/articles/01a281ce-c263-7473-9744-a49fcb59797c",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 07:09",
-          "title": "SpaceX据悉正与博通合作开发自研AI芯片最早于2028年生产",
-          "summary": "PANews 12月17日消息，据Stocktwits援引两名知情人士表示，SpaceX正与博通合作开发一款人工智能(AI)芯片，此举可能降低SpaceX对英伟达的依赖。其中一名知情人士表示，SpaceX计划最早于2028年中期生产这款芯片。但两名知情人士均表示，SpaceX和博通也可能要到2029年才能完成芯片设计，使其达到可量产的阶段。",
-          "url": "https://www.panewslab.com/zh/articles/01a2814a-88da-7707-8ca8-2fcdcd995855",
+          "time": "12-17 10:14",
+          "title": "昨夜今晨重要资讯（12月16日-12月17日）",
+          "summary": "报告：2026年前10月新经济新发岗位中AI岗占41.6%，平均月薪60691元脉脉12月15日发布的《2026年度新经济人才趋势报告》显示，2026年1~10月新经济行业新发岗位量同比增长26.2%，新发AI岗位量同比增长173.1%，占比由去年同期的19.2%升至41.6%。新发AI岗位平均月薪为60691元，行业整体为51742元。按城市看，北京AI岗位占比52.1%，深圳、上海新发AI岗位量分别同比增长262.7%和251.8%。按岗位看，Agent开发需求居热招技术岗首位，同比增长397.7%；AI科学家/负责人平均月薪约13.5万元，排名第一",
+          "url": "https://www.panewslab.com/zh/articles/01a281ba-4e0c-715a-b399-e6628727bc84",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 05:43",
-          "title": "SEC公司融资部称部分加密借贷池不涉证券",
-          "summary": "PANews12月17日消息，据The Block报道，美国SEC公司融资部周三澄清，部分加密借贷池不涉及证券。该部门在新指引中表示，其观点是“Covered Lending Pool Activities”的参与方无需就相关交易向委员会注册，也不属于《证券法》注册豁免的情形。",
-          "url": "https://www.panewslab.com/zh/articles/01a280cf-5098-70c5-997a-48c0473cf9f5",
+          "time": "12-17 10:08",
+          "title": "Linux内核曝出Dirty Wrap漏洞，普通用户可提权获取系统root权限",
+          "summary": "PANews 12月17日消息，据Crypto Briefing报道，Linux内核曝出名为Dirty Wrap的高危漏洞（CVE-2026-145930），攻击者可利用该漏洞从普通本地用户权限提升至系统root权限。该漏洞位于内核TLS组件kTLS中，可导致攻击者篡改只读文件的页缓存，进而实现权限提升。安全研究人员还证实，在特定配置下，该漏洞可用于逃逸Docker容器并获取宿主机控制权。 该漏洞于12月16日公开披露，已存在于自2018年12月发布的Linux内核4.20版本中，影响Ubuntu、Debian、RHEL、Fedora、SUSE及Amaz",
+          "url": "https://www.panewslab.com/zh/articles/01a281c1-e26b-70c0-8887-206310f33197",
           "relatedX": []
         },
         {
           "source": "PANews",
-          "time": "12-17 05:01",
-          "title": "美股收盘半导体与存储、光模块/高速互联集体大涨，CoreWeave涨超14%",
-          "summary": "PANews 12月17日消息，据币安行情，美股收盘，三大指数集体收涨，道指涨约0.28%，标普500涨约0.85%，纳指涨约1.62%。\n\n美股七巨头中：英伟达（NVDA）涨3.75%；Meta（META）涨3.29%；谷歌（GOOGL）涨1.48%。\n\n加密概念股中：Strategy（MSTR）跌5.36%；Coinbase（COIN）跌4.00%；SharpLink Gaming（SBET）跌2.05%。\n\n半导体与存储中：闪迪（SNDK）涨11.82%；西部数据（WDC）涨11.27%；AMD（AMD）涨10.28%。\n\n光模块/高速互联中：Ci",
-          "url": "https://www.panewslab.com/zh/articles/01a280a8-9217-72e8-acaf-75df57fbec98",
+          "time": "12-17 10:07",
+          "title": "Aztec CEO：破解BN254椭圆曲线或需约400亿美元和一年时间",
+          "summary": "PANews 12月17日消息，据Crypto Briefing报道，隐私区块链项目Aztec首席执行官Joe Andrews表示，当前破解BN254椭圆曲线可能需要约400亿美元和一年时间，较此前估计的约100年大幅缩短。他强调，BN254目前面临的安全压力正在增加，但尚未被攻破。 此前消息，Aztec开源Oxide安全协议，应对以太坊基金会BN254不安全警告。",
+          "url": "https://www.panewslab.com/zh/articles/01a281c0-e10c-70a3-9d56-ad4ce031baf0",
           "relatedX": []
         }
       ]
