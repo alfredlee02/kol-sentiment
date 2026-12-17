@@ -24,9 +24,15 @@ KOL_HANDLES = [
     "rektcapital", "Trader_XO", "TechDev_52", "ki_young_ju", "MerlijnTrader",
     "cburniske", "TedPillows", "Anbessa100", "TheBTCTherapist", "TheRealPlanC",
     "jasonpizzino", "CryptoJelleNL", "blknoiz06", "KoroushAK", "IvanOnTech",
+    # second expansion merged into same mixed pool (reviewed 2026-12-17, content still market views)
+    "EmperorBTC", "DaanCrypto", "Nebraskangooner", "KillaXBT", "therationalroot",
+    "CryptoBullet1", "Crypto_Ed_NL", "CrypNuevo", "TraderMercury", "Crypto_Scient",
+    "sminston_with",
 ]
 CORE_HANDLES = KOL_HANDLES[:10]
-EXPANSION_HANDLES = KOL_HANDLES[10:]
+EXPANSION_HANDLES = KOL_HANDLES[10:30]
+SECOND_EXPANSION_HANDLES = KOL_HANDLES[30:]
+JOINED_AT_SECOND = "2026-12-17T08:00:00+08:00"
 JOINED_AT_CORE = "2026-12-16T00:00:00+08:00"
 JOINED_AT_EXPANSION = "2026-12-17T00:00:00+08:00"
 JOINED_AT = JOINED_AT_CORE  # fallback
@@ -75,7 +81,7 @@ raw = json.loads((DATA / "posts-raw.json").read_text())
 users_raw = json.loads((DATA / "users-raw.json").read_text())
 user_meta = {u["username"]: u for u in users_raw.get("data") or []}
 
-# Roster — all 30 in same mixed pool (core list drives ratios); expansion mirrors the 20 for schema
+# Roster — all 41 in same mixed pool (core list drives ratios); expansion mirrors the 20 for schema
 roster = []
 expansion = []
 for h in KOL_HANDLES:
@@ -87,16 +93,18 @@ for h in KOL_HANDLES:
         "id": u.get("id"),
         "followers": (u.get("public_metrics") or {}).get("followers_count"),
         "avatar": u.get("profile_image_url"),
-        "joinedAt": JOINED_AT_EXPANSION if is_exp else JOINED_AT_CORE,
+        "joinedAt": JOINED_AT_SECOND if h in SECOND_EXPANSION_HANDLES else (JOINED_AT_EXPANSION if is_exp else JOINED_AT_CORE),
         "reviewed": True,
         "reviewedNote": (
+            "2026-12-17 審查：內容仍然貼大市，加入混合池"
+            if h in SECOND_EXPANSION_HANDLES else
             "2026-12-17 審核後加入混合池（質素優先；SatoshiFlipper/DylanLeClair 已換走）"
             if is_exp else
             "2026-12-16 抽近期原創帖，確認有講大市睇法"
         ),
         "pool": "expansion" if is_exp else "core",
     }
-    # UI counts roster.core length → keep all 30 in core for mixed-pool display
+    # UI counts roster.core length → keep all 41 in core for mixed-pool display
     roster.append({**entry, "pool": "core"})
     if is_exp:
         expansion.append(entry)
@@ -307,7 +315,7 @@ snapshot = {
     "roster": {
         "core": roster,
         "expansion": expansion,
-        "note": "混合池 30 人（原本 10 + 2026-12-17 擴充 20）。之後新 KOL 仍要先審查近期帖文，確認有質素、會講大市，先加入同一個混合池。唔收 SatoshiFlipper / DylanLeClair / Eljaboom。",
+        "note": "混合池 41 人（原本 10 + 2026-12-17 擴充 20 + 2026-12-17 再擴充 11）。之後新 KOL 仍要先審查近期帖文，確認有質素、會講大市，先加入同一個混合池。唔收 SatoshiFlipper / DylanLeClair / Eljaboom。",
     },
     "coverage": {
         "accountsTotal": len(KOL_HANDLES),
