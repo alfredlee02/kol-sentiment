@@ -1,14 +1,14 @@
 {
   "version": "0.1.6",
   "title": "豬髀 KOL 情緒",
-  "generatedAt": "2026-12-19T20:06:40.550641+00:00",
-  "generatedAtLocal": "2026-12-20 04:06:40 Asia/Shanghai",
+  "generatedAt": "2026-12-19T22:28:25.403787+00:00",
+  "generatedAtLocal": "2026-12-20 06:28:25 Asia/Shanghai",
   "disclaimer": "情緒只係帖文語氣，唔係倉位，亦唔係買賣建議。",
   "rule": "分類規則 rule-v6（可重現、唔係預測）：以 rule-v2 偏多／偏空短語規則做底，每條規則最多計 1 分。再加修正：推廣帖中性；只講股票、黃金、白銀、石油等其他資產而冇提 BTC／crypto 嘅帖中性；死亡交叉本身唔當偏空，帖文明講上次之後大升先當偏多；空頭爆倉唔當偏空；「bottom」只出現喺問句而作者冇表態，唔計偏多；「stop panic selling」唔當偏空；「not turning bearish」唔當偏空；反諷（例如叫咗 rally 但結果係 clearance sale）按實際語氣；圖片帖文字冇方向就保持中性，唔估圖。補充短語例如 still early、next leg up、going higher、green weekly close、dropped below the rainbow chart。偏多分多過偏空分→偏多，相反→偏空，同分或冇命中→中性。v4 再處理：否定（not turning bearish）、條件句跌穿、叫人唔好恐慌賣、反駁歸零恐慌、底部接近／底部訊號、rally 問句、描述他人空倉、週期買賣講法、熊市完結。v5 再處理：崩跌講成機會、長期入場機會、最差就快過去、底部歷史描述加問句、bullish 講創新或監管、Fear & Greed 同歷史 bottom 比較、What if 假設問句、ETF 流出但期待買盤回歸、市佔率帖、只講 SpaceX 等其他資產、作者講熊市就快完、交易社群推廣、交易更新講利潤、作者唔認同恐慌賣。只反映帖文語氣，唔係倉位，亦唔係買賣建議。",
   "xCalls": {
     "usernames": 2,
-    "postsFetch": 737,
-    "total": 741,
+    "postsFetch": 781,
+    "total": 785,
     "jasonRefetch": 2
   },
   "xCallsBackfill": {
@@ -736,7 +736,7 @@
       {
         "username": "saylor",
         "count": 32,
-        "oldestAgeDays": 17.3,
+        "oldestAgeDays": 17.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T13:38:51.000Z",
@@ -745,7 +745,7 @@
       {
         "username": "100trillionUSD",
         "count": 5,
-        "oldestAgeDays": 17.3,
+        "oldestAgeDays": 17.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T13:33:37.000Z",
@@ -753,17 +753,17 @@
       },
       {
         "username": "AshCrypto",
-        "count": 304,
-        "oldestAgeDays": 17.6,
+        "count": 305,
+        "oldestAgeDays": 17.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T05:05:20.000Z",
-        "newest": "2026-12-19T19:26:01.000Z"
+        "newest": "2026-12-19T21:53:10.000Z"
       },
       {
         "username": "LLuciano_BTC",
         "count": 93,
-        "oldestAgeDays": 17.6,
+        "oldestAgeDays": 17.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T05:24:20.000Z",
@@ -772,7 +772,7 @@
       {
         "username": "MMCrypto",
         "count": 50,
-        "oldestAgeDays": 17.5,
+        "oldestAgeDays": 17.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T08:58:13.000Z",
@@ -781,7 +781,7 @@
       {
         "username": "cryptorover",
         "count": 499,
-        "oldestAgeDays": 17.7,
+        "oldestAgeDays": 17.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T04:05:00.000Z",
@@ -790,7 +790,7 @@
       {
         "username": "carlmoon",
         "count": 253,
-        "oldestAgeDays": 17.5,
+        "oldestAgeDays": 17.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T07:06:14.000Z",
@@ -799,7 +799,7 @@
       {
         "username": "danheld",
         "count": 35,
-        "oldestAgeDays": 17.2,
+        "oldestAgeDays": 17.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T14:21:29.000Z",
@@ -808,7 +808,7 @@
       {
         "username": "CryptoCapo_",
         "count": 4,
-        "oldestAgeDays": 14.5,
+        "oldestAgeDays": 14.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-05T08:43:08.000Z",
@@ -816,17 +816,17 @@
       },
       {
         "username": "CryptoHayes",
-        "count": 25,
-        "oldestAgeDays": 17.7,
+        "count": 27,
+        "oldestAgeDays": 17.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T04:01:23.000Z",
-        "newest": "2026-12-19T00:45:08.000Z"
+        "newest": "2026-12-19T21:44:54.000Z"
       },
       {
         "username": "elliotrades",
         "count": 49,
-        "oldestAgeDays": 17.0,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:23:46.000Z",
@@ -835,7 +835,7 @@
       {
         "username": "CryptoMichNL",
         "count": 192,
-        "oldestAgeDays": 17.0,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:45:00.000Z",
@@ -844,7 +844,7 @@
       {
         "username": "davidgokhshtein",
         "count": 102,
-        "oldestAgeDays": 17.0,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T20:16:28.000Z",
@@ -853,7 +853,7 @@
       {
         "username": "DonAlt",
         "count": 23,
-        "oldestAgeDays": 16.9,
+        "oldestAgeDays": 17.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T23:29:17.000Z",
@@ -861,17 +861,17 @@
       },
       {
         "username": "CryptoTony__",
-        "count": 487,
-        "oldestAgeDays": 17.0,
+        "count": 490,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:31:00.000Z",
-        "newest": "2026-12-19T19:54:06.000Z"
+        "newest": "2026-12-19T22:24:42.000Z"
       },
       {
         "username": "rektcapital",
         "count": 73,
-        "oldestAgeDays": 16.2,
+        "oldestAgeDays": 16.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T16:18:55.000Z",
@@ -880,7 +880,7 @@
       {
         "username": "Trader_XO",
         "count": 50,
-        "oldestAgeDays": 16.4,
+        "oldestAgeDays": 16.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:43:11.000Z",
@@ -889,7 +889,7 @@
       {
         "username": "TechDev_52",
         "count": 5,
-        "oldestAgeDays": 14.9,
+        "oldestAgeDays": 15.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-04T23:28:14.000Z",
@@ -898,7 +898,7 @@
       {
         "username": "ki_young_ju",
         "count": 43,
-        "oldestAgeDays": 16.4,
+        "oldestAgeDays": 16.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:37:57.000Z",
@@ -907,7 +907,7 @@
       {
         "username": "MerlijnTrader",
         "count": 127,
-        "oldestAgeDays": 16.4,
+        "oldestAgeDays": 16.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:00:03.000Z",
@@ -916,7 +916,7 @@
       {
         "username": "cburniske",
         "count": 8,
-        "oldestAgeDays": 16.6,
+        "oldestAgeDays": 16.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T06:41:58.000Z",
@@ -925,7 +925,7 @@
       {
         "username": "TedPillows",
         "count": 383,
-        "oldestAgeDays": 17.0,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:28:29.000Z",
@@ -934,7 +934,7 @@
       {
         "username": "Anbessa100",
         "count": 3,
-        "oldestAgeDays": 14.3,
+        "oldestAgeDays": 14.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-05T13:15:29.000Z",
@@ -942,17 +942,17 @@
       },
       {
         "username": "TheBTCTherapist",
-        "count": 62,
-        "oldestAgeDays": 16.2,
+        "count": 63,
+        "oldestAgeDays": 16.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T15:37:13.000Z",
-        "newest": "2026-12-19T19:21:49.000Z"
+        "newest": "2026-12-19T20:34:17.000Z"
       },
       {
         "username": "TheRealPlanC",
         "count": 204,
-        "oldestAgeDays": 16.9,
+        "oldestAgeDays": 17.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T22:15:41.000Z",
@@ -961,7 +961,7 @@
       {
         "username": "jasonpizzino",
         "count": 37,
-        "oldestAgeDays": 16.8,
+        "oldestAgeDays": 16.9,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T00:22:10.000Z",
@@ -970,7 +970,7 @@
       {
         "username": "CryptoJelleNL",
         "count": 119,
-        "oldestAgeDays": 16.5,
+        "oldestAgeDays": 16.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:08:01.000Z",
@@ -979,7 +979,7 @@
       {
         "username": "blknoiz06",
         "count": 111,
-        "oldestAgeDays": 11.7,
+        "oldestAgeDays": 11.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-08T02:43:10.000Z",
@@ -988,7 +988,7 @@
       {
         "username": "KoroushAK",
         "count": 55,
-        "oldestAgeDays": 16.3,
+        "oldestAgeDays": 16.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T13:23:54.000Z",
@@ -997,7 +997,7 @@
       {
         "username": "IvanOnTech",
         "count": 72,
-        "oldestAgeDays": 16.5,
+        "oldestAgeDays": 16.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T09:00:41.000Z",
@@ -1006,7 +1006,7 @@
       {
         "username": "EmperorBTC",
         "count": 7,
-        "oldestAgeDays": 16.4,
+        "oldestAgeDays": 16.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:19:55.000Z",
@@ -1015,7 +1015,7 @@
       {
         "username": "DaanCrypto",
         "count": 106,
-        "oldestAgeDays": 16.5,
+        "oldestAgeDays": 16.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:38:43.000Z",
@@ -1024,7 +1024,7 @@
       {
         "username": "Nebraskangooner",
         "count": 175,
-        "oldestAgeDays": 16.6,
+        "oldestAgeDays": 16.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T05:32:30.000Z",
@@ -1032,17 +1032,17 @@
       },
       {
         "username": "KillaXBT",
-        "count": 109,
-        "oldestAgeDays": 16.5,
+        "count": 110,
+        "oldestAgeDays": 16.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:30:16.000Z",
-        "newest": "2026-12-19T18:45:42.000Z"
+        "newest": "2026-12-19T22:15:40.000Z"
       },
       {
         "username": "therationalroot",
         "count": 6,
-        "oldestAgeDays": 16.0,
+        "oldestAgeDays": 16.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T20:11:26.000Z",
@@ -1051,7 +1051,7 @@
       {
         "username": "CryptoBullet1",
         "count": 51,
-        "oldestAgeDays": 16.4,
+        "oldestAgeDays": 16.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:38:34.000Z",
@@ -1060,7 +1060,7 @@
       {
         "username": "Crypto_Ed_NL",
         "count": 30,
-        "oldestAgeDays": 16.5,
+        "oldestAgeDays": 16.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:14:30.000Z",
@@ -1069,7 +1069,7 @@
       {
         "username": "CrypNuevo",
         "count": 17,
-        "oldestAgeDays": 16.2,
+        "oldestAgeDays": 16.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T14:09:38.000Z",
@@ -1078,7 +1078,7 @@
       {
         "username": "TraderMercury",
         "count": 20,
-        "oldestAgeDays": 16.3,
+        "oldestAgeDays": 16.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T13:30:14.000Z",
@@ -1087,7 +1087,7 @@
       {
         "username": "Crypto_Scient",
         "count": 97,
-        "oldestAgeDays": 16.5,
+        "oldestAgeDays": 16.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:26:26.000Z",
@@ -1096,7 +1096,7 @@
       {
         "username": "sminston_with",
         "count": 73,
-        "oldestAgeDays": 16.8,
+        "oldestAgeDays": 16.9,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T00:15:48.000Z",
@@ -1105,7 +1105,7 @@
       {
         "username": "Bitebishuqin",
         "count": 29,
-        "oldestAgeDays": 16.5,
+        "oldestAgeDays": 16.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:26:25.000Z",
@@ -1114,7 +1114,7 @@
       {
         "username": "crypto_punkX",
         "count": 32,
-        "oldestAgeDays": 16.5,
+        "oldestAgeDays": 16.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:34:23.000Z",
@@ -1123,7 +1123,7 @@
       {
         "username": "CryptoFenggebtc",
         "count": 39,
-        "oldestAgeDays": 16.7,
+        "oldestAgeDays": 16.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T03:05:15.000Z",
@@ -1135,36 +1135,232 @@
   "windows": {
     "24h": {
       "hours": 24,
-      "total": 159,
-      "bullish": 39,
+      "total": 144,
+      "bullish": 35,
       "bearish": 4,
-      "neutral": 116,
-      "bullishPct": 24.5,
-      "bearishPct": 2.5,
-      "neutralPct": 73.0
+      "neutral": 105,
+      "bullishPct": 24.3,
+      "bearishPct": 2.8,
+      "neutralPct": 72.9
     },
     "7d": {
       "hours": 168,
-      "total": 1494,
-      "bullish": 278,
-      "bearish": 131,
-      "neutral": 1085,
-      "bullishPct": 18.6,
-      "bearishPct": 8.8,
+      "total": 1488,
+      "bullish": 276,
+      "bearish": 132,
+      "neutral": 1080,
+      "bullishPct": 18.5,
+      "bearishPct": 8.9,
       "neutralPct": 72.6
     },
     "14d": {
       "hours": 336,
-      "total": 3190,
-      "bullish": 571,
-      "bearish": 274,
-      "neutral": 2345,
+      "total": 3180,
+      "bullish": 568,
+      "bearish": 272,
+      "neutral": 2340,
       "bullishPct": 17.9,
       "bearishPct": 8.6,
-      "neutralPct": 73.5
+      "neutralPct": 73.6
     }
   },
   "posts": [
+    {
+      "id": "2134414650544431610",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-19T22:24:42.000Z",
+      "text": "Goodnight legends",
+      "text_short": "Goodnight legends",
+      "url": "https://x.com/CryptoTony__/status/2134414650544431610",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3210,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797719082000
+    },
+    {
+      "id": "2134412376875122834",
+      "username": "KillaXBT",
+      "author_id": "1835749639380779008",
+      "created_at": "2026-12-19T22:15:40.000Z",
+      "text": "During the 57-62K range, $BTC front ran all the major \"plunge protection\" bids.\n\nThis time around, we're seeing something very similar develop between 35-40K.\n\nWe did break through the sub-60K buy wall, but that was largely driven by a liquidation cascade flushing people out of https://t.co/vszH0M0A1q",
+      "text_short": "During the 57-62K range, $BTC front ran all the major \"plunge protection\" bids.\n\nThis time around, we're seeing something very similar develop between 35-40K.\n\nWe did break through the sub-60K buy wall, but that was largely driven by a liquidation cascade flushing people out of https://t.co/vszH0M0A1q",
+      "url": "https://x.com/KillaXBT/status/2134412376875122834",
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 11104,
+        "like_count": 88,
+        "quote_count": 1,
+        "reply_count": 14,
+        "retweet_count": 4
+      },
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "plunge / tank"
+        ]
+      },
+      "created_ms": 1797718540000
+    },
+    {
+      "id": "2134406713185112447",
+      "username": "AshCrypto",
+      "author_id": "3185716686",
+      "created_at": "2026-12-19T21:53:10.000Z",
+      "text": "A year ago, people regretted not buying Bitcoin when it was cheap.\n\nNow, after 100+ dips this year, they're still waiting for another dip.\n\nEven if it comes, they won't buy.\n\nAnd then people wonder why only a few become millionaires in a bull run.",
+      "text_short": "A year ago, people regretted not buying Bitcoin when it was cheap.\n\nNow, after 100+ dips this year, they're still waiting for another dip.\n\nEven if it comes, they won't buy.\n\nAnd then people wonder why only a few become millionaires in a bull run.",
+      "url": "https://x.com/AshCrypto/status/2134406713185112447",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 29650,
+        "like_count": 185,
+        "quote_count": 3,
+        "reply_count": 40,
+        "retweet_count": 18
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "bull market/run"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797717190000
+    },
+    {
+      "id": "2134404634873901156",
+      "username": "CryptoHayes",
+      "author_id": "983993370048630785",
+      "created_at": "2026-12-19T21:44:54.000Z",
+      "text": "Fuck you higher \n\nYachtzee 😘😘😘😘😘 https://t.co/wOzBdW1B87",
+      "text_short": "Fuck you higher \n\nYachtzee 😘😘😘😘😘 https://t.co/wOzBdW1B87",
+      "url": "https://x.com/CryptoHayes/status/2134404634873901156",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 24095,
+        "like_count": 165,
+        "quote_count": 2,
+        "reply_count": 38,
+        "retweet_count": 3
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797716694000
+    },
+    {
+      "id": "2134401327858061697",
+      "username": "CryptoHayes",
+      "author_id": "983993370048630785",
+      "created_at": "2026-12-19T21:31:46.000Z",
+      "text": "NEW interviews from Maelstroms Chief  Arthur Hayes The latest insights on Digital Assets Financial Markets and Web3  IssueWire https://t.co/upTRkPdnEQ",
+      "text_short": "NEW interviews from Maelstroms Chief  Arthur Hayes The latest insights on Digital Assets Financial Markets and Web3  IssueWire https://t.co/upTRkPdnEQ",
+      "url": "https://x.com/CryptoHayes/status/2134401327858061697",
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 20521,
+        "like_count": 36,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 4
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797715906000
+    },
+    {
+      "id": "2134396352192758265",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-19T21:12:00.000Z",
+      "text": "TAX HARVESTING SEASON IS NEXT IN Q1 2027",
+      "text_short": "TAX HARVESTING SEASON IS NEXT IN Q1 2027",
+      "url": "https://x.com/CryptoTony__/status/2134396352192758265",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9122,
+        "like_count": 30,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797714720000
+    },
+    {
+      "id": "2134386863674650715",
+      "username": "TheBTCTherapist",
+      "author_id": "1415064893628297217",
+      "created_at": "2026-12-19T20:34:17.000Z",
+      "text": "This is really interesting. Buying bitcoin at 67% of the halving cycle and selling at 37% of the following cycle has been insanely effective. \n\nWe are at 67% of the halving cycle now.\n\nH/t: @ChandlerCharts https://t.co/BlOXsfbDpM",
+      "text_short": "This is really interesting. Buying bitcoin at 67% of the halving cycle and selling at 37% of the following cycle has been insanely effective. \n\nWe are at 67% of the halving cycle now.\n\nH/t: @ChandlerCharts https://t.co/BlOXsfbDpM",
+      "url": "https://x.com/TheBTCTherapist/status/2134386863674650715",
+      "metrics": {
+        "bookmark_count": 80,
+        "impression_count": 9845,
+        "like_count": 224,
+        "quote_count": 3,
+        "reply_count": 17,
+        "retweet_count": 30
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797712457000
+    },
+    {
+      "id": "2134386766584934710",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-19T20:33:54.000Z",
+      "text": "$BTC - Update \n\nWe have had a 5 wave down, so either that is the truncated low (Rare!) or we have another 5 to come. https://t.co/lpymrPaQlr",
+      "text_short": "$BTC - Update \n\nWe have had a 5 wave down, so either that is the truncated low (Rare!) or we have another 5 to come. https://t.co/lpymrPaQlr",
+      "url": "https://x.com/CryptoTony__/status/2134386766584934710",
+      "metrics": {
+        "bookmark_count": 5,
+        "impression_count": 12340,
+        "like_count": 65,
+        "quote_count": 1,
+        "reply_count": 14,
+        "retweet_count": 6
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797712434000
+    },
     {
       "id": "2134378234066370619",
       "username": "cryptorover",
@@ -108684,7 +108880,7 @@
         "ok": true,
         "count": 10,
         "error": null,
-        "fetchedAt": "2026-12-19T20:06:40.550641+00:00",
+        "fetchedAt": "2026-12-19T22:28:25.403787+00:00",
         "sourceUrl": "https://www.theblockbeats.info/newsflash"
       },
       "items": [
@@ -108775,7 +108971,7 @@
         "ok": true,
         "count": 15,
         "error": null,
-        "fetchedAt": "2026-12-19T20:06:40.550641+00:00",
+        "fetchedAt": "2026-12-19T22:28:25.403787+00:00",
         "sourceUrl": "https://www.panewslab.com/zh/newsflash",
         "via": "https://www.panewslab.com/rss.xml?lang=zh&type=NEWS",
         "verified": "抽 20/100 條 RSS 項目，文章頁 type 全部係 NEWS（PANews 快訊類型）"
@@ -110962,6 +111158,18 @@
         "price": 40000,
         "priceLabel": "40K",
         "role": "conditional",
+        "username": "KillaXBT",
+        "postId": "2134412376875122834",
+        "url": "https://x.com/KillaXBT/status/2134412376875122834",
+        "created_at": "2026-12-19T22:15:40.000Z",
+        "orderInPost": 0,
+        "excerpt": "This time around, we're seeing something very similar develop between 35-40K.",
+        "matched": "40K"
+      },
+      {
+        "price": 40000,
+        "priceLabel": "40K",
+        "role": "conditional",
         "username": "Trader_XO",
         "postId": "2129822211062087723",
         "url": "https://x.com/Trader_XO/status/2129822211062087723",
@@ -111212,13 +111420,13 @@
       }
     ],
     "stats": {
-      "markCount": 192,
-      "postCount": 111,
+      "markCount": 193,
+      "postCount": 112,
       "byRole": {
         "support": 24,
         "resistance": 34,
         "target": 31,
-        "conditional": 103
+        "conditional": 104
       },
       "note": "只標帖文自己寫明嘅 BTC 價位角色（目標／支撐／壓力／條件位）。圖入面先有、文字冇寫嘅標唔到。唔係倉位建議。"
     }
