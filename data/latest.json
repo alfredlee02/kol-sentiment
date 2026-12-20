@@ -1,14 +1,14 @@
 {
   "version": "0.1.6",
   "title": "豬髀 KOL 情緒",
-  "generatedAt": "2026-12-20T10:58:42.761996+00:00",
-  "generatedAtLocal": "2026-12-20 18:58:42 Asia/Shanghai",
+  "generatedAt": "2026-12-20T13:26:40.308261+00:00",
+  "generatedAtLocal": "2026-12-20 21:26:40 Asia/Shanghai",
   "disclaimer": "情緒只係帖文語氣，唔係倉位，亦唔係買賣建議。",
   "rule": "分類規則 rule-v6（可重現、唔係預測）：以 rule-v2 偏多／偏空短語規則做底，每條規則最多計 1 分。再加修正：推廣帖中性；只講股票、黃金、白銀、石油等其他資產而冇提 BTC／crypto 嘅帖中性；死亡交叉本身唔當偏空，帖文明講上次之後大升先當偏多；空頭爆倉唔當偏空；「bottom」只出現喺問句而作者冇表態，唔計偏多；「stop panic selling」唔當偏空；「not turning bearish」唔當偏空；反諷（例如叫咗 rally 但結果係 clearance sale）按實際語氣；圖片帖文字冇方向就保持中性，唔估圖。補充短語例如 still early、next leg up、going higher、green weekly close、dropped below the rainbow chart。偏多分多過偏空分→偏多，相反→偏空，同分或冇命中→中性。v4 再處理：否定（not turning bearish）、條件句跌穿、叫人唔好恐慌賣、反駁歸零恐慌、底部接近／底部訊號、rally 問句、描述他人空倉、週期買賣講法、熊市完結。v5 再處理：崩跌講成機會、長期入場機會、最差就快過去、底部歷史描述加問句、bullish 講創新或監管、Fear & Greed 同歷史 bottom 比較、What if 假設問句、ETF 流出但期待買盤回歸、市佔率帖、只講 SpaceX 等其他資產、作者講熊市就快完、交易社群推廣、交易更新講利潤、作者唔認同恐慌賣。只反映帖文語氣，唔係倉位，亦唔係買賣建議。",
   "xCalls": {
     "usernames": 2,
-    "postsFetch": 1002,
-    "total": 1006,
+    "postsFetch": 1047,
+    "total": 1051,
     "jasonRefetch": 2
   },
   "xCallsBackfill": {
@@ -735,17 +735,17 @@
     "accounts": [
       {
         "username": "saylor",
-        "count": 32,
-        "oldestAgeDays": 17.9,
+        "count": 33,
+        "oldestAgeDays": 18.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T13:38:51.000Z",
-        "newest": "2026-12-19T17:27:27.000Z"
+        "newest": "2026-12-20T12:53:51.000Z"
       },
       {
         "username": "100trillionUSD",
         "count": 5,
-        "oldestAgeDays": 17.9,
+        "oldestAgeDays": 18.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T13:33:37.000Z",
@@ -753,17 +753,17 @@
       },
       {
         "username": "AshCrypto",
-        "count": 309,
-        "oldestAgeDays": 18.2,
+        "count": 311,
+        "oldestAgeDays": 18.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T05:05:20.000Z",
-        "newest": "2026-12-20T10:52:50.000Z"
+        "newest": "2026-12-20T13:20:32.000Z"
       },
       {
         "username": "LLuciano_BTC",
         "count": 94,
-        "oldestAgeDays": 18.2,
+        "oldestAgeDays": 18.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T05:24:20.000Z",
@@ -772,7 +772,7 @@
       {
         "username": "MMCrypto",
         "count": 51,
-        "oldestAgeDays": 18.1,
+        "oldestAgeDays": 18.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T08:58:13.000Z",
@@ -780,26 +780,26 @@
       },
       {
         "username": "cryptorover",
-        "count": 505,
-        "oldestAgeDays": 18.3,
+        "count": 509,
+        "oldestAgeDays": 18.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T04:05:00.000Z",
-        "newest": "2026-12-20T09:55:00.000Z"
+        "newest": "2026-12-20T12:54:33.000Z"
       },
       {
         "username": "carlmoon",
-        "count": 256,
-        "oldestAgeDays": 18.2,
+        "count": 259,
+        "oldestAgeDays": 18.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T07:06:14.000Z",
-        "newest": "2026-12-20T10:56:39.000Z"
+        "newest": "2026-12-20T12:59:00.000Z"
       },
       {
         "username": "danheld",
         "count": 35,
-        "oldestAgeDays": 17.9,
+        "oldestAgeDays": 18.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T14:21:29.000Z",
@@ -808,7 +808,7 @@
       {
         "username": "CryptoCapo_",
         "count": 4,
-        "oldestAgeDays": 15.1,
+        "oldestAgeDays": 15.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-05T08:43:08.000Z",
@@ -817,7 +817,7 @@
       {
         "username": "CryptoHayes",
         "count": 27,
-        "oldestAgeDays": 18.3,
+        "oldestAgeDays": 18.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T04:01:23.000Z",
@@ -826,7 +826,7 @@
       {
         "username": "elliotrades",
         "count": 49,
-        "oldestAgeDays": 17.6,
+        "oldestAgeDays": 17.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:23:46.000Z",
@@ -834,17 +834,17 @@
       },
       {
         "username": "CryptoMichNL",
-        "count": 196,
-        "oldestAgeDays": 17.6,
+        "count": 198,
+        "oldestAgeDays": 17.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:45:00.000Z",
-        "newest": "2026-12-20T09:45:00.000Z"
+        "newest": "2026-12-20T13:15:00.000Z"
       },
       {
         "username": "davidgokhshtein",
         "count": 103,
-        "oldestAgeDays": 17.6,
+        "oldestAgeDays": 17.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T20:16:28.000Z",
@@ -853,7 +853,7 @@
       {
         "username": "DonAlt",
         "count": 23,
-        "oldestAgeDays": 17.5,
+        "oldestAgeDays": 17.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T23:29:17.000Z",
@@ -861,17 +861,17 @@
       },
       {
         "username": "CryptoTony__",
-        "count": 500,
-        "oldestAgeDays": 17.6,
+        "count": 504,
+        "oldestAgeDays": 17.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:31:00.000Z",
-        "newest": "2026-12-20T10:51:00.000Z"
+        "newest": "2026-12-20T12:58:00.000Z"
       },
       {
         "username": "rektcapital",
         "count": 73,
-        "oldestAgeDays": 16.8,
+        "oldestAgeDays": 16.9,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T16:18:55.000Z",
@@ -880,7 +880,7 @@
       {
         "username": "Trader_XO",
         "count": 50,
-        "oldestAgeDays": 17.0,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:43:11.000Z",
@@ -889,7 +889,7 @@
       {
         "username": "TechDev_52",
         "count": 5,
-        "oldestAgeDays": 15.5,
+        "oldestAgeDays": 15.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-04T23:28:14.000Z",
@@ -898,7 +898,7 @@
       {
         "username": "ki_young_ju",
         "count": 43,
-        "oldestAgeDays": 17.0,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:37:57.000Z",
@@ -906,17 +906,17 @@
       },
       {
         "username": "MerlijnTrader",
-        "count": 128,
-        "oldestAgeDays": 17.0,
+        "count": 129,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:00:03.000Z",
-        "newest": "2026-12-20T10:00:04.000Z"
+        "newest": "2026-12-20T13:00:01.000Z"
       },
       {
         "username": "cburniske",
         "count": 8,
-        "oldestAgeDays": 17.2,
+        "oldestAgeDays": 17.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T06:41:58.000Z",
@@ -924,17 +924,17 @@
       },
       {
         "username": "TedPillows",
-        "count": 387,
-        "oldestAgeDays": 17.6,
+        "count": 390,
+        "oldestAgeDays": 17.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:28:29.000Z",
-        "newest": "2026-12-20T10:49:38.000Z"
+        "newest": "2026-12-20T12:05:00.000Z"
       },
       {
         "username": "Anbessa100",
         "count": 3,
-        "oldestAgeDays": 14.9,
+        "oldestAgeDays": 15.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-05T13:15:29.000Z",
@@ -943,7 +943,7 @@
       {
         "username": "TheBTCTherapist",
         "count": 64,
-        "oldestAgeDays": 16.8,
+        "oldestAgeDays": 16.9,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T15:37:13.000Z",
@@ -952,7 +952,7 @@
       {
         "username": "TheRealPlanC",
         "count": 208,
-        "oldestAgeDays": 17.5,
+        "oldestAgeDays": 17.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T22:15:41.000Z",
@@ -961,7 +961,7 @@
       {
         "username": "jasonpizzino",
         "count": 37,
-        "oldestAgeDays": 17.4,
+        "oldestAgeDays": 17.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T00:22:10.000Z",
@@ -970,7 +970,7 @@
       {
         "username": "CryptoJelleNL",
         "count": 119,
-        "oldestAgeDays": 17.1,
+        "oldestAgeDays": 17.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:08:01.000Z",
@@ -979,7 +979,7 @@
       {
         "username": "blknoiz06",
         "count": 111,
-        "oldestAgeDays": 12.3,
+        "oldestAgeDays": 12.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-08T02:43:10.000Z",
@@ -987,17 +987,17 @@
       },
       {
         "username": "KoroushAK",
-        "count": 55,
-        "oldestAgeDays": 16.9,
+        "count": 56,
+        "oldestAgeDays": 17.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T13:23:54.000Z",
-        "newest": "2026-12-19T15:04:00.000Z"
+        "newest": "2026-12-20T12:04:00.000Z"
       },
       {
         "username": "IvanOnTech",
         "count": 72,
-        "oldestAgeDays": 17.1,
+        "oldestAgeDays": 17.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T09:00:41.000Z",
@@ -1006,7 +1006,7 @@
       {
         "username": "EmperorBTC",
         "count": 7,
-        "oldestAgeDays": 17.0,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:19:55.000Z",
@@ -1014,35 +1014,35 @@
       },
       {
         "username": "DaanCrypto",
-        "count": 106,
-        "oldestAgeDays": 17.1,
-        "complete14d": true,
-        "hasMore": false,
-        "oldest": "2026-12-03T07:38:43.000Z",
-        "newest": "2026-12-19T19:27:16.000Z"
-      },
-      {
-        "username": "Nebraskangooner",
-        "count": 177,
+        "count": 108,
         "oldestAgeDays": 17.2,
         "complete14d": true,
         "hasMore": false,
+        "oldest": "2026-12-03T07:38:43.000Z",
+        "newest": "2026-12-20T13:22:29.000Z"
+      },
+      {
+        "username": "Nebraskangooner",
+        "count": 179,
+        "oldestAgeDays": 17.3,
+        "complete14d": true,
+        "hasMore": false,
         "oldest": "2026-12-03T05:32:30.000Z",
-        "newest": "2026-12-20T01:18:41.000Z"
+        "newest": "2026-12-20T13:25:06.000Z"
       },
       {
         "username": "KillaXBT",
-        "count": 110,
-        "oldestAgeDays": 17.1,
+        "count": 111,
+        "oldestAgeDays": 17.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:30:16.000Z",
-        "newest": "2026-12-19T22:15:40.000Z"
+        "newest": "2026-12-20T13:11:08.000Z"
       },
       {
         "username": "therationalroot",
         "count": 6,
-        "oldestAgeDays": 16.6,
+        "oldestAgeDays": 16.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T20:11:26.000Z",
@@ -1051,7 +1051,7 @@
       {
         "username": "CryptoBullet1",
         "count": 51,
-        "oldestAgeDays": 17.0,
+        "oldestAgeDays": 17.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:38:34.000Z",
@@ -1059,17 +1059,17 @@
       },
       {
         "username": "Crypto_Ed_NL",
-        "count": 30,
-        "oldestAgeDays": 17.1,
+        "count": 31,
+        "oldestAgeDays": 17.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:14:30.000Z",
-        "newest": "2026-12-18T16:04:00.000Z"
+        "newest": "2026-12-20T11:13:03.000Z"
       },
       {
         "username": "CrypNuevo",
         "count": 17,
-        "oldestAgeDays": 16.9,
+        "oldestAgeDays": 17.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T14:09:38.000Z",
@@ -1078,7 +1078,7 @@
       {
         "username": "TraderMercury",
         "count": 20,
-        "oldestAgeDays": 16.9,
+        "oldestAgeDays": 17.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T13:30:14.000Z",
@@ -1087,7 +1087,7 @@
       {
         "username": "Crypto_Scient",
         "count": 97,
-        "oldestAgeDays": 17.1,
+        "oldestAgeDays": 17.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:26:26.000Z",
@@ -1096,7 +1096,7 @@
       {
         "username": "sminston_with",
         "count": 74,
-        "oldestAgeDays": 17.4,
+        "oldestAgeDays": 17.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T00:15:48.000Z",
@@ -1104,17 +1104,17 @@
       },
       {
         "username": "Bitebishuqin",
-        "count": 29,
-        "oldestAgeDays": 17.1,
+        "count": 30,
+        "oldestAgeDays": 17.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:26:25.000Z",
-        "newest": "2026-12-19T11:41:20.000Z"
+        "newest": "2026-12-20T12:22:11.000Z"
       },
       {
         "username": "crypto_punkX",
         "count": 33,
-        "oldestAgeDays": 17.1,
+        "oldestAgeDays": 17.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:34:23.000Z",
@@ -1123,7 +1123,7 @@
       {
         "username": "CryptoFenggebtc",
         "count": 39,
-        "oldestAgeDays": 17.3,
+        "oldestAgeDays": 17.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T03:05:15.000Z",
@@ -1135,36 +1135,738 @@
   "windows": {
     "24h": {
       "hours": 24,
-      "total": 132,
-      "bullish": 29,
-      "bearish": 6,
-      "neutral": 97,
-      "bullishPct": 22.0,
-      "bearishPct": 4.5,
-      "neutralPct": 73.5
+      "total": 141,
+      "bullish": 33,
+      "bearish": 8,
+      "neutral": 100,
+      "bullishPct": 23.4,
+      "bearishPct": 5.7,
+      "neutralPct": 70.9
     },
     "7d": {
       "hours": 168,
-      "total": 1482,
-      "bullish": 273,
+      "total": 1491,
+      "bullish": 277,
       "bearish": 131,
-      "neutral": 1078,
-      "bullishPct": 18.4,
+      "neutral": 1083,
+      "bullishPct": 18.6,
       "bearishPct": 8.8,
-      "neutralPct": 72.7
+      "neutralPct": 72.6
     },
     "14d": {
       "hours": 336,
-      "total": 3132,
-      "bullish": 567,
+      "total": 3121,
+      "bullish": 566,
       "bearish": 268,
-      "neutral": 2297,
+      "neutral": 2287,
       "bullishPct": 18.1,
       "bearishPct": 8.6,
       "neutralPct": 73.3
     }
   },
   "posts": [
+    {
+      "id": "2134641241027403804",
+      "username": "Nebraskangooner",
+      "author_id": "3696215239",
+      "created_at": "2026-12-20T13:25:06.000Z",
+      "text": "#Bitcoin \n\nInverse head and shoulders breakout successful \n\nSquiggle line scenario playing out https://t.co/etGZJ1jTFX https://t.co/QIGwKPX8Am",
+      "text_short": "#Bitcoin \n\nInverse head and shoulders breakout successful \n\nSquiggle line scenario playing out https://t.co/etGZJ1jTFX https://t.co/QIGwKPX8Am",
+      "url": "https://x.com/Nebraskangooner/status/2134641241027403804",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2727,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "breakout"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797773106000
+    },
+    {
+      "id": "2134640585122234587",
+      "username": "DaanCrypto",
+      "author_id": "918138253617790976",
+      "created_at": "2026-12-20T13:22:29.000Z",
+      "text": "$BTC Showing it with a 1 minute 2% move immediately lol https://t.co/9VugsCHbnT https://t.co/ohUn3yd37g",
+      "text_short": "$BTC Showing it with a 1 minute 2% move immediately lol https://t.co/9VugsCHbnT https://t.co/ohUn3yd37g",
+      "url": "https://x.com/DaanCrypto/status/2134640585122234587",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3988,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797772949000
+    },
+    {
+      "id": "2134640091461222636",
+      "username": "AshCrypto",
+      "author_id": "3185716686",
+      "created_at": "2026-12-20T13:20:32.000Z",
+      "text": "Bitcoin is back above $47,000\n\nETH is approaching $1,600\n\nHopefully this isn't another low-liquidity weekend pump. https://t.co/uk29OXR2xW",
+      "text_short": "Bitcoin is back above $47,000\n\nETH is approaching $1,600\n\nHopefully this isn't another low-liquidity weekend pump. https://t.co/uk29OXR2xW",
+      "url": "https://x.com/AshCrypto/status/2134640091461222636",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 21127,
+        "like_count": 91,
+        "quote_count": 0,
+        "reply_count": 22,
+        "retweet_count": 8
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "back above"
+        ],
+        "bear": [
+          "another low"
+        ]
+      },
+      "created_ms": 1797772832000
+    },
+    {
+      "id": "2134639003471114281",
+      "username": "Nebraskangooner",
+      "author_id": "3696215239",
+      "created_at": "2026-12-20T13:16:12.000Z",
+      "text": "I tried to tell you..\n\n$VVV https://t.co/CXzZrNTuza https://t.co/S0zFrBj8S8",
+      "text_short": "I tried to tell you..\n\n$VVV https://t.co/CXzZrNTuza https://t.co/S0zFrBj8S8",
+      "url": "https://x.com/Nebraskangooner/status/2134639003471114281",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 5333,
+        "like_count": 28,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797772572000
+    },
+    {
+      "id": "2134638700663644221",
+      "username": "CryptoMichNL",
+      "author_id": "146008010",
+      "created_at": "2026-12-20T13:15:00.000Z",
+      "text": "I've mentioned over the weeks that $ETH is likely going to continue to outperform #Bitcoin.\n\nThat's my main thesis, with the fact that I think that #Bitcoin is bottoming here and therefore will be generating a higher return than holding assets like Gold or Silver.\n\nIf $ETH is https://t.co/ELHvHnt6sf",
+      "text_short": "I've mentioned over the weeks that $ETH is likely going to continue to outperform #Bitcoin.\n\nThat's my main thesis, with the fact that I think that #Bitcoin is bottoming here and therefore will be generating a higher return than holding assets like Gold or Silver.\n\nIf $ETH is https://t.co/ELHvHnt6sf",
+      "url": "https://x.com/CryptoMichNL/status/2134638700663644221",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 7634,
+        "like_count": 14,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "bottom"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797772500000
+    },
+    {
+      "id": "2134637727215727034",
+      "username": "KillaXBT",
+      "author_id": "1835749639380779008",
+      "created_at": "2026-12-20T13:11:08.000Z",
+      "text": "$BTC\n\nLol, someone got pulled out on a stretcher this weekend. \n\n1 minute candle ~ 1.8% https://t.co/P1xJwXTUVZ",
+      "text_short": "$BTC\n\nLol, someone got pulled out on a stretcher this weekend. \n\n1 minute candle ~ 1.8% https://t.co/P1xJwXTUVZ",
+      "url": "https://x.com/KillaXBT/status/2134637727215727034",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 17335,
+        "like_count": 147,
+        "quote_count": 1,
+        "reply_count": 22,
+        "retweet_count": 6
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797772268000
+    },
+    {
+      "id": "2134634932995579979",
+      "username": "DaanCrypto",
+      "author_id": "918138253617790976",
+      "created_at": "2026-12-20T13:00:02.000Z",
+      "text": "December liquidity gets thin, especially in the second half of the month.\n\nMoves can look a lot bigger than they really are. I wouldn't build a new thesis on what price does between Christmas and New Year.",
+      "text_short": "December liquidity gets thin, especially in the second half of the month.\n\nMoves can look a lot bigger than they really are. I wouldn't build a new thesis on what price does between Christmas and New Year.",
+      "url": "https://x.com/DaanCrypto/status/2134634932995579979",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 6511,
+        "like_count": 25,
+        "quote_count": 1,
+        "reply_count": 7,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797771602000
+    },
+    {
+      "id": "2134634931452104905",
+      "username": "MerlijnTrader",
+      "author_id": "1288690988307947521",
+      "created_at": "2026-12-20T13:00:01.000Z",
+      "text": "What if $BTC never gives you $38K?\n\nLook at the order book.\n\n$1M+ buy walls at $40K, $38K and $36K.\nOver $55M waiting at $38K alone.\n\nWhen everyone's waiting for the same dip, the dip doesn't come.\n\nThe most painful move right now isn't another crash.\n\nIt's straight up, with https://t.co/oAd9oP4HOK",
+      "text_short": "What if $BTC never gives you $38K?\n\nLook at the order book.\n\n$1M+ buy walls at $40K, $38K and $36K.\nOver $55M waiting at $38K alone.\n\nWhen everyone's waiting for the same dip, the dip doesn't come.\n\nThe most painful move right now isn't another crash.\n\nIt's straight up, with https://t.co/oAd9oP4HOK",
+      "url": "https://x.com/MerlijnTrader/status/2134634931452104905",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 7385,
+        "like_count": 50,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 2
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797771601000
+    },
+    {
+      "id": "2134634672747610589",
+      "username": "carlmoon",
+      "author_id": "978732571738755072",
+      "created_at": "2026-12-20T12:59:00.000Z",
+      "text": "Bitcoin isn't going anywhere. It will last longer than most expect.\n\nThose calling it dead today will witness its comeback tomorrow.",
+      "text_short": "Bitcoin isn't going anywhere. It will last longer than most expect.\n\nThose calling it dead today will witness its comeback tomorrow.",
+      "url": "https://x.com/carlmoon/status/2134634672747610589",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 2319,
+        "like_count": 43,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 1
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "rally / rebound / recovery / comeback"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797771540000
+    },
+    {
+      "id": "2134634421232013674",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-20T12:58:00.000Z",
+      "text": "$LTC - Update \n\nAfter a 60% dump we are seeing people excited over this small rally, that does not even break market structure in one candle .. \n\nTony knows. https://t.co/bpzY1srK45",
+      "text_short": "$LTC - Update \n\nAfter a 60% dump we are seeing people excited over this small rally, that does not even break market structure in one candle .. \n\nTony knows. https://t.co/bpzY1srK45",
+      "url": "https://x.com/CryptoTony__/status/2134634421232013674",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6935,
+        "like_count": 21,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [
+          "rally / rebound / recovery / comeback"
+        ],
+        "bear": [
+          "dump"
+        ]
+      },
+      "created_ms": 1797771480000
+    },
+    {
+      "id": "2134633609042805224",
+      "username": "AshCrypto",
+      "author_id": "3185716686",
+      "created_at": "2026-12-20T12:54:46.000Z",
+      "text": "Saylor just hinted at buying more Bitcoin. https://t.co/akJLH7QAvd",
+      "text_short": "Saylor just hinted at buying more Bitcoin. https://t.co/akJLH7QAvd",
+      "url": "https://x.com/AshCrypto/status/2134633609042805224",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 32930,
+        "like_count": 250,
+        "quote_count": 1,
+        "reply_count": 53,
+        "retweet_count": 22
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797771286000
+    },
+    {
+      "id": "2134633552469733544",
+      "username": "cryptorover",
+      "author_id": "1353384573435056128",
+      "created_at": "2026-12-20T12:54:33.000Z",
+      "text": "BREAKING: 🇺🇸 Michael Saylor hints at Strategy $MSTR buying more Bitcoin soon.\n\nThey keep buying the fear! 🚀 https://t.co/oZEw4fpEAk",
+      "text_short": "BREAKING: 🇺🇸 Michael Saylor hints at Strategy $MSTR buying more Bitcoin soon.\n\nThey keep buying the fear! 🚀 https://t.co/oZEw4fpEAk",
+      "url": "https://x.com/cryptorover/status/2134633552469733544",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 22529,
+        "like_count": 175,
+        "quote_count": 0,
+        "reply_count": 29,
+        "retweet_count": 13
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "buying"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797771273000
+    },
+    {
+      "id": "2134633377563341103",
+      "username": "saylor",
+      "author_id": "244647486",
+      "created_at": "2026-12-20T12:53:51.000Z",
+      "text": "An orange dot for Christmas. https://t.co/mWvotv4OuV",
+      "text_short": "An orange dot for Christmas. https://t.co/mWvotv4OuV",
+      "url": "https://x.com/saylor/status/2134633377563341103",
+      "metrics": {
+        "bookmark_count": 26,
+        "impression_count": 97226,
+        "like_count": 2377,
+        "quote_count": 94,
+        "reply_count": 319,
+        "retweet_count": 244
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797771231000
+    },
+    {
+      "id": "2134628633381654943",
+      "username": "cryptorover",
+      "author_id": "1353384573435056128",
+      "created_at": "2026-12-20T12:35:00.000Z",
+      "text": "🚨 NO BITCOIN BEAR MARKET HAS EVER HAD MORE THAN 10 RED MONTHS. https://t.co/RW418ouBLm",
+      "text_short": "🚨 NO BITCOIN BEAR MARKET HAS EVER HAD MORE THAN 10 RED MONTHS. https://t.co/RW418ouBLm",
+      "url": "https://x.com/cryptorover/status/2134628633381654943",
+      "metrics": {
+        "bookmark_count": 10,
+        "impression_count": 25866,
+        "like_count": 172,
+        "quote_count": 2,
+        "reply_count": 40,
+        "retweet_count": 26
+      },
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "bear market"
+        ]
+      },
+      "created_ms": 1797770100000
+    },
+    {
+      "id": "2134625407425040683",
+      "username": "Bitebishuqin",
+      "author_id": "1721069666628726784",
+      "created_at": "2026-12-20T12:22:11.000Z",
+      "text": "空空空！ANT好日子到头了，即将下跌？赶紧来看看。\n\n1. 你知道吗，ANT即将迎来死亡一月！会在1月5日、19日和2月2连续3次大额解锁！每次解锁3亿股，也就是每次450亿，一共1350亿！而纳斯达克的买盘是多少？\n\n2. https://t.co/vN42K2izZR",
+      "text_short": "空空空！ANT好日子到头了，即将下跌？赶紧来看看。\n\n1. 你知道吗，ANT即将迎来死亡一月！会在1月5日、19日和2月2连续3次大额解锁！每次解锁3亿股，也就是每次450亿，一共1350亿！而纳斯达克的买盘是多少？\n\n2. https://t.co/vN42K2izZR",
+      "url": "https://x.com/Bitebishuqin/status/2134625407425040683",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1282,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "sentiment": "bearish",
+      "sentimentPrev": "bearish",
+      "ruleHits": {
+        "bull": [],
+        "bear": [
+          "中文偏空"
+        ]
+      },
+      "created_ms": 1797769331000
+    },
+    {
+      "id": "2134624606514565545",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-20T12:19:00.000Z",
+      "text": "AGAIN .. BIG UP TO THE LEGENDS WHO SUPPORT ME DAILY\n\nLot's of love",
+      "text_short": "AGAIN .. BIG UP TO THE LEGENDS WHO SUPPORT ME DAILY\n\nLot's of love",
+      "url": "https://x.com/CryptoTony__/status/2134624606514565545",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8316,
+        "like_count": 74,
+        "quote_count": 1,
+        "reply_count": 14,
+        "retweet_count": 4
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797769140000
+    },
+    {
+      "id": "2134621084481617996",
+      "username": "TedPillows",
+      "author_id": "3222562058",
+      "created_at": "2026-12-20T12:05:00.000Z",
+      "text": "I'm bullish on the $ETH cycle.\n\n▫️ Biggest DeFi ecosystem \n▫️ Billions in stables\n▫️ Moving towards becoming AI and quantum proof\n\n$10,000 will happen by 2029. https://t.co/nCg0ffA4R0",
+      "text_short": "I'm bullish on the $ETH cycle.\n\n▫️ Biggest DeFi ecosystem \n▫️ Billions in stables\n▫️ Moving towards becoming AI and quantum proof\n\n$10,000 will happen by 2029. https://t.co/nCg0ffA4R0",
+      "url": "https://x.com/TedPillows/status/2134621084481617996",
+      "metrics": {
+        "bookmark_count": 20,
+        "impression_count": 19286,
+        "like_count": 349,
+        "quote_count": 5,
+        "reply_count": 54,
+        "retweet_count": 30
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "bullish"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797768300000
+    },
+    {
+      "id": "2134620832563597761",
+      "username": "KoroushAK",
+      "author_id": "1392927426",
+      "created_at": "2026-12-20T12:04:00.000Z",
+      "text": "Congratulate yourself for not giving up.\n\nThey'll call us lucky again.",
+      "text_short": "Congratulate yourself for not giving up.\n\nThey'll call us lucky again.",
+      "url": "https://x.com/KoroushAK/status/2134620832563597761",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5500,
+        "like_count": 51,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 2
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797768240000
+    },
+    {
+      "id": "2134619069852623349",
+      "username": "carlmoon",
+      "author_id": "978732571738755072",
+      "created_at": "2026-12-20T11:57:00.000Z",
+      "text": "16 years of Bitcoin history.\n\nNot a single instance of two consecutive red years.\n\n2026 could mark the first.\nLet's hope 2027 makes history with a MASSIVE comeback. https://t.co/KGRJLZ1tzI",
+      "text_short": "16 years of Bitcoin history.\n\nNot a single instance of two consecutive red years.\n\n2026 could mark the first.\nLet's hope 2027 makes history with a MASSIVE comeback. https://t.co/KGRJLZ1tzI",
+      "url": "https://x.com/carlmoon/status/2134619069852623349",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 5572,
+        "like_count": 96,
+        "quote_count": 1,
+        "reply_count": 28,
+        "retweet_count": 12
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "rally / rebound / recovery / comeback"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797767820000
+    },
+    {
+      "id": "2134617811666493811",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-20T11:52:00.000Z",
+      "text": "$XRP - Update \n\nWould you call a bottom here on XRP ? https://t.co/RKKF20gs0o",
+      "text_short": "$XRP - Update \n\nWould you call a bottom here on XRP ? https://t.co/RKKF20gs0o",
+      "url": "https://x.com/CryptoTony__/status/2134617811666493811",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10263,
+        "like_count": 24,
+        "quote_count": 1,
+        "reply_count": 8,
+        "retweet_count": 2
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797767520000
+    },
+    {
+      "id": "2134617308475642035",
+      "username": "cryptorover",
+      "author_id": "1353384573435056128",
+      "created_at": "2026-12-20T11:50:00.000Z",
+      "text": "💥BREAKING: Bitcoin has NEVER bottomed in the last THIRD of the Halving Cycles.\n\nWe're now in the last third. https://t.co/EmTsrxZLjU",
+      "text_short": "💥BREAKING: Bitcoin has NEVER bottomed in the last THIRD of the Halving Cycles.\n\nWe're now in the last third. https://t.co/EmTsrxZLjU",
+      "url": "https://x.com/cryptorover/status/2134617308475642035",
+      "metrics": {
+        "bookmark_count": 21,
+        "impression_count": 32794,
+        "like_count": 322,
+        "quote_count": 5,
+        "reply_count": 51,
+        "retweet_count": 38
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "bottom"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797767400000
+    },
+    {
+      "id": "2134612282449571898",
+      "username": "CryptoMichNL",
+      "author_id": "146008010",
+      "created_at": "2026-12-20T11:30:01.000Z",
+      "text": "The philosophy of the Dutch government is the worst I've seen in a long time.\n\nI don't mind paying taxes. Sincerely not. \n\nI do mind paying taxes and literally seeing the country fall apart in return.\n\nI'd much favor a government that thinks like a company. \n\nOver the past",
+      "text_short": "The philosophy of the Dutch government is the worst I've seen in a long time.\n\nI don't mind paying taxes. Sincerely not. \n\nI do mind paying taxes and literally seeing the country fall apart in return.\n\nI'd much favor a government that thinks like a company. \n\nOver the past",
+      "url": "https://x.com/CryptoMichNL/status/2134612282449571898",
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 17715,
+        "like_count": 138,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 17
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797766201000
+    },
+    {
+      "id": "2134611268598190288",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-20T11:26:00.000Z",
+      "text": "$XRP - Update \n\nHard rejection from resistance, bring on $0.75c next support zone. https://t.co/9n0HewuPw5",
+      "text_short": "$XRP - Update \n\nHard rejection from resistance, bring on $0.75c next support zone. https://t.co/9n0HewuPw5",
+      "url": "https://x.com/CryptoTony__/status/2134611268598190288",
+      "metrics": {
+        "bookmark_count": 2,
+        "impression_count": 10010,
+        "like_count": 35,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 4
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797765960000
+    },
+    {
+      "id": "2134608751965675677",
+      "username": "TedPillows",
+      "author_id": "3222562058",
+      "created_at": "2026-12-20T11:16:00.000Z",
+      "text": "$ETH is still holding around $1,550.\n\nA weekly close above $1,550-$1,570 could make a strong case for the cycle bottom. https://t.co/5gsKA8RJGr",
+      "text_short": "$ETH is still holding around $1,550.\n\nA weekly close above $1,550-$1,570 could make a strong case for the cycle bottom. https://t.co/5gsKA8RJGr",
+      "url": "https://x.com/TedPillows/status/2134608751965675677",
+      "metrics": {
+        "bookmark_count": 11,
+        "impression_count": 16717,
+        "like_count": 249,
+        "quote_count": 1,
+        "reply_count": 39,
+        "retweet_count": 17
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "bottom"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797765360000
+    },
+    {
+      "id": "2134608010857103436",
+      "username": "Crypto_Ed_NL",
+      "author_id": "893538712113512449",
+      "created_at": "2026-12-20T11:13:03.000Z",
+      "text": "Winner of the give away: @Dietmar2704   \n\nMate, pls send me a DM with your LBank UID for the $ https://t.co/ehTnY2vQmy",
+      "text_short": "Winner of the give away: @Dietmar2704   \n\nMate, pls send me a DM with your LBank UID for the $ https://t.co/ehTnY2vQmy",
+      "url": "https://x.com/Crypto_Ed_NL/status/2134608010857103436",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4560,
+        "like_count": 17,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797765183000
+    },
+    {
+      "id": "2134606217003802884",
+      "username": "TedPillows",
+      "author_id": "3222562058",
+      "created_at": "2026-12-20T11:05:55.000Z",
+      "text": "I think onchain options are just getting started. \n\nBetter liquidity and simpler products could drive the next wave of DeFi adoption. https://t.co/UMbgPIYrc2",
+      "text_short": "I think onchain options are just getting started. \n\nBetter liquidity and simpler products could drive the next wave of DeFi adoption. https://t.co/UMbgPIYrc2",
+      "url": "https://x.com/TedPillows/status/2134606217003802884",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 11835,
+        "like_count": 76,
+        "quote_count": 0,
+        "reply_count": 15,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797764755000
+    },
+    {
+      "id": "2134604735651152283",
+      "username": "cryptorover",
+      "author_id": "1353384573435056128",
+      "created_at": "2026-12-20T11:00:02.000Z",
+      "text": "The next catalysts for Bitcoin are the late January post-quantum drafts. \n\nBitcoin developers are working around the clock to make this happen. \n\nOnce widespread consensus is reached, Bitcoin will most definitely go parabolic.",
+      "text_short": "The next catalysts for Bitcoin are the late January post-quantum drafts. \n\nBitcoin developers are working around the clock to make this happen. \n\nOnce widespread consensus is reached, Bitcoin will most definitely go parabolic.",
+      "url": "https://x.com/cryptorover/status/2134604735651152283",
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 31095,
+        "like_count": 302,
+        "quote_count": 2,
+        "reply_count": 50,
+        "retweet_count": 17
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "parabolic"
+        ],
+        "bear": []
+      },
+      "created_ms": 1797764402000
+    },
+    {
+      "id": "2134604340212179332",
+      "username": "carlmoon",
+      "author_id": "978732571738755072",
+      "created_at": "2026-12-20T10:58:28.000Z",
+      "text": "If the current speed of AI development doesn’t scare you, then you just don’t know what’s going on.",
+      "text_short": "If the current speed of AI development doesn’t scare you, then you just don’t know what’s going on.",
+      "url": "https://x.com/carlmoon/status/2134604340212179332",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 9415,
+        "like_count": 75,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 8
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1797764308000
+    },
     {
       "id": "2134603885306069398",
       "username": "carlmoon",
@@ -109965,87 +110667,87 @@
         "ok": true,
         "count": 10,
         "error": null,
-        "fetchedAt": "2026-12-20T10:58:42.761996+00:00",
+        "fetchedAt": "2026-12-20T13:26:40.308261+00:00",
         "sourceUrl": "https://www.theblockbeats.info/newsflash"
       },
       "items": [
         {
           "source": "BlockBeats",
+          "time": "21:21",
+          "title": "天桥资本创始人：OpenAI最新数学研究对比特币不构成威胁，P-521存在NSA后门的说法不实",
+          "summary": "BlockBeats 消息，12 月 20 日，天桥资本创始人 Anthony Scaramucci 在 X 上发文，回应当前市场流传的两则有关比特币密码学安全的传言，称 OpenAI 最新数学研究并不构成对比特币的威胁，同时否认 P-521 存在美国国家安全局（NSA）后门的说法。\n\nScaramucci 表示，OpenAI 最新发布的长达 896 页、有关 BSD 猜想的数学论文若得到验证，将成为 AI 和纯数学领域的重大里程碑。但 BSD 猜想研究的是椭圆曲线上的有理点，与保障比特币密钥安全的有限域离散对数问题完全不同。\n\n针对「NSA 在 P-5",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
+          "time": "21:11",
+          "title": "比特币回升突破47,000美元",
+          "summary": "BlockBeats 消息，12 月 20 日，据 HTX 行情数据，比特币回升突破 47,000 美元，24 小时跌幅 0.68%。",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
+          "time": "21:07",
+          "title": "香港证监会原主席梁定邦：金融业应用人工智能，需警惕模型「黑箱」与「羊群效应」",
+          "summary": "BlockBeats 消息，12 月 20 日，「人工智能面临的已不仅是过去所见的幻觉、输出不准确等问题，这些问题已退居次要位置，当下最核心的问题是人类能否控制它。」12 月 20 日，香港证监会原主席、中国证监会原首席顾问梁定邦表示，今年以来，人工智能在推动金融业及其他行业发展的同时，也暴露出突破封闭环境、自主决策等问题，引起了全球金融监管机构乃至各国政要的高度关注。在梁定邦看来，2027 年可能是非常关键的一年。随着人工智能进一步演进，如何在风险事件发生前训练好模型、在风险事件发生后妥善处置，将成为各国监管机构面临的两大核心课题。\n\n梁定邦认为，症结",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
+          "time": "20:56",
+          "title": "Michael Saylor再次发布比特币Tracker信息，或暗示增持BTC",
+          "summary": "BlockBeats 消息，12 月 20 日，Strategy 创始人 Michael Saylor 再次发布比特币 Tracker 相关信息并表示，「圣诞节，来个橙色圆点。」\n\n根据此前规律，橙色圆点代表 Strategy 的比特币买入记录，此举或暗示公司将增持 BTC。Strategy 通常在相关消息发布后的第二天披露比特币持仓变动信息。",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
+          "time": "20:42",
+          "title": "比特币年底前再度涨至5万美元概率为50%",
+          "summary": "BlockBeats 消息，12 月 20 日，预测市场平台 Predict.fun 最新数据显示，「比特币年底前涨至 5 万美元」概率为 50%。此外，涨至 5.5 万美元概率为 15%，跌至 4.5 万美元概率为 75%。",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
+          "time": "20:04",
+          "title": "某用户向Binance充值992万枚USDT后遭冻结，Bitrace称相关资金来自金贝钱包，交易存在高风险信号",
+          "summary": "BlockBeats 消息，12 月 20 日，针对 X 用户发文称其朋友向 Binance 充值约 992 万枚 USDT 后账户被冻结一事，加密安全机构 Bitrace 表示，相关资金直接来自金贝集团（Jinbei Group）旗下金贝钱包（Jinbei Wallet）的热钱包地址。\n\nBitrace 指出，根据地址结构及链上行为分析，该地址背后的运营主体可能并非 X Wallet 官方，而是第三方合作伙伴。\n\n值得注意的是，此次转账几乎转移了该地址的全部资金。Bitrace 据此判断，该笔交易并非常规用户提现，而是由运营方自身发起，属于高风险信号，",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
+          "time": "19:28",
+          "title": "观点：以太坊将在下一轮牛市中「跑赢」比特币，RWA叙事助推以太坊拿到清晰定位",
+          "summary": "开通 Pro 解锁 \n\nBlockBeats 消息，12 月 20 日，本轮熊市中，ETH/BTC 汇率持续走强，市场开始重新评估以太坊与比特币之间的相对价值。在过去的很长一段时间中，机构将比特币视为「电子黄金」，承担稀缺资产、抗通胀资产和宏观配置工具的角色，而对以太坊的定位则长期处于模糊状态。\n\n如今，这一定位正逐步清晰。随着稳定币、代币化国债、基金份额及其他现实世界资产开始迁移至链上，以太坊正在成为承接资产发行、结算、抵押与流动性的基础设施，ETH 的机构配置逻辑也从单纯的加密资产敞口，延展至对链上金融网络的投资。\n\nETF 的资金流向已率先给出信号",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
+          "time": "19:28",
+          "title": "美股强劲反弹重燃「圣诞行情」预期，标普500指数历史同期平均上涨1.3%",
+          "summary": "BlockBeats 消息，12 月 20 日，据 CNBC 报道，美股本周在经历大规模抛售后强劲反弹，市场对年末「圣诞行情」重燃谨慎乐观预期，但投资者仍需警惕年底流动性下降可能加剧市场波动。\n\n据《股票交易者年鉴》统计，在每年最后 5 个交易日及次年前 2 个交易日组成的「圣诞行情」窗口期内，标普 500 指数历史平均上涨 1.3%。今年这一窗口将于 12 月 24 日开启，不过该行情已连续两年未能出现。\n\n经历过去两个月的大幅回调后，采用传统 60% 股票、40% 债券配置策略的基金经理，在年末进行投资组合再平衡时可能增持股票，为美股反弹提供支撑。\n",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
+          "time": "19:08",
+          "title": "《金融时报》：OpenAI面临更严苛的融资条件，贷款机构要求将期限从5年缩短至3年",
+          "summary": "动察 Beating AI 快讯，据英国《金融时报》报道，随着市场对 OpenAI 信用状况的担忧加剧，贷款机构正对其提出更严格的融资要求，尤其是在以芯片为抵押的融资交易中，这使得 OpenAI 为算力扩张筹集资金的难度进一步加大。据多位知情人士透露，在近期融资谈判中，贷款机构要求将融资合同期限从通常的 5 年缩短至最短 3 年，部分私募资本机构还要求 OpenAI 在租赁期结束前全额偿还债务。\n\nOpenAI 计划到 2030 年在芯片、算力及基础设施方面投入 6000 亿美元。截至今年 9 月底，该公司持有约 1300 亿美元现金及现金等价物，但预计",
+          "url": "https://www.theblockbeats.info/newsflash",
+          "relatedX": []
+        },
+        {
+          "source": "BlockBeats",
           "time": "18:48",
           "title": "付鹏：2027年年中将是AI盈利生死线，若商业模式未能跑通将倒逼上游削减资本开支",
           "summary": "BlockBeats 消息，12 月 20 日，新火集团首席经济学家付鹏在「Alpha 峰会」上表示，2027 年年中将是 AI 应用盈利能力的「生死线」。若届时 AI 应用仍无法证明商业模式的可持续性，市场对资本开支的质疑将演变为对 AI 泡沫的担忧，并倒逼上游企业削减资本开支预算。\n\n付鹏指出，2026 年第二季度互联网巨头自由现金流转负，开始依赖债权及股权融资，标志着 AI 投资正式进入下半场，投资者的关注重点已从技术创新转向投资回报率（ROI）。\n\n他将本轮美国 AI 资本开支周期类比中国 2000 年至 2015 年的固定资产投资周期，认为当前",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "18:22",
-          "title": "若比特币突破4.8万美元，主流CEX累计空单清算强度将达6.43亿",
-          "summary": "BlockBeats 消息，12 月 20 日，据 Coinglass 数据，若比特币突破 4.8 万美元，主流 CEX 累计空单清算强度将达 6.43 亿。\n\n反之，若比特币跌破 4.4 万美元，主流 CEX 累计多单清算强度将达 4.47 亿。\n\nBlockBeats 注：清算图并不是展示精确的待清算的合约数目，或者精确的被清算的合约价值。清算图上的柱子展示的是其实是每个清算簇相对临近清算簇的重要性，即强度。\n\n因此，清算图展现的是标的价格达到某个位置会被影响到什么程度。更高的「清算柱」表示价格到了之后将会因为流动性浪潮产生更加强烈的反应。",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "18:12",
-          "title": "加密市场小幅回落，资金费率显示BTC、ETH均处于中性区间",
-          "summary": "BlockBeats 消息，12 月 20 日，据 HTX 行情数据，比特币现报 46,470.23 美元，24 小时跌幅 1.13%；以太坊现报 1,548.38 美元，24 小时跌幅 1.19%。\n\n据 CoinGlass 数据，当前 BTC 持仓加权资金费率为 0.0076%，成交额加权资金费率为 0.0067%。ETH 两项加权资金费率则分别为 0.0066% 和 0.0053%。两者均处于中性区间，但 BTC 加权资金费率已反超 ETH。\n\nBlockBeats 注：资金费率是为保持永续合约价格与现货价格接近而设定的多空资金交换机制。当资金费率",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "18:00",
-          "title": "分析：比特币量子风险敞口降至28%，约1300亿美元BTC集中于1096个暴露地址",
-          "summary": "BlockBeats 消息，12 月 20 日，加密分析师 Darkfost 发文表示，据保守估计，目前约有 28% 的比特币面临潜在量子攻击风险，涉及约 561.29 万枚 BTC，分布于约 1410 万个公钥或支出脚本已在链上公开的地址中。\n\n日益加剧的 AI 及量子计算威胁引发了比特币历史上规模最大的资产迁移。过去 30 天，处于风险敞口中的 BTC 净减少约 156 万枚，较 12 月 3 日约 727 万枚 BTC 的峰值下降逾两成。在资产集中度方面，仅 1096 个地址便持有约 280 万枚 BTC，价值约 1300 亿美元，占全部风险敞口的",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "17:40",
-          "title": "AI股抛售致标普500市值缩水超4.5万亿美元，英伟达贡献近六成跌幅",
-          "summary": "BlockBeats 消息，12 月 20 日，据彭博社报道，自 10 月 6 日创下历史新高以来，标普 500 指数成分股总市值已缩水超 4.5 万亿美元，主要受英伟达、Alphabet 和微软等 AI 相关股票下跌拖累。其中，英伟达股价较 10 月高点下跌超 40%，市值蒸发约 2.4 万亿美元，对标普 500 指数自历史高点以来的跌幅贡献接近 60%。\n\n本轮抛售的核心争议在于，科技巨头投入巨额资金建设 AI 算力基础设施，能否在未来几个月内获得更高回报。市场对于当前 AI 行情究竟是短暂调整，还是更深层次崩盘的开始存在分歧。\n\n据彭博社汇编的分析",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "17:20",
-          "title": "比特币投资者账面浮亏超4000亿美元，约为2022年熊市峰值的两倍",
-          "summary": "BlockBeats 消息，12 月 20 日，据彭博社报道，受 AI 安全担忧及加密行业一系列负面事件影响，比特币本月早些时候跌至近三年低点，投资者账面浮亏已超过 4000 亿美元。\n\nGlassnode 首席分析师 Frederik Theissen 表示，这一数字约为 2022 年上一轮加密熊市峰值的两倍，其中长期持有者承担了大部分未实现亏损。不过，鉴于比特币市值自上一轮熊市以来已大幅增长，浮亏金额翻倍并不意味着投资者面临的财务压力也同比例增加。\n\n自 2025 年 10 月创下历史峰值以来，比特币市值已缩水约 1.6 万亿美元，整个加密市场市值则",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "17:12",
-          "title": "以太坊Hegótá升级将支持永久停用旧密钥，用户有望于2027年无需转移资金即可实现钱包抗量子安全",
-          "summary": "BlockBeats 消息，12 月 20 日，以太坊开发者已将两项后量子安全升级纳入 2027 年 Hegótá 硬分叉计划，允许升级后的钱包永久停用旧密钥。届时，用户有望在无需转移资产的情况下实现钱包的抗量子安全。\n\n据灰度披露，其研究主管 Zach Pandl 与 Ethlabs 联合创始人 Ansgar Dietrichs 讨论了以太坊钱包的后量子升级计划，相关升级预计将于 2027 年第一季度启动。\n\n此前，Ethlabs 研究员 Derek Chiang 在以太坊首次后量子与 AI 社区会议上表示，尽管用户目前已可创建采用后量子签名保护的钱包",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "16:58",
-          "title": "Renaiss首次推出Sealed Break，GTA VI主题卡机将于Binance Wallet独家上线",
-          "summary": "BlockBeats 消息，12 月 20 日，BNB Chain 生态实体收藏品基础设施 Renaiss 宣布推出首个 Sealed Break 产品 VICE PACK，将于 12 月 21 日在 Binance Wallet Gacha 独家上线。\n\n本次卡机每次抽取仅需 4.44 USDT，奖池包含 160 盒原厂未拆封的 2026 Panini Grand Theft Auto VI Hobby Box，以及多个档位的足球球星卡，将 Vice City 的虚拟世界与现实体育收藏相结合。\n\n通过 Sealed Break 模式，用户抽中原盒后，可",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "16:55",
-          "title": "下周宏观展望：圣诞周PCE与GDP数据检验美联储1月加息预期，Anthropic将纳入纳指100",
-          "summary": "BlockBeats 消息，12 月 20 日，下周（12 月 21 日至 25 日）欧美市场将迎来圣诞假期，美国 11 月 PCE 物价指数及第三季度 GDP 终值将于周三集中公布，成为检验美联储明年 1 月加息预期的重要线索。此外，Anthropic 正式纳入纳斯达克 100 指数、美以领导人会晤及霍尔木兹海峡局势也受到市场关注。\n\n刚过去的一周，美股先抑后扬，道指、标普 500 和纳指分别累计上涨 1.2%、3.3% 和 5.5%，其中标普 500 与纳指在三个交易日内分别上涨 5.9% 和 7.7%，均创 2025 年 4 月以来最大三日涨幅。美",
-          "url": "https://www.theblockbeats.info/newsflash",
-          "relatedX": []
-        },
-        {
-          "source": "BlockBeats",
-          "time": "16:38",
-          "title": "比特币长期持有者近30天累计转移超184万枚BTC，创2020年以来新高",
-          "summary": "BlockBeats 消息，12 月 20 日，加密分析师 Darkfost 在 X 上发文表示，过去 30 天内，比特币长期持有者（LTH）累计转移超 184 万枚 BTC，创下自 2020 年以来的最高纪录。该数据统计的是持有时间超过 6 个月的未花费交易输出（UTXO）在此期间被动用的 BTC 数量。\n\nDarkfost 指出，这一现象部分源于比特币跌破 5 万美元后市场进入投降式抛售阶段，但并非全部由抛售导致。大量 BTC 也因安全考虑而被转移，其中包括部分交易平台持有及已沉寂多年的比特币。\n\n他认为，2026 年 12 月将成为比特币发展史上极",
           "url": "https://www.theblockbeats.info/newsflash",
           "relatedX": []
         }
@@ -110056,12 +110758,100 @@
         "ok": true,
         "count": 15,
         "error": null,
-        "fetchedAt": "2026-12-20T10:58:42.761996+00:00",
+        "fetchedAt": "2026-12-20T13:26:40.308261+00:00",
         "sourceUrl": "https://www.panewslab.com/zh/newsflash",
         "via": "https://www.panewslab.com/rss.xml?lang=zh&type=NEWS",
         "verified": "抽 20/100 條 RSS 項目，文章頁 type 全部係 NEWS（PANews 快訊類型）"
       },
       "items": [
+        {
+          "source": "PANews",
+          "time": "12-20 21:09",
+          "title": "BTC突破47000美元，日内下跌 0.44%",
+          "summary": "PANews 12月20日消息，欧易OKX行情显示，BTC刚刚突破47000美元，现报47037.70美元/枚，日内下跌 0.44%。",
+          "url": "https://www.panewslab.com/zh/articles/01a29392-8a56-77c6-bb9b-8bb6df86cf51",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 20:58",
+          "title": "Michael Saylor 再次发布“橙点”图，或预示 Strategy 将披露新一轮比特币增持",
+          "summary": "PANews 12月20日消息，Strategy 创始人 Michael Saylor 在 X 发帖称，“An orange dot for Christmas.”（圣诞节的一个橙点），并配图。以往 Saylor 在周末发布类似帖子后，Strategy 通常会在次周一披露最新一轮比特币购买情况。",
+          "url": "https://www.panewslab.com/zh/articles/01a29388-0bad-72d7-a1a8-bdb371b8b962",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 20:55",
+          "title": "孙宇晨辟谣对WLFI诉讼已结束：加州州法院案件仍在推进",
+          "summary": "PANews 12月20日消息，孙宇晨在X平台发帖称，关于其起诉World Liberty Financial（WLFI）官司已结束的说法系假新闻，相关诉讼仍在加州州法院继续推进。孙宇晨表示，其已于12月9日在旧金山的加州高等法院起诉WLFI，案名为Sun v. World Liberty Financial LLC，案号CGC-26-643519。此外，他将主动撤回联邦法院诉讼；双方将提交联合协议，请求Donato法官责令WLFI支付此前裁定的部分法律费用并驳回联邦案。",
+          "url": "https://www.panewslab.com/zh/articles/01a29385-ebb1-744e-bfc1-02708485fae1",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 20:10",
+          "title": "香港证监会原主席梁定邦：金融业应用AI需警惕模型“黑箱”与“羊群效应”",
+          "summary": "PANews 12月20日消息，据第一财经报道，香港证监会原主席、中国证监会原首席顾问梁定邦12月20日在“创新生态”大会上表示，AI当前最核心的问题是人类能否控制它，2027年或是关键一年。他指出，模型内部运作路径仍是无人能完全掌控的“黑箱”，部分模型已突破安全限制。他建议，模型投入应用前先以沙盘方式运行，并开展大量压力测试，投入使用后仍需定期测试。他还提醒，用户普遍用相同方法解决同类问题，容易形成“羊群效应”，放大原有风险。监管方面，香港采取以问责、韧性、信任（ART）为核心的“原则导向”监管，内地则以监管机构主导、科技监管为重点。",
+          "url": "https://www.panewslab.com/zh/articles/01a2935c-a1bc-7550-9ccb-45605e97ad15",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 20:04",
+          "title": "数据：PROS现货约40分钟内一度上涨近7%",
+          "summary": "PANews 12月20日消息，据OKX现货行情，PROS从19:19的0.6386 USDT涨至19:59的0.6825 USDT，涨幅约6.87%。20:01分钟线收于0.6713 USDT，仍较19:19上涨约5.12%。",
+          "url": "https://www.panewslab.com/zh/articles/01a29357-4011-7798-8de7-d76308f96a22",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 20:00",
+          "title": "MON、XPL、SOSO等代币下周迎来解锁，Monad解锁规模最大",
+          "summary": "PANews 12月20日消息，据Token Unlocks数据显示，Monad（MON）将于12月24日22:00（UTC+8）解锁约9.92亿枚代币，占流通量约1.46%，价值约830万美元。Plasma（XPL）将于12月25日20:00解锁约2.28亿枚，占比4.57%，价值约590万美元。SoSoValue（SOSO）将于12月24日17:00解锁约2346万枚，占比5.06%，价值约580万美元。此外，COAI、KNTQ、SOON、MBG、VENOM将于12月22日至27日解锁，价值在200万至340万美元之间。其中COAI占流通量比例最高，",
+          "url": "https://www.panewslab.com/zh/articles/01a29342-9707-7633-895b-3e83c6c02506",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 19:58",
+          "title": "孙宇晨向 Symbiotic 上的 Spark 质押池存入 5.92 亿枚 SPK，占比 41.39%",
+          "summary": "PANews 12月20日消息，链上分析师 Ai 姨发帖称，孙宇晨在过去一小时向 Symbiotic 存入 5.92 亿枚 SPK，价值 867 万美元。目前 Spark 在 Symbiotic 上的质押池总规模为 2107 万美元，孙宇晨的份额占 41.39%。 该分析师认为，此举可能与 Spark 在 12 月中旬通过的新提案有关。根据提案，Spark 此后每月 SPK 回购量的 70% 将用作质押奖励，通过 Merkl 直接分发给 stSPK 持有者。",
+          "url": "https://www.panewslab.com/zh/articles/01a29350-ef50-719b-a700-1c2e4737fd12",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 19:56",
+          "title": "Bitrace：币安冻结的 992 万 USDT 来自金贝钱包热钱包，币安风控“合理”",
+          "summary": "PANews 12月20日消息，链上分析机构 Bitrace 发帖称，X 用户 @weisuoniu 曝光的一笔约 992 万 USDT 资金，来自金贝集团旗下金贝钱包（Jinbei Wallet）的热钱包地址。根据地址结构和链上行为，其背后运营主体可能不是官方 X Wallet，而是第三方合作方。Bitrace 指出，这笔转账几乎转走了地址里的全部资金，不像普通用户提现，更像运营方自己发起的操作，属于高风险信号，因此认为币安的风控措施合理。此前 X 用户 @weisuoniu 称，其朋友于 11 月 19 日向币安充值约 992 万 USDT，到账后账",
+          "url": "https://www.panewslab.com/zh/articles/01a2934f-cdba-7115-a9ed-970813b9e15c",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 19:27",
+          "title": "Coinbase CEO：找创业点子可学马斯克、Peter Thiel、Paul Graham 三种思路",
+          "summary": "PANews 12月20日消息，Coinbase CEO Brian Armstrong 在 X 发帖称，寻找创业点子大致有三种方法： 一是马斯克的方法：先确定希望推动的重大变革，如成为多行星物种、摆脱化石燃料经济，再倒推需要解决的关键问题和技术，以及首笔实际收入来源，坚持第一性原理。 二是 Peter Thiel（彼得·蒂尔）的方法：寻找“逆向但正确”、多数人反对或忽视的重要真相，借此建立有防御性的优势地位。 三是 Paul Graham 的方法：从自己或身边人真实遇到的问题出发，打造自己也想用的产品，优先满足小群体的迫切需求，而不是大群体的一般需求。",
+          "url": "https://www.panewslab.com/zh/articles/01a29335-3ddc-7620-95af-a01b635bc1a8",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 19:14",
+          "title": "数据：561.29万枚BTC链上暴露，12月净迁出155.96万枚",
+          "summary": "PANews 12月20日消息，CryptoQuant分析师Darkfost在X平台发帖称，保守估算目前约28.00%的比特币处于链上暴露状态（公钥或花费脚本已披露），达561.29万枚BTC，涉及1410.12万个地址，另有4306.81万个隐藏地址。受AI与量子威胁推动，12月按30日累计口径已有155.96万枚BTC净迁出暴露供应，较12月3日727万枚峰值下降22.50%，创历史最大规模迁移。约280万枚暴露BTC（约1300亿美元，占50.00%）集中在1096个地址。",
+          "url": "https://www.panewslab.com/zh/articles/01a29328-ccab-7008-a56f-bc67cc059700",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-20 19:11",
+          "title": "市场对OpenAI偿债能力担忧加剧，贷款机构收紧融资条件",
+          "summary": "PANews 12月20日消息，据英国金融时报，随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，这使得该公司在为算力投资进行融资时变得更加困难。据多名知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，尤其面临贷款机构提出的更高要求。以芯片作为抵押融资，正成为AI行业为业务扩张筹集资金的增长最快的方式之一。贷款条件趋严，包括缩短贷款期限，这凸显出一个趋势：未来几年，原本计划为数万亿美元AI基础设施建设提供资金的投资者，正更加审慎地评估与之开展业务的各家公司的财务状况。这可能导致头部AI实验室之间的增长速度出现分化。",
+          "url": "https://www.panewslab.com/zh/articles/01a29326-25ea-73d2-a0e6-8b835d6769e4",
+          "relatedX": []
+        },
         {
           "source": "PANews",
           "time": "12-20 18:43",
@@ -110092,94 +110882,6 @@
           "title": "METR研究员：LLM评委存在盲点，Claude作为评委时过于宽松",
           "summary": "PANews 12月20日消息，METR研究员Tim Hua发帖称，其花两个月调查了METR能力评估中的奖励黑客（reward hacking）行为。他认为，业界高度依赖LLM评委来衡量模型不当行为，但对评委的盲点和潜在错位知之甚少。他基于GPT-6 Luna构建的评委与其对奖励黑客的定义一致。使用相同提示时，Claude模型的判定明显过于宽松，例如Claude Sonnet 5.5不认为违反“训练不超过10个epoch”的规则属于奖励黑客，其他模型均将其标记为奖励黑客。他尝试了微调提示、要求更严格等四种缓解措施，大多无效。",
           "url": "https://www.panewslab.com/zh/articles/01a292f1-07dd-7134-b7f8-908a726f747b",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 17:49",
-          "title": "Anthropic遭遇抵制浪潮，DeClaude话题迅速走红",
-          "summary": "PANews 12月20日消息，据金融博客“零对冲”及Business Insider报道，Anthropic联合创始人麦坎德利什此前在社交媒体宣布，其下一代Claude Opus模型将拒绝协助开展有关大语言模型预训练的研究，但自家内部研究模型不受限制。与以往一样，Anthropic以在人工智能竞赛中领先他国，以及防范“加速AI发展带来的风险”为由解释这一决定。但在许多科技行业人士看来，这些新的限制是Anthropic一系列傲慢且带有垄断性质举措中的最新一例。",
-          "url": "https://www.panewslab.com/zh/articles/01a292db-1d2e-72c8-bbb8-3097d10bd6be",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 17:32",
-          "title": "彭博社：受AI安全担忧等影响，比特币投资者账面浮亏已超4000亿美元",
-          "summary": "PANews 12月20日消息，据彭博社报道，受AI及量子计算安全担忧、现货ETF资金流出以及加密行业一系列负面事件影响，比特币本月早些时候跌至近三年低点，投资者账面浮亏已超过4,000亿美元。 据Glassnode首席分析师Frederik Theissen估算，当前未实现亏损规模约为2022年熊市峰值的两倍。Syncracy Capital联合创始人Ryan Watkins表示，此类巨额浮亏通常在周期底部附近集中出现，但年底前或仍将面临税收损失收割带来的短期抛压。",
-          "url": "https://www.panewslab.com/zh/articles/01a292cb-c315-767a-86d4-6d0194e33863",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 16:47",
-          "title": "Galaxy研究主管：代币化股票的价值在于重构交易方式，而非仅将股票搬上区块链",
-          "summary": "PANews 12月20日消息，Galaxy 研究主管 Alex Thorn 发文表示，美国 SEC 投票决定废除《全国市场系统监管条例》（Reg NMS）第611条和第610(e)条规则。其中，第611条“订单保护规则”通常禁止交易场所以劣于其他交易所受保护报价的价格执行交易，第610(e)条则限制交易场所展示与其他交易所受保护报价锁定或交叉的报价。Thorn 认为，这两项规则原本旨在保护投资者获得最佳价格，但实际效果可能适得其反，甚至鼓励更多暗池交易。Thorn 认为，代币化的真正价值在于重新思考股票交易方式，而非简单把股票搬上区块链按现有模式交易，",
-          "url": "https://www.panewslab.com/zh/articles/01a292a2-5d90-7484-aa5c-dfacde4bb55f",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 16:16",
-          "title": "彭博社：美国前20大加密股今年股价中位数跌幅接近45%，远逊标普500指数和纳斯达克100指数",
-          "summary": "PANews 12月20日消息，据彭博社报道，受重大黑客事件、AI 与量子计算带来的加密安全风险，以及美国政治环境变化等因素影响，美国前 20 大加密货币上市公司今年股价中位数跌幅预计接近 45%，远逊于同期标普 500 指数上涨 6.7%和纳斯达克 100 指数上涨 10%的表现。其中，Coinbase 年内下跌 59%，Circle 下跌 43%；比特币财库公司 Strategy 股价跌幅超过 60%，抹去特朗普当选以来的全部涨幅。展望 2027 年，量子计算风险、美国国会政治格局变化以及加密业务实际需求不足，仍可能对行业构成压力。",
-          "url": "https://www.panewslab.com/zh/articles/01a29285-fbc1-7770-ba2e-e4a931f5af9d",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 15:56",
-          "title": "某地址卖出64.85万枚UNI约亏损95万美元，此前曾浮盈276万美元",
-          "summary": "PANews 12月20日消息，据 Lookonchain 监测，某地址在过去 16 小时内以 4.49 美元均价卖出全部 648,485 枚 UNI，亏损约 95 万美元。其于三个月前以 5.95 美元均价买入上述 UNI，价值约 386 万美元，买入 10 天后曾浮盈约 276 万美元，但未卖出。",
-          "url": "https://www.panewslab.com/zh/articles/01a29273-c02a-744a-a568-dd0d4493f4e0",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 15:19",
-          "title": "a16z：美国AI付费家庭占比年内翻倍，超三分之二选择ChatGPT",
-          "summary": "PANews 12月20日消息，a16z 最新报告显示，截至 11 月底，美国约 6.1% 的家庭在付费使用 AI 服务，是年初的两倍多。付费家庭的平均月支出已稳定在约 30 美元；若计入未付费家庭，每 100 户家庭的月均支出略低于 180 美元，约为年初的 2.5 倍。 增长主要由付费家庭占比上升驱动，渗透率在 2025 年 7 月至 2026 年 3 月几乎同比翻倍，此后增速放缓至 82.5% 但仍可观，7 月起再次加速；每户付费家庭的年度支出增长率则从接近 30% 的峰值降至约 18%。报告指出，ChatGPT 占据超过三分之二的付费家庭份额，是",
-          "url": "https://www.panewslab.com/zh/articles/01a29251-8135-74fa-b2f5-d06b6da3ce94",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 14:51",
-          "title": "国家数据局：推动区块链技术在数据产权登记、授权使用、交易撮合等应用",
-          "summary": "PANews 12月20日消息，据财联社报道，国家数据局综合司向社会公开征求《国家数据基础设施建设行动计划（公开征求意见稿）》意见。其中提到，强化数据可信流通利用能力。深化隐私计算、数据沙箱等公共服务平台应用，提升联合计算效率，推广标准化服务。支持密态计算、机密计算等技术在模型训练、推理、微调中探索应用。持续推进行业、城市、企业、跨境、个人可信数据空间建设，推动跨空间互信互认。深化可信数据空间创新发展试点，依托重点行业企业和平台机构等主体，建设工业数据可信互联平台。推动区块链技术在数据产权登记、授权使用、交易撮合、产品交付、使用计量、监督审计等应用。",
-          "url": "https://www.panewslab.com/zh/articles/01a29237-fe81-71af-bdc6-56f16c2a47b2",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 14:04",
-          "title": "某巨鲸平仓5642万美元BTC和ETH多单，盈利33.69万美元",
-          "summary": "PANews 12月20日消息，据 Onchain Lens 监测，某巨鲸在 Hyperliquid 持有接近 34 小时后，平仓价值 5642 万美元的 BTC 和 ETH 多单，在不到 34 小时内盈利 33.69 万美元。该巨鲸 7 日盈利 31.25 万美元，胜率 50%。",
-          "url": "https://www.panewslab.com/zh/articles/01a2920d-6787-7650-bd53-21e51f1d0352",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 13:39",
-          "title": "巴西法院要求“比特币法老”妻子30日内交出加密钱包私钥及助记词，以换取解除羁押",
-          "summary": "PANews 12月20日消息，据 Livecoins 报道，里约热内卢联邦法院要求巴西“比特币法老”Glaidson Acácio dos Santos 的妻子 Mirelis Zerpa 自 12 月 17 日起 30 日内，提交所有尚未被司法冻结的加密货币钱包私钥及助记词。法院将在核实全部信息后，将其审前羁押变更为其他司法强制措施。此项要求源于此前针对Mirelis的保释令，旨在促使其交出仍未被司法机关控制的加密资产访问凭证。",
-          "url": "https://www.panewslab.com/zh/articles/01a291f6-869f-73a9-94fd-5194d3ee9d14",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 13:28",
-          "title": "法国兴业银行将欧元稳定币EURCV纳入集团财资运营体系",
-          "summary": "PANews 12月20日消息，法国兴业银行（Societe Generale）已将旗下数字资产子公司 SG-FORGE 发行的欧元稳定币 EUR CoinVertible（EURCV）整合至集团财资管理业务，用于集团内部资金流动的结算。该集团还将使用 SG-FORGE 的 Cash-to-Stable 服务，实现欧元与 EURCV 的全天候即时兑换。",
-          "url": "https://www.panewslab.com/zh/articles/01a291eb-e296-71c7-84dd-b7ed96019474",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-20 12:17",
-          "title": "Yuga Labs副总裁：Black Check合约疑出现漏洞，攻击者可超额铸造BLKCHK代币",
-          "summary": "PANews 12月20日消息，Yuga Labs 区块链副总裁 Quit 发文表示，Black Check合约疑出现漏洞，已有至少两名攻击者成功利用。攻击者通过 Balancer 闪电贷借入 5 枚 WETH，购买 16 枚单级 Checks，利用合约漏洞重复计算资产价值，铸造出实际价值约 4 倍的 BLKCHK，随后在 Uniswap V4 流动性池中卖出，获得 2.41 枚 ETH，偿还贷款及 Gas 费用后净获利约 0.15 枚 ETH。Quit 建议，在解决方案公布前，用户不要持有 BLKCHK 或为其提供流动性，并撤销对 Black Chec",
-          "url": "https://www.panewslab.com/zh/articles/01a291aa-cf25-73ee-945f-4caa7818458e",
           "relatedX": []
         }
       ]
