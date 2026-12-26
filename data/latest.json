@@ -1,14 +1,14 @@
 {
   "version": "0.1.6",
   "title": "豬髀 KOL 情緒",
-  "generatedAt": "2026-12-26T19:33:37.749662+00:00",
-  "generatedAtLocal": "2026-12-27 03:33:37 Asia/Shanghai",
+  "generatedAt": "2026-12-26T23:27:29.801587+00:00",
+  "generatedAtLocal": "2026-12-27 07:27:29 Asia/Shanghai",
   "disclaimer": "情緒只係帖文語氣，唔係倉位，亦唔係買賣建議。",
   "rule": "分類規則 rule-v6（可重現、唔係預測）：以 rule-v2 偏多／偏空短語規則做底，每條規則最多計 1 分。再加修正：推廣帖中性；只講股票、黃金、白銀、石油等其他資產而冇提 BTC／crypto 嘅帖中性；死亡交叉本身唔當偏空，帖文明講上次之後大升先當偏多；空頭爆倉唔當偏空；「bottom」只出現喺問句而作者冇表態，唔計偏多；「stop panic selling」唔當偏空；「not turning bearish」唔當偏空；反諷（例如叫咗 rally 但結果係 clearance sale）按實際語氣；圖片帖文字冇方向就保持中性，唔估圖。補充短語例如 still early、next leg up、going higher、green weekly close、dropped below the rainbow chart。偏多分多過偏空分→偏多，相反→偏空，同分或冇命中→中性。v4 再處理：否定（not turning bearish）、條件句跌穿、叫人唔好恐慌賣、反駁歸零恐慌、底部接近／底部訊號、rally 問句、描述他人空倉、週期買賣講法、熊市完結。v5 再處理：崩跌講成機會、長期入場機會、最差就快過去、底部歷史描述加問句、bullish 講創新或監管、Fear & Greed 同歷史 bottom 比較、What if 假設問句、ETF 流出但期待買盤回歸、市佔率帖、只講 SpaceX 等其他資產、作者講熊市就快完、交易社群推廣、交易更新講利潤、作者唔認同恐慌賣。只反映帖文語氣，唔係倉位，亦唔係買賣建議。",
   "xCalls": {
     "usernames": 2,
-    "postsFetch": 2640,
-    "total": 2644,
+    "postsFetch": 2687,
+    "total": 2691,
     "jasonRefetch": 2
   },
   "xCallsBackfill": {
@@ -736,7 +736,7 @@
       {
         "username": "saylor",
         "count": 44,
-        "oldestAgeDays": 24.2,
+        "oldestAgeDays": 24.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T13:38:51.000Z",
@@ -745,7 +745,7 @@
       {
         "username": "100trillionUSD",
         "count": 5,
-        "oldestAgeDays": 24.3,
+        "oldestAgeDays": 24.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T13:33:37.000Z",
@@ -753,17 +753,17 @@
       },
       {
         "username": "AshCrypto",
-        "count": 393,
-        "oldestAgeDays": 24.6,
+        "count": 394,
+        "oldestAgeDays": 24.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T05:05:20.000Z",
-        "newest": "2026-12-26T19:01:28.000Z"
+        "newest": "2026-12-26T21:47:57.000Z"
       },
       {
         "username": "LLuciano_BTC",
         "count": 124,
-        "oldestAgeDays": 24.6,
+        "oldestAgeDays": 24.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T05:24:20.000Z",
@@ -772,7 +772,7 @@
       {
         "username": "MMCrypto",
         "count": 56,
-        "oldestAgeDays": 24.4,
+        "oldestAgeDays": 24.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T08:58:13.000Z",
@@ -780,17 +780,17 @@
       },
       {
         "username": "cryptorover",
-        "count": 657,
-        "oldestAgeDays": 24.6,
+        "count": 660,
+        "oldestAgeDays": 24.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T04:05:00.000Z",
-        "newest": "2026-12-26T19:02:00.000Z"
+        "newest": "2026-12-26T21:57:00.000Z"
       },
       {
         "username": "carlmoon",
         "count": 282,
-        "oldestAgeDays": 24.5,
+        "oldestAgeDays": 24.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T07:06:14.000Z",
@@ -799,7 +799,7 @@
       {
         "username": "danheld",
         "count": 48,
-        "oldestAgeDays": 24.2,
+        "oldestAgeDays": 24.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T14:21:29.000Z",
@@ -808,7 +808,7 @@
       {
         "username": "CryptoCapo_",
         "count": 6,
-        "oldestAgeDays": 21.5,
+        "oldestAgeDays": 21.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-05T08:43:08.000Z",
@@ -816,35 +816,35 @@
       },
       {
         "username": "CryptoHayes",
-        "count": 35,
-        "oldestAgeDays": 24.6,
+        "count": 36,
+        "oldestAgeDays": 24.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T04:01:23.000Z",
-        "newest": "2026-12-24T22:57:35.000Z"
+        "newest": "2026-12-26T22:09:02.000Z"
       },
       {
         "username": "elliotrades",
-        "count": 64,
-        "oldestAgeDays": 24.0,
+        "count": 65,
+        "oldestAgeDays": 24.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:23:46.000Z",
-        "newest": "2026-12-26T05:55:22.000Z"
+        "newest": "2026-12-26T21:54:00.000Z"
       },
       {
         "username": "CryptoMichNL",
-        "count": 258,
-        "oldestAgeDays": 24.0,
+        "count": 259,
+        "oldestAgeDays": 24.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:45:00.000Z",
-        "newest": "2026-12-26T18:00:00.000Z"
+        "newest": "2026-12-26T21:27:45.000Z"
       },
       {
         "username": "davidgokhshtein",
         "count": 124,
-        "oldestAgeDays": 24.0,
+        "oldestAgeDays": 24.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T20:16:28.000Z",
@@ -853,7 +853,7 @@
       {
         "username": "DonAlt",
         "count": 30,
-        "oldestAgeDays": 23.8,
+        "oldestAgeDays": 24.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T23:29:17.000Z",
@@ -861,17 +861,17 @@
       },
       {
         "username": "CryptoTony__",
-        "count": 663,
-        "oldestAgeDays": 24.0,
+        "count": 666,
+        "oldestAgeDays": 24.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:31:00.000Z",
-        "newest": "2026-12-26T19:07:00.000Z"
+        "newest": "2026-12-26T21:58:00.000Z"
       },
       {
         "username": "rektcapital",
         "count": 76,
-        "oldestAgeDays": 23.1,
+        "oldestAgeDays": 23.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T16:18:55.000Z",
@@ -880,7 +880,7 @@
       {
         "username": "Trader_XO",
         "count": 62,
-        "oldestAgeDays": 23.4,
+        "oldestAgeDays": 23.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:43:11.000Z",
@@ -889,7 +889,7 @@
       {
         "username": "TechDev_52",
         "count": 6,
-        "oldestAgeDays": 21.8,
+        "oldestAgeDays": 22.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-04T23:28:14.000Z",
@@ -898,7 +898,7 @@
       {
         "username": "ki_young_ju",
         "count": 46,
-        "oldestAgeDays": 23.4,
+        "oldestAgeDays": 23.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:37:57.000Z",
@@ -907,7 +907,7 @@
       {
         "username": "MerlijnTrader",
         "count": 164,
-        "oldestAgeDays": 23.4,
+        "oldestAgeDays": 23.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:00:03.000Z",
@@ -915,26 +915,26 @@
       },
       {
         "username": "cburniske",
-        "count": 8,
-        "oldestAgeDays": 23.5,
+        "count": 9,
+        "oldestAgeDays": 23.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T06:41:58.000Z",
-        "newest": "2026-12-17T21:12:29.000Z"
+        "newest": "2026-12-26T20:51:20.000Z"
       },
       {
         "username": "TedPillows",
-        "count": 501,
-        "oldestAgeDays": 24.0,
+        "count": 502,
+        "oldestAgeDays": 24.2,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T19:28:29.000Z",
-        "newest": "2026-12-26T19:13:47.000Z"
+        "newest": "2026-12-26T22:33:03.000Z"
       },
       {
         "username": "Anbessa100",
         "count": 5,
-        "oldestAgeDays": 21.3,
+        "oldestAgeDays": 21.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-05T13:15:29.000Z",
@@ -942,17 +942,17 @@
       },
       {
         "username": "TheBTCTherapist",
-        "count": 83,
-        "oldestAgeDays": 23.2,
+        "count": 84,
+        "oldestAgeDays": 23.3,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T15:37:13.000Z",
-        "newest": "2026-12-25T13:59:48.000Z"
+        "newest": "2026-12-26T20:59:08.000Z"
       },
       {
         "username": "TheRealPlanC",
         "count": 242,
-        "oldestAgeDays": 23.9,
+        "oldestAgeDays": 24.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-02T22:15:41.000Z",
@@ -961,7 +961,7 @@
       {
         "username": "jasonpizzino",
         "count": 47,
-        "oldestAgeDays": 23.8,
+        "oldestAgeDays": 24.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T00:22:10.000Z",
@@ -970,7 +970,7 @@
       {
         "username": "CryptoJelleNL",
         "count": 147,
-        "oldestAgeDays": 23.5,
+        "oldestAgeDays": 23.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:08:01.000Z",
@@ -978,17 +978,17 @@
       },
       {
         "username": "blknoiz06",
-        "count": 130,
-        "oldestAgeDays": 18.7,
+        "count": 134,
+        "oldestAgeDays": 18.9,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-08T02:43:10.000Z",
-        "newest": "2026-12-26T07:49:45.000Z"
+        "newest": "2026-12-26T22:46:18.000Z"
       },
       {
         "username": "KoroushAK",
         "count": 66,
-        "oldestAgeDays": 23.3,
+        "oldestAgeDays": 23.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T13:23:54.000Z",
@@ -997,7 +997,7 @@
       {
         "username": "IvanOnTech",
         "count": 90,
-        "oldestAgeDays": 23.4,
+        "oldestAgeDays": 23.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T09:00:41.000Z",
@@ -1006,7 +1006,7 @@
       {
         "username": "EmperorBTC",
         "count": 7,
-        "oldestAgeDays": 23.4,
+        "oldestAgeDays": 23.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:19:55.000Z",
@@ -1014,17 +1014,17 @@
       },
       {
         "username": "DaanCrypto",
-        "count": 141,
-        "oldestAgeDays": 23.5,
+        "count": 142,
+        "oldestAgeDays": 23.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:38:43.000Z",
-        "newest": "2026-12-26T19:00:00.000Z"
+        "newest": "2026-12-26T22:00:01.000Z"
       },
       {
         "username": "Nebraskangooner",
         "count": 245,
-        "oldestAgeDays": 23.6,
+        "oldestAgeDays": 23.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T05:32:30.000Z",
@@ -1032,17 +1032,17 @@
       },
       {
         "username": "KillaXBT",
-        "count": 140,
-        "oldestAgeDays": 23.5,
+        "count": 141,
+        "oldestAgeDays": 23.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:30:16.000Z",
-        "newest": "2026-12-26T16:08:19.000Z"
+        "newest": "2026-12-26T21:45:36.000Z"
       },
       {
         "username": "therationalroot",
         "count": 8,
-        "oldestAgeDays": 23.0,
+        "oldestAgeDays": 23.1,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T20:11:26.000Z",
@@ -1051,7 +1051,7 @@
       {
         "username": "CryptoBullet1",
         "count": 62,
-        "oldestAgeDays": 23.4,
+        "oldestAgeDays": 23.5,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T10:38:34.000Z",
@@ -1060,7 +1060,7 @@
       {
         "username": "Crypto_Ed_NL",
         "count": 41,
-        "oldestAgeDays": 23.5,
+        "oldestAgeDays": 23.6,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T08:14:30.000Z",
@@ -1069,7 +1069,7 @@
       {
         "username": "CrypNuevo",
         "count": 24,
-        "oldestAgeDays": 23.2,
+        "oldestAgeDays": 23.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T14:09:38.000Z",
@@ -1078,7 +1078,7 @@
       {
         "username": "TraderMercury",
         "count": 28,
-        "oldestAgeDays": 23.3,
+        "oldestAgeDays": 23.4,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T13:30:14.000Z",
@@ -1086,17 +1086,17 @@
       },
       {
         "username": "Crypto_Scient",
-        "count": 127,
-        "oldestAgeDays": 23.5,
+        "count": 128,
+        "oldestAgeDays": 23.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:26:26.000Z",
-        "newest": "2026-12-26T17:40:06.000Z"
+        "newest": "2026-12-26T21:35:47.000Z"
       },
       {
         "username": "sminston_with",
         "count": 79,
-        "oldestAgeDays": 23.8,
+        "oldestAgeDays": 24.0,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T00:15:48.000Z",
@@ -1105,7 +1105,7 @@
       {
         "username": "Bitebishuqin",
         "count": 41,
-        "oldestAgeDays": 23.5,
+        "oldestAgeDays": 23.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:26:25.000Z",
@@ -1114,7 +1114,7 @@
       {
         "username": "crypto_punkX",
         "count": 45,
-        "oldestAgeDays": 23.5,
+        "oldestAgeDays": 23.7,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T07:34:23.000Z",
@@ -1123,7 +1123,7 @@
       {
         "username": "CryptoFenggebtc",
         "count": 41,
-        "oldestAgeDays": 23.7,
+        "oldestAgeDays": 23.8,
         "complete14d": true,
         "hasMore": false,
         "oldest": "2026-12-03T03:05:15.000Z",
@@ -1135,36 +1135,523 @@
   "windows": {
     "24h": {
       "hours": 24,
-      "total": 108,
+      "total": 112,
       "bullish": 27,
       "bearish": 6,
-      "neutral": 75,
-      "bullishPct": 25.0,
-      "bearishPct": 5.6,
-      "neutralPct": 69.4
+      "neutral": 79,
+      "bullishPct": 24.1,
+      "bearishPct": 5.4,
+      "neutralPct": 70.5
     },
     "7d": {
       "hours": 168,
-      "total": 1198,
-      "bullish": 241,
-      "bearish": 78,
-      "neutral": 879,
-      "bullishPct": 20.1,
-      "bearishPct": 6.5,
+      "total": 1202,
+      "bullish": 243,
+      "bearish": 77,
+      "neutral": 882,
+      "bullishPct": 20.2,
+      "bearishPct": 6.4,
       "neutralPct": 73.4
     },
     "14d": {
       "hours": 336,
-      "total": 2694,
+      "total": 2695,
       "bullish": 519,
       "bearish": 209,
-      "neutral": 1966,
+      "neutral": 1967,
       "bullishPct": 19.3,
       "bearishPct": 7.8,
       "neutralPct": 73.0
     }
   },
   "posts": [
+    {
+      "id": "2136956801102889026",
+      "username": "blknoiz06",
+      "author_id": "973261472",
+      "created_at": "2026-12-26T22:46:18.000Z",
+      "text": "lmao bro aint no way https://t.co/mYGjuatOOj",
+      "text_short": "lmao bro aint no way https://t.co/mYGjuatOOj",
+      "url": "https://x.com/blknoiz06/status/2136956801102889026",
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 28158,
+        "like_count": 55,
+        "quote_count": 1,
+        "reply_count": 33,
+        "retweet_count": 3
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798325178000
+    },
+    {
+      "id": "2136953467100872721",
+      "username": "TedPillows",
+      "author_id": "3222562058",
+      "created_at": "2026-12-26T22:33:03.000Z",
+      "text": "A little Christmas gift from me to you 🎄 \n\nI'm inviting more people to the trading community I'm part of.\n\nMultiple traders. Trading setups and live sessions.\n\nLimited spots, reply below to get in.",
+      "text_short": "A little Christmas gift from me to you 🎄 \n\nI'm inviting more people to the trading community I'm part of.\n\nMultiple traders. Trading setups and live sessions.\n\nLimited spots, reply below to get in.",
+      "url": "https://x.com/TedPillows/status/2136953467100872721",
+      "metrics": {
+        "bookmark_count": 6,
+        "impression_count": 12887,
+        "like_count": 153,
+        "quote_count": 0,
+        "reply_count": 151,
+        "retweet_count": 11
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798324383000
+    },
+    {
+      "id": "2136947420198215928",
+      "username": "CryptoHayes",
+      "author_id": "983993370048630785",
+      "created_at": "2026-12-26T22:09:02.000Z",
+      "text": "Preach https://t.co/ewXtMihtcB",
+      "text_short": "Preach https://t.co/ewXtMihtcB",
+      "url": "https://x.com/CryptoHayes/status/2136947420198215928",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 26242,
+        "like_count": 98,
+        "quote_count": 0,
+        "reply_count": 14,
+        "retweet_count": 4
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798322942000
+    },
+    {
+      "id": "2136945152841371920",
+      "username": "DaanCrypto",
+      "author_id": "918138253617790976",
+      "created_at": "2026-12-26T22:00:01.000Z",
+      "text": "$BTC Trading back at its accumulation region according to the MVRV-Z Score chart.\n\nIts current levels are in line with previous bear market bottoms.\n\nWhen charts like these are trading where they are it is generally time to pay close attention if you're a long time horizon bull. https://t.co/dvuK1d4ieF",
+      "text_short": "$BTC Trading back at its accumulation region according to the MVRV-Z Score chart.\n\nIts current levels are in line with previous bear market bottoms.\n\nWhen charts like these are trading where they are it is generally time to pay close attention if you're a long time horizon bull. https://t.co/dvuK1d4ieF",
+      "url": "https://x.com/DaanCrypto/status/2136945152841371920",
+      "metrics": {
+        "bookmark_count": 1,
+        "impression_count": 8035,
+        "like_count": 45,
+        "quote_count": 1,
+        "reply_count": 12,
+        "retweet_count": 2
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "accumulate",
+          "bottom"
+        ],
+        "bear": []
+      },
+      "created_ms": 1798322401000
+    },
+    {
+      "id": "2136944646085599514",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-26T21:58:00.000Z",
+      "text": "Goodnight legends",
+      "text_short": "Goodnight legends",
+      "url": "https://x.com/CryptoTony__/status/2136944646085599514",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 7817,
+        "like_count": 22,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798322280000
+    },
+    {
+      "id": "2136944392065933341",
+      "username": "cryptorover",
+      "author_id": "1353384573435056128",
+      "created_at": "2026-12-26T21:57:00.000Z",
+      "text": "A HUGE BREAKOUT IS LOADING FOR ALTCOINS... https://t.co/o6IH6fEdqb",
+      "text_short": "A HUGE BREAKOUT IS LOADING FOR ALTCOINS... https://t.co/o6IH6fEdqb",
+      "url": "https://x.com/cryptorover/status/2136944392065933341",
+      "metrics": {
+        "bookmark_count": 16,
+        "impression_count": 27672,
+        "like_count": 354,
+        "quote_count": 6,
+        "reply_count": 59,
+        "retweet_count": 25
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "breakout"
+        ],
+        "bear": []
+      },
+      "created_ms": 1798322220000
+    },
+    {
+      "id": "2136943638387274107",
+      "username": "elliotrades",
+      "author_id": "948736680554409984",
+      "created_at": "2026-12-26T21:54:00.000Z",
+      "text": "Spicy $NVDA headshotting ANT https://t.co/ItWo3bN6b1",
+      "text_short": "Spicy $NVDA headshotting ANT https://t.co/ItWo3bN6b1",
+      "url": "https://x.com/elliotrades/status/2136943638387274107",
+      "metrics": {
+        "bookmark_count": 4,
+        "impression_count": 8208,
+        "like_count": 65,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 3
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798322040000
+    },
+    {
+      "id": "2136942114177171837",
+      "username": "AshCrypto",
+      "author_id": "3185716686",
+      "created_at": "2026-12-26T21:47:57.000Z",
+      "text": "Wasted 9 years of my life for this. https://t.co/UnLohTYBKq",
+      "text_short": "Wasted 9 years of my life for this. https://t.co/UnLohTYBKq",
+      "url": "https://x.com/AshCrypto/status/2136942114177171837",
+      "metrics": {
+        "bookmark_count": 17,
+        "impression_count": 51152,
+        "like_count": 646,
+        "quote_count": 8,
+        "reply_count": 125,
+        "retweet_count": 35
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798321677000
+    },
+    {
+      "id": "2136941523518267841",
+      "username": "KillaXBT",
+      "author_id": "1835749639380779008",
+      "created_at": "2026-12-26T21:45:36.000Z",
+      "text": "This range will chop you into oblivion until you become content longing and shorting from the exact same areas.\n\nWhen you finally become comfortable trading both sides, the market will catch you off guard when it’s finally ready to make its leg higher.\n\nUnfortunately, not",
+      "text_short": "This range will chop you into oblivion until you become content longing and shorting from the exact same areas.\n\nWhen you finally become comfortable trading both sides, the market will catch you off guard when it’s finally ready to make its leg higher.\n\nUnfortunately, not",
+      "url": "https://x.com/KillaXBT/status/2136941523518267841",
+      "metrics": {
+        "bookmark_count": 13,
+        "impression_count": 24634,
+        "like_count": 280,
+        "quote_count": 1,
+        "reply_count": 28,
+        "retweet_count": 6
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798321536000
+    },
+    {
+      "id": "2136939052922499412",
+      "username": "Crypto_Scient",
+      "author_id": "912355980821782529",
+      "created_at": "2026-12-26T21:35:47.000Z",
+      "text": "$USDT.D, Cautious with longs here.\n\nPossible low in.\n\nEMA200 retest and held support.\nDec 9 low swept and reclaimed. https://t.co/QmkHabaS82",
+      "text_short": "$USDT.D, Cautious with longs here.\n\nPossible low in.\n\nEMA200 retest and held support.\nDec 9 low swept and reclaimed. https://t.co/QmkHabaS82",
+      "url": "https://x.com/Crypto_Scient/status/2136939052922499412",
+      "metrics": {
+        "bookmark_count": 7,
+        "impression_count": 5682,
+        "like_count": 65,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 3
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798320947000
+    },
+    {
+      "id": "2136937032203301153",
+      "username": "CryptoMichNL",
+      "author_id": "146008010",
+      "created_at": "2026-12-26T21:27:45.000Z",
+      "text": "$TAO has turned bullish.\n\nFor the first time since September, it's above the 21-MA on the Daily timeframe + retest has held.\n\nA new uptrend has started, and it's outperforming the markets already. https://t.co/fsbRyyg3AF",
+      "text_short": "$TAO has turned bullish.\n\nFor the first time since September, it's above the 21-MA on the Daily timeframe + retest has held.\n\nA new uptrend has started, and it's outperforming the markets already. https://t.co/fsbRyyg3AF",
+      "url": "https://x.com/CryptoMichNL/status/2136937032203301153",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 18245,
+        "like_count": 260,
+        "quote_count": 1,
+        "reply_count": 30,
+        "retweet_count": 21
+      },
+      "sentiment": "bullish",
+      "sentimentPrev": "bullish",
+      "ruleHits": {
+        "bull": [
+          "bullish"
+        ],
+        "bear": []
+      },
+      "created_ms": 1798320465000
+    },
+    {
+      "id": "2136929832546001186",
+      "username": "TheBTCTherapist",
+      "author_id": "1415064893628297217",
+      "created_at": "2026-12-26T20:59:08.000Z",
+      "text": "The short interest on BlackRock’s Bitcoin ETF hits the highest level in nearly 3 years. \n\nA major squeeze could be coming… https://t.co/ASYE89ymeg",
+      "text_short": "The short interest on BlackRock’s Bitcoin ETF hits the highest level in nearly 3 years. \n\nA major squeeze could be coming… https://t.co/ASYE89ymeg",
+      "url": "https://x.com/TheBTCTherapist/status/2136929832546001186",
+      "metrics": {
+        "bookmark_count": 3,
+        "impression_count": 6038,
+        "like_count": 73,
+        "quote_count": 1,
+        "reply_count": 11,
+        "retweet_count": 10
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798318748000
+    },
+    {
+      "id": "2136928789103841664",
+      "username": "cryptorover",
+      "author_id": "1353384573435056128",
+      "created_at": "2026-12-26T20:55:00.000Z",
+      "text": "POV: Satoshi Burns his Bitcoin. https://t.co/GfOHtC3G3N",
+      "text_short": "POV: Satoshi Burns his Bitcoin. https://t.co/GfOHtC3G3N",
+      "url": "https://x.com/cryptorover/status/2136928789103841664",
+      "metrics": {
+        "bookmark_count": 9,
+        "impression_count": 53483,
+        "like_count": 436,
+        "quote_count": 5,
+        "reply_count": 62,
+        "retweet_count": 34
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798318500000
+    },
+    {
+      "id": "2136927868894822808",
+      "username": "cburniske",
+      "author_id": "710463119886262272",
+      "created_at": "2026-12-26T20:51:20.000Z",
+      "text": "I like how the coins are moving. Could be setting up like 2022, which had a rough end to the year, but then was explosive to open 2023, with $BTC up almost 50% in January alone. https://t.co/ZPuLxuOUPn",
+      "text_short": "I like how the coins are moving. Could be setting up like 2022, which had a rough end to the year, but then was explosive to open 2023, with $BTC up almost 50% in January alone. https://t.co/ZPuLxuOUPn",
+      "url": "https://x.com/cburniske/status/2136927868894822808",
+      "metrics": {
+        "bookmark_count": 74,
+        "impression_count": 30191,
+        "like_count": 759,
+        "quote_count": 9,
+        "reply_count": 54,
+        "retweet_count": 51
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798318280000
+    },
+    {
+      "id": "2136923001140716019",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-26T20:32:00.000Z",
+      "text": "Your crypto predictions for 2027?",
+      "text_short": "Your crypto predictions for 2027?",
+      "url": "https://x.com/CryptoTony__/status/2136923001140716019",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12326,
+        "like_count": 44,
+        "quote_count": 0,
+        "reply_count": 36,
+        "retweet_count": 1
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798317120000
+    },
+    {
+      "id": "2136916206523421084",
+      "username": "cryptorover",
+      "author_id": "1353384573435056128",
+      "created_at": "2026-12-26T20:05:00.000Z",
+      "text": "🚨 TRADING ON BINANCE, BYBIT, BLOFIN, OR ANY OF THESE EXCHANGES? YOU NEED TO SEE THIS.\n\nFind out how much you're actually paying and save lots of money. 👇\nhttps://t.co/YctVX2WvNF https://t.co/0vebQtBRHC",
+      "text_short": "🚨 TRADING ON BINANCE, BYBIT, BLOFIN, OR ANY OF THESE EXCHANGES? YOU NEED TO SEE THIS.\n\nFind out how much you're actually paying and save lots of money. 👇\nhttps://t.co/YctVX2WvNF https://t.co/0vebQtBRHC",
+      "url": "https://x.com/cryptorover/status/2136916206523421084",
+      "metrics": {
+        "bookmark_count": 8,
+        "impression_count": 28994,
+        "like_count": 94,
+        "quote_count": 1,
+        "reply_count": 11,
+        "retweet_count": 7
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798315500000
+    },
+    {
+      "id": "2136914438955716754",
+      "username": "blknoiz06",
+      "author_id": "973261472",
+      "created_at": "2026-12-26T19:57:58.000Z",
+      "text": "its definitely one of them https://t.co/qwDoD4NslL",
+      "text_short": "its definitely one of them https://t.co/qwDoD4NslL",
+      "url": "https://x.com/blknoiz06/status/2136914438955716754",
+      "metrics": {
+        "bookmark_count": 14,
+        "impression_count": 45523,
+        "like_count": 146,
+        "quote_count": 2,
+        "reply_count": 57,
+        "retweet_count": 7
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798315078000
+    },
+    {
+      "id": "2136911676439928949",
+      "username": "blknoiz06",
+      "author_id": "973261472",
+      "created_at": "2026-12-26T19:47:00.000Z",
+      "text": "what's your favorite science fiction novel",
+      "text_short": "what's your favorite science fiction novel",
+      "url": "https://x.com/blknoiz06/status/2136911676439928949",
+      "metrics": {
+        "bookmark_count": 49,
+        "impression_count": 70218,
+        "like_count": 310,
+        "quote_count": 10,
+        "reply_count": 287,
+        "retweet_count": 13
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798314420000
+    },
+    {
+      "id": "2136911553085473218",
+      "username": "blknoiz06",
+      "author_id": "973261472",
+      "created_at": "2026-12-26T19:46:30.000Z",
+      "text": "one of the most important developments that crypto uniquely solves for retail traders\n\neveryone was priced out of anthropic price discovery in private markets\n\nthere will be many other successful companies over the years that get marked up aggressively in private rounds before public markets\n\nbelieve https://t.co/dIdh5d2rkF becoming another venue as a source of truth for this price discovery will help democratize investing in a way that other platforms cannot\n\nwill be interesting to see how anduril does as a company thats somewhat well known but just now getting to the 100b mark soon in private markets",
+      "text_short": "one of the most important developments that crypto uniquely solves for retail traders\n\neveryone was priced out of anthropic price discovery in private markets\n\nthere will be many other successful companies over the years that get marked up aggressively in private rounds before https://t.co/JtAew6kgbX",
+      "url": "https://x.com/blknoiz06/status/2136911553085473218",
+      "metrics": {
+        "bookmark_count": 45,
+        "impression_count": 49329,
+        "like_count": 201,
+        "quote_count": 3,
+        "reply_count": 52,
+        "retweet_count": 9
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798314390000
+    },
+    {
+      "id": "2136910669782069265",
+      "username": "CryptoTony__",
+      "author_id": "893111826254356481",
+      "created_at": "2026-12-26T19:43:00.000Z",
+      "text": "Many many emotional traders on CT over last few weeks. \n\nTells me we have a lot of leverage left to flush out.",
+      "text_short": "Many many emotional traders on CT over last few weeks. \n\nTells me we have a lot of leverage left to flush out.",
+      "url": "https://x.com/CryptoTony__/status/2136910669782069265",
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11449,
+        "like_count": 52,
+        "quote_count": 0,
+        "reply_count": 14,
+        "retweet_count": 5
+      },
+      "sentiment": "neutral",
+      "sentimentPrev": "neutral",
+      "ruleHits": {
+        "bull": [],
+        "bear": []
+      },
+      "created_ms": 1798314180000
+    },
     {
       "id": "2136906621532213736",
       "username": "davidgokhshtein",
@@ -138288,7 +138775,7 @@
         "ok": true,
         "count": 10,
         "error": null,
-        "fetchedAt": "2026-12-26T19:33:37.749662+00:00",
+        "fetchedAt": "2026-12-26T23:27:29.801587+00:00",
         "sourceUrl": "https://www.theblockbeats.info/newsflash"
       },
       "items": [
@@ -138379,12 +138866,28 @@
         "ok": true,
         "count": 15,
         "error": null,
-        "fetchedAt": "2026-12-26T19:33:37.749662+00:00",
+        "fetchedAt": "2026-12-26T23:27:29.801587+00:00",
         "sourceUrl": "https://www.panewslab.com/zh/newsflash",
         "via": "https://www.panewslab.com/rss.xml?lang=zh&type=NEWS",
         "verified": "抽 20/100 條 RSS 項目，文章頁 type 全部係 NEWS（PANews 快訊類型）"
       },
       "items": [
+        {
+          "source": "PANews",
+          "time": "12-27 06:26",
+          "title": "BTC跌破49000美元，日内下跌 0.87%",
+          "summary": "PANews 12月27日消息，欧易OKX行情显示，BTC刚刚跌破49000美元，现报48950.00美元/枚，日内下跌 0.87%。",
+          "url": "https://www.panewslab.com/zh/articles/01a2b476-77c0-76c4-b05c-e2330c57199f",
+          "relatedX": []
+        },
+        {
+          "source": "PANews",
+          "time": "12-27 05:33",
+          "title": "Tezos两项抗量子升级提案进入投票，目标2月底上线",
+          "summary": "PANews 12月27日消息，据Cointelegraph报道，Tezos希望量子保护功能在2月底前上线，目前已有两项升级提案进入投票。用户可更换保护账户的密码学方案，同时保留同一账户。本轮投票将于12月31日截止。",
+          "url": "https://www.panewslab.com/zh/articles/01a2b445-ca59-7658-8db4-47aec3b1de9d",
+          "relatedX": []
+        },
         {
           "source": "PANews",
           "time": "12-27 02:59",
@@ -138487,22 +138990,6 @@
           "title": "比特币社区围绕独立secp256k1交易限制产生争议，Adam Back称两者无可比性",
           "summary": "PANews 12月26日消息，比特币社区成员Mr.Hodl在X平台发文批评部分人士在比特币协议升级问题上立场前后矛盾：这些人此前曾反对以“这是以太坊”为由干预用户如何使用自己的BTC，如今却以“这是比特币，不是以太坊”为由，主张限制仅使用secp256k1签名机制的独立交易，并强制设置相关触发机制。他认为，用户应有权自主支配自己的UTXO。 对此，Blockstream联合创始人Adam Back回应称，两种情况并无关联。",
           "url": "https://www.panewslab.com/zh/articles/01a2b26a-7876-72fa-979f-e6db7ba5dd0a",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-26 20:45",
-          "title": "交易员Killa：比特币当前走势与此前筑底阶段相似，后续或回落至4.4万至4.5万美元",
-          "summary": "PANews 12月26日消息，交易员Killa发文称，比特币当前走势与此前出现过的筑底结构十分相似：价格先形成一个重要高点，随后出现初步低点并被跌破，之后形成更高低点，继而反弹上涨。这也符合其此前提出的比特币可能再次上探5万美元区间的判断，而这一走势目前已经出现。 Killa认为，如果比特币继续沿着类似的区间结构运行，在上探5万美元区间后，价格可能遭遇阻力，并回落至区间中部的4.4万至4.5万美元附近。",
-          "url": "https://www.panewslab.com/zh/articles/01a2b262-79f0-74b4-8184-15fed39d6610",
-          "relatedX": []
-        },
-        {
-          "source": "PANews",
-          "time": "12-26 20:26",
-          "title": "分析师：比特币NUPL三周来首次转正，4.95万美元成本线仍待有效站稳",
-          "summary": "PANews 12月26日消息，CryptoQuant分析师Rich_dady发文称，比特币净未实现盈亏（NUPL）指标于12月25日升至0.0065，为12月初以来首次转正。当日比特币收盘价约为4.99万美元，略高于约4.95万美元的已实现价格，意味着BTC价格刚刚重新站上链上平均成本线。不过，截至发文时，比特币价格已回落至约4.89万美元，再度低于这一水平。 Rich_dady指出，NUPL转正并不意味着市场已经确认复苏。2022年熊市期间，NUPL曾多次短暂突破零值后再次转负，只有2023年1月的突破得以维持，并标志着新一轮上涨趋势的开始。",
-          "url": "https://www.panewslab.com/zh/articles/01a2b251-42da-746e-bf33-d4e22fb421a6",
           "relatedX": []
         }
       ]
